@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cortarlo todo !!! · Juego incremental en primera persona</title>
+<meta name="description" content="Una hectárea tapada por 170 millones de troncos. Empezás con una hachita y terminás con una industria entera. Juego incremental en 3D hecho con Godot.">
+<meta property="og:title" content="Cortarlo todo !!!">
+<meta property="og:description" content="Una hectárea tapada por 170 millones de troncos. Empezás con una hachita y terminás con una industria entera.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d1410">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23c98a4b'/><circle cx='50' cy='50' r='30' fill='none' stroke='%238a5a2b' stroke-width='5'/><circle cx='50' cy='50' r='15' fill='none' stroke='%238a5a2b' stroke-width='5'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav>
+  <a class="brand" href="#">CORTARLO TODO !!!</a>
+  <div class="links">
+    <a class="hide-m" href="#juego" data-i="nav_game">El juego</a>
+    <a class="hide-m" href="#como" data-i="nav_how">Cómo se juega</a>
+    <a href="#versiones" data-i="nav_versions">Versiones</a>
+    <a class="hide-m" href="#seguinos" data-i="nav_follow">Seguinos</a>
+    <button class="lang" id="langBtn" aria-label="Cambiar idioma">EN</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#2a3550"/>
+        <stop offset=".45" stop-color="#c96f4a"/>
+        <stop offset=".7" stop-color="#ffb35c"/>
+        <stop offset="1" stop-color="#ffd59a"/>
+      </linearGradient>
+      <radialGradient id="sunglow" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#fff2cf"/>
+        <stop offset=".35" stop-color="#ffd17a" stop-opacity=".9"/>
+        <stop offset="1" stop-color="#ffb35c" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f2a865"/>
+        <stop offset="1" stop-color="#3b4a4a"/>
+      </linearGradient>
+      <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffcf91" stop-opacity="0"/>
+        <stop offset="1" stop-color="#ffcf91" stop-opacity=".55"/>
+      </linearGradient>
+      <radialGradient id="logEnd" cx=".45" cy=".4" r=".6">
+        <stop offset="0" stop-color="#e9b47a"/>
+        <stop offset=".7" stop-color="#c98a4b"/>
+        <stop offset="1" stop-color="#6b4320"/>
+      </radialGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#sky)"/>
+    <circle cx="1060" cy="430" r="260" fill="url(#sunglow)"/>
+    <circle cx="1060" cy="430" r="58" fill="#fff0c9"/>
+    <g fill="#ffe2b8" opacity=".55">
+      <ellipse class="cloud" cx="200" cy="190" rx="160" ry="16"/>
+      <ellipse class="cloud c2" cx="600" cy="140" rx="220" ry="12"/>
+      <ellipse class="cloud" cx="1300" cy="230" rx="180" ry="10"/>
+    </g>
+    <!-- valle lejano -->
+    <path d="M0 470 C 200 430, 380 455, 560 440 S 900 420, 1100 448 S 1420 430, 1600 452 V 900 H0Z" fill="#b8735a" opacity=".55"/>
+    <path d="M0 500 C 240 470, 420 492, 650 478 S 1000 470, 1250 490 S 1500 480, 1600 494 V 900 H0Z" fill="#7d5a4a" opacity=".75"/>
+    <rect y="420" width="1600" height="140" fill="url(#haze)"/>
+    <!-- lago -->
+    <path d="M380 560 C 560 540, 900 538, 1240 556 C 1300 575, 1200 600, 1000 606 C 760 612, 520 606, 400 590 C 350 582, 340 568, 380 560Z" fill="url(#lake)"/>
+    <ellipse class="shimmer" cx="1050" cy="572" rx="90" ry="5" fill="#fff0c9"/>
+    <ellipse class="shimmer" cx="1020" cy="586" rx="50" ry="3" fill="#fff0c9" style="animation-delay:-2s"/>
+    <!-- lomas medias -->
+    <path d="M0 590 C 180 540, 300 560, 420 585 C 300 610, 160 620, 0 640Z" fill="#3e4a2f"/>
+    <path d="M1600 575 C 1420 540, 1300 560, 1220 585 C 1320 612, 1460 618, 1600 630Z" fill="#3e4a2f"/>
+    <!-- arboles de los bordes -->
+    <g fill="#1d2619" id="trees"></g>
+    <!-- terreno frente -->
+    <path d="M0 640 C 300 600, 600 625, 900 615 S 1400 600, 1600 625 V 900 H0Z" fill="#263220"/>
+    <path d="M0 720 C 380 690, 700 710, 1000 700 S 1450 690, 1600 712 V 900 H0Z" fill="#1a2316"/>
+    <!-- pilas de troncos -->
+    <g id="piles"></g>
+  </svg>
+  <div class="grain"></div>
+  <div class="hero-content">
+    <div class="badge" data-i="badge">Beta 0.1 · en desarrollo</div>
+    <h1>CORTARLO<br>TODO <span>!!!</span></h1>
+    <p class="tagline" data-i="tagline">Una hectárea de lagos y lomas tapada por 170 millones de troncos ya talados. Empezás con una hachita. Terminás con una industria entera.</p>
+    <div class="counter"><span id="count">0</span><small data-i="counter_label">troncos por despejar</small></div>
+    <div class="cta">
+      <a class="btn primary disabled" href="#" data-i="cta_wish">Wishlist en Steam (pronto)</a>
+      <a class="btn ghost" href="#versiones" data-i="cta_versions">Ver los avances</a>
+    </div>
+  </div>
+  <div class="scroll-hint" data-i="scroll">Bajá</div>
+</header>
+
+<section id="juego">
+  <div class="wrap">
+    <div class="kicker" data-i="k1">El juego</div>
+    <h2 data-i="h_game">Limpiá. Procesá. Escalá.</h2>
+    <p class="lead" data-i="lead_game"></p>
+    <div class="grid">
+      <div class="card"><div class="ico">🪓</div><h3 data-i="f1t"></h3><p data-i="f1d"></p></div>
+      <div class="card"><div class="ico">⚙️</div><h3 data-i="f2t"></h3><p data-i="f2d"></p></div>
+      <div class="card"><div class="ico">🌧️</div><h3 data-i="f3t"></h3><p data-i="f3d"></p></div>
+      <div class="card"><div class="ico">⚡</div><h3 data-i="f4t"></h3><p data-i="f4d"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="como" class="alt">
+  <div class="wrap">
+    <div class="kicker" data-i="k2">Cómo se juega</div>
+    <h2 data-i="h_how">De tronco a cabaña</h2>
+    <p class="lead" data-i="lead_how"></p>
+    <div class="chain">
+      <span class="step" data-i="c1"></span><span class="arrow">→</span>
+      <span class="step" data-i="c2"></span><span class="arrow">→</span>
+      <span class="step" data-i="c3"></span><span class="arrow">→</span>
+      <span class="step" data-i="c4"></span><span class="arrow">→</span>
+      <span class="step" data-i="c5"></span><span class="arrow">→</span>
+      <span class="step" data-i="c6"></span><span class="arrow">→</span>
+      <span class="step" data-i="c7"></span>
+    </div>
+    <h3 style="margin-top:56px;font-size:20px" data-i="q_title">Cuatro cuadrantes</h3>
+    <div class="quads">
+      <div class="quad"><b>Q1</b><span data-i="q1"></span></div>
+      <div class="quad"><b>Q2</b><span data-i="q2"></span></div>
+      <div class="quad"><b>Q3</b><span data-i="q3"></span></div>
+      <div class="quad"><b>Q4</b><span data-i="q4"></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="versiones">
+  <div class="wrap">
+    <div class="kicker" data-i="k3">Diario de desarrollo</div>
+    <h2 data-i="h_versions">Versiones</h2>
+    <p class="lead" data-i="lead_versions"></p>
+    <div class="timeline" id="timeline"></div>
+  </div>
+</section>
+
+<section id="seguinos" class="alt follow">
+  <div class="wrap">
+    <div class="kicker" data-i="k4">Seguí el desarrollo</div>
+    <h2 data-i="h_follow">Sumate desde el principio</h2>
+    <p class="lead" style="margin:0 auto" data-i="lead_follow"></p>
+    <div class="cta">
+      <a class="btn primary disabled" href="#" data-i="f_steam">Steam (pronto)</a>
+      <a class="btn ghost disabled" href="#" data-i="f_itch">itch.io (pronto)</a>
+      <a class="btn ghost disabled" href="#" data-i="f_discord">Discord (pronto)</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap" data-i="footer">Cortarlo todo !!! · Hecho con Godot Engine</div></footer>
+
+<script>
+// Paisaje: árboles en los bordes y pilas de troncos en primer plano (generado, sin imágenes)
+(function(){
+  const NS = "http://www.w3.org/2000/svg";
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const trees = document.getElementById("trees");
+  function tree(x, base, h){
+    const p = document.createElementNS(NS, "path");
+    const w = h * 0.28;
+    p.setAttribute("d", `M${x} ${base - h} L${x + w} ${base} L${x - w} ${base}Z`);
+    trees.appendChild(p);
+  }
+  for (let i = 0; i < 34; i++) { tree(rnd() * 360, 600 + rnd() * 50, 70 + rnd() * 120); }
+  for (let i = 0; i < 34; i++) { tree(1240 + rnd() * 360, 595 + rnd() * 50, 70 + rnd() * 120); }
+
+  const piles = document.getElementById("piles");
+  function pile(cx, base, rows, r){
+    for (let row = 0; row < rows; row++) {
+      const n = rows - row;
+      for (let i = 0; i < n; i++) {
+        const x = cx + (i - (n - 1) / 2) * r * 2.02 + (rnd() - .5) * r * .2;
+        const y = base - r - row * r * 1.72;
+        const rr = r * (0.88 + rnd() * 0.2);
+        const g = document.createElementNS(NS, "g");
+        const c = document.createElementNS(NS, "circle");
+        c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", rr);
+        c.setAttribute("fill", "url(#logEnd)"); c.setAttribute("stroke", "#3d2610"); c.setAttribute("stroke-width", rr * .14);
+        g.appendChild(c);
+        for (const k of [.62, .32]) {
+          const ring = document.createElementNS(NS, "circle");
+          ring.setAttribute("cx", x); ring.setAttribute("cy", y); ring.setAttribute("r", rr * k);
+          ring.setAttribute("fill", "none"); ring.setAttribute("stroke", "#9a6332"); ring.setAttribute("stroke-width", rr * .06);
+          ring.setAttribute("opacity", ".7");
+          g.appendChild(ring);
+        }
+        piles.appendChild(g);
+      }
+    }
+  }
+  pile(190, 905, 6, 34);
+  pile(470, 860, 4, 22);
+  pile(1150, 870, 4, 24);
+  pile(1420, 910, 7, 32);
+})();
+</script>
+<script src="assets/versions.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
