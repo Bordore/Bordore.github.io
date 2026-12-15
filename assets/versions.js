@@ -3,7 +3,7 @@ window.VERSIONS = [
   {
     id: "Beta 0.1",
     date: "2026-12",
-    status: { es: "En desarrollo", en: "In development", pt: "Em desenvolvimento", zh: "开发中", ru: "В разработке", de: "In Entwicklung" },
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
     notes: {
       es: [
         "Primer prototipo jugable en primera persona, con las manos visibles.",
