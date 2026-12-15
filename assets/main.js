@@ -22,7 +22,7 @@ const I18N = {
     lead_versions:"Acá publicamos cada avance del juego, versión por versión.",
     k4:"Seguí el desarrollo", h_follow:"Sumate desde el principio",
     lead_follow:"Agregalo a tu lista de deseos y seguí cada versión mientras lo construimos.",
-    f_steam:"Steam (pronto)", f_itch:"itch.io (pronto)", f_discord:"Discord (pronto)",
+    f_steam:"Steam (pronto)", f_itch:"itch.io (pronto)", f_discord:"Discord (pronto)", f_cafecito:"☕ Apoyá el juego",
     footer:"Cortarlo todo !!! · Un juego de Daroan26 · Hecho con Godot Engine"
   },
   en: {
@@ -48,7 +48,7 @@ const I18N = {
     lead_versions:"Every step of the game's development, version by version.",
     k4:"Follow development", h_follow:"Join from day one",
     lead_follow:"Add it to your wishlist and follow every version as we build it.",
-    f_steam:"Steam (soon)", f_itch:"itch.io (soon)", f_discord:"Discord (soon)",
+    f_steam:"Steam (soon)", f_itch:"itch.io (soon)", f_discord:"Discord (soon)", f_cafecito:"☕ Support the game",
     footer:"Cortarlo todo !!! · A game by Daroan26 · Made with Godot Engine"
   },
   pt: {
@@ -74,7 +74,7 @@ const I18N = {
     lead_versions:"Aqui publicamos cada avanço do jogo, versão por versão.",
     k4:"Acompanhe o desenvolvimento", h_follow:"Participe desde o início",
     lead_follow:"Adicione à sua lista de desejos e acompanhe cada versão enquanto construímos o jogo.",
-    f_steam:"Steam (em breve)", f_itch:"itch.io (em breve)", f_discord:"Discord (em breve)",
+    f_steam:"Steam (em breve)", f_itch:"itch.io (em breve)", f_discord:"Discord (em breve)", f_cafecito:"☕ Apoie o jogo",
     footer:"Cortarlo todo !!! · Um jogo de Daroan26 · Feito com Godot Engine"
   },
   zh: {
@@ -100,7 +100,7 @@ const I18N = {
     lead_versions:"我们会在这里发布游戏的每一次进展。",
     k4:"关注开发", h_follow:"从第一天起加入我们",
     lead_follow:"加入愿望单，跟随我们见证每一个版本的诞生。",
-    f_steam:"Steam（即将推出）", f_itch:"itch.io（即将推出）", f_discord:"Discord（即将推出）",
+    f_steam:"Steam（即将推出）", f_itch:"itch.io（即将推出）", f_discord:"Discord（即将推出）", f_cafecito:"☕ 支持这款游戏",
     footer:"Cortarlo todo !!! · Daroan26 作品 · 使用 Godot 引擎制作"
   },
   ru: {
@@ -126,7 +126,7 @@ const I18N = {
     lead_versions:"Здесь мы публикуем каждый шаг разработки, версия за версией.",
     k4:"Следите за разработкой", h_follow:"Присоединяйтесь с первого дня",
     lead_follow:"Добавьте игру в список желаемого и следите за каждой версией.",
-    f_steam:"Steam (скоро)", f_itch:"itch.io (скоро)", f_discord:"Discord (скоро)",
+    f_steam:"Steam (скоро)", f_itch:"itch.io (скоро)", f_discord:"Discord (скоро)", f_cafecito:"☕ Поддержать игру",
     footer:"Cortarlo todo !!! · Игра от Daroan26 · Сделано на Godot Engine"
   },
   de: {
@@ -152,7 +152,7 @@ const I18N = {
     lead_versions:"Hier veröffentlichen wir jeden Fortschritt des Spiels, Version für Version.",
     k4:"Entwicklung verfolgen", h_follow:"Sei von Anfang an dabei",
     lead_follow:"Setz es auf deine Wunschliste und verfolge jede Version, während wir es bauen.",
-    f_steam:"Steam (bald)", f_itch:"itch.io (bald)", f_discord:"Discord (bald)",
+    f_steam:"Steam (bald)", f_itch:"itch.io (bald)", f_discord:"Discord (bald)", f_cafecito:"☕ Unterstütze das Spiel",
     footer:"Cortarlo todo !!! · Ein Spiel von Daroan26 · Erstellt mit der Godot Engine"
   }
 };
