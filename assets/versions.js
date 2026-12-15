@@ -15,7 +15,16 @@ window.VERSIONS = [
         "Astillas, aserrín y marca del corte al talar, y manivela animada con las manos.",
         "Alambrado entre cuadrantes y un paredón de ladrillo en el borde del mapa.",
         "Centro de Investigación, farolas y banco de baterías realistas. La energía se mide en W y Wh.",
-        "Sol, luna con fases, estrellas y sonidos nuevos."
+        "Sol, luna con fases, estrellas y sonidos nuevos.",
+        "Brazos completos con hombro, codo y antebrazo que se doblan con naturalidad; la manivela se gira parado y con las dos manos.",
+        "Tocón de partir leña grande: el hacha se saca y se vuelve a clavar.",
+        "Tótem eléctrico con pantalla de estadísticas y cuadrantes al costado del Kiosco.",
+        "Se puede entrar al Kiosco, y la terminal de venta está adentro.",
+        "Imagen más suave y sin granulado.",
+        "Las pilas apoyan sobre la fosa llena de troncos.",
+        "Árboles más reales, con raíces, ramas y una copa tupida.",
+        "Barra rápida centrada e ícono nuevo del hacha.",
+        "Arreglos: no se pueden colocar edificios encima del tótem, del tocón ni de las farolas, y la carga de partidas dañadas es más robusta."
       ],
       en: [
         "4-slot quick bar and a hatchet stuck in a stump that you have to grab. At first you get 1 log per swing.",
@@ -27,7 +36,16 @@ window.VERSIONS = [
         "Wood chips, sawdust and visible cuts when chopping, plus an animated hand crank.",
         "Wire fences between quadrants and a brick wall around the map edge.",
         "Realistic Research Center, street lamps and battery bank. Power is measured in W and Wh.",
-        "Sun, moon with phases, stars and new sounds."
+        "Sun, moon with phases, stars and new sounds.",
+        "Full arms with shoulder, elbow and forearm that bend naturally; you turn the crank standing up with both hands.",
+        "A big chopping stump: you pull the hatchet out and stick it back in.",
+        "An electric totem with a stats and quadrants screen next to the Kiosk.",
+        "You can walk into the Kiosk, and the sales terminal is inside.",
+        "Smoother image with no grain.",
+        "Piles rest on a pit full of logs.",
+        "More realistic trees, with roots, branches and a dense canopy.",
+        "Centered quick bar and a new hatchet icon.",
+        "Fixes: buildings can't be placed on the totem, the stump or street lamps, and loading damaged saves is more robust."
       ],
       pt: [
         "Barra rápida de 4 espaços e um machado cravado num toco que você precisa pegar. No começo sai 1 tronco por golpe.",
@@ -39,7 +57,16 @@ window.VERSIONS = [
         "Lascas, serragem e marca do corte ao golpear, e manivela animada com as mãos.",
         "Alambrado entre quadrantes e um muro de tijolos na borda do mapa.",
         "Centro de Pesquisa, postes de luz e banco de baterias realistas. A energia é medida em W e Wh.",
-        "Sol, lua com fases, estrelas e sons novos."
+        "Sol, lua com fases, estrelas e sons novos.",
+        "Braços completos com ombro, cotovelo e antebraço que dobram com naturalidade; a manivela é girada em pé e com as duas mãos.",
+        "Toco grande de rachar lenha: o machado é retirado e cravado de novo.",
+        "Totem elétrico com tela de estatísticas e quadrantes ao lado do Quiosque.",
+        "Dá para entrar no Quiosque, e o terminal de venda fica lá dentro.",
+        "Imagem mais suave e sem granulação.",
+        "As pilhas se apoiam sobre a cova cheia de troncos.",
+        "Árvores mais reais, com raízes, galhos e copa densa.",
+        "Barra rápida centralizada e novo ícone do machado.",
+        "Correções: não dá para colocar construções em cima do totem, do toco nem dos postes, e o carregamento de saves danificados ficou mais robusto."
       ],
       zh: [
         "4 格快捷栏，斧头插在树桩上需要先拔出来。一开始每次挥砍只得到 1 根原木。",
@@ -51,7 +78,16 @@ window.VERSIONS = [
         "砍伐时有木屑、锯末和切口痕迹，还有用双手转动的手摇曲柄动画。",
         "区域之间的铁丝网，以及地图边缘的砖墙。",
         "更真实的研究中心、路灯和电池组。电力以 W 和 Wh 计量。",
-        "太阳、有月相的月亮、星星以及新音效。"
+        "太阳、有月相的月亮、星星以及新音效。",
+        "完整的手臂，肩、肘和前臂自然弯曲；站着用双手转动手摇曲柄。",
+        "大号劈柴树桩：可以拔出斧头，再重新插回去。",
+        "小卖部旁边新增电子图腾柱，带统计和区域进度屏幕。",
+        "可以走进小卖部，售卖终端在里面。",
+        "画面更柔和，没有噪点。",
+        "原木堆坐落在装满原木的坑上。",
+        "更真实的树木，有树根、枝干和茂密的树冠。",
+        "快捷栏居中，并换上新的斧头图标。",
+        "修复：不能再把建筑放在图腾柱、树桩或路灯上，读取损坏存档更稳定。"
       ],
       ru: [
         "Панель быстрого доступа на 4 ячейки и топор, воткнутый в пень, — его нужно взять. Сначала один удар даёт 1 бревно.",
@@ -63,7 +99,16 @@ window.VERSIONS = [
         "Щепки, опилки и след разреза при рубке, а также анимированная рукоятка, которую крутят руками.",
         "Сетчатый забор между секторами и кирпичная стена по краю карты.",
         "Реалистичные исследовательский центр, фонари и аккумуляторы. Энергия измеряется в Вт и Вт·ч.",
-        "Солнце, луна с фазами, звёзды и новые звуки."
+        "Солнце, луна с фазами, звёзды и новые звуки.",
+        "Полноценные руки с плечом, локтем и предплечьем, которые естественно сгибаются; рукоятку крутят стоя двумя руками.",
+        "Большая колода для колки дров: топор вынимают и снова вбивают.",
+        "Электрический тотем с экраном статистики и секторов рядом с киоском.",
+        "В киоск можно зайти, терминал продажи находится внутри.",
+        "Более мягкая картинка без зернистости.",
+        "Штабеля стоят на котловане, полном брёвен.",
+        "Более реалистичные деревья с корнями, ветвями и густой кроной.",
+        "Панель быстрого доступа по центру и новый значок топора.",
+        "Исправления: здания нельзя ставить на тотем, колоду и фонари, загрузка повреждённых сохранений стала надёжнее."
       ],
       de: [
         "Schnellleiste mit 4 Plätzen und ein Beil, das in einem Baumstumpf steckt und erst gegriffen werden muss. Am Anfang gibt es 1 Stamm pro Schlag.",
@@ -75,7 +120,16 @@ window.VERSIONS = [
         "Späne, Sägemehl und sichtbare Schnitte beim Hacken, dazu eine animierte Handkurbel.",
         "Maschendrahtzaun zwischen den Quadranten und eine Backsteinmauer am Kartenrand.",
         "Realistisches Forschungszentrum, Straßenlaternen und Batteriebank. Energie wird in W und Wh gemessen.",
-        "Sonne, Mond mit Phasen, Sterne und neue Sounds."
+        "Sonne, Mond mit Phasen, Sterne und neue Sounds.",
+        "Vollständige Arme mit Schulter, Ellbogen und Unterarm, die sich natürlich beugen; die Kurbel wird im Stehen mit beiden Händen gedreht.",
+        "Großer Hackklotz: Das Beil wird herausgezogen und wieder hineingeschlagen.",
+        "Elektrisches Totem mit Statistik- und Quadrantenbildschirm neben dem Kiosk.",
+        "Man kann den Kiosk betreten, das Verkaufsterminal steht drinnen.",
+        "Weicheres Bild ohne Körnung.",
+        "Die Stapel liegen auf einer Grube voller Stämme.",
+        "Realistischere Bäume mit Wurzeln, Ästen und dichter Krone.",
+        "Zentrierte Schnellleiste und neues Beil-Symbol.",
+        "Fehlerbehebungen: Gebäude lassen sich nicht mehr auf Totem, Klotz oder Laternen setzen, und beschädigte Spielstände laden robuster."
       ]
     }
   },
