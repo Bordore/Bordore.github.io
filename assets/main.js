@@ -209,8 +209,8 @@ function counterTick(force){
 }
 function anim(ts){
   if (!start) start = ts;
-  const p = Math.min(1, (ts - start) / 2600);
-  const e = 1 - Math.pow(1 - p, 4);
+  const p = Math.min(1, (ts - start) / 30000);  // 30 s hasta 170M
+  const e = 1 - Math.pow(1 - p, 2);
   cEl.textContent = fmt(Math.floor(TARGET * e));
   if (p < 1) requestAnimationFrame(anim); else { done = true; cEl.textContent = fmt(TARGET); }
 }
