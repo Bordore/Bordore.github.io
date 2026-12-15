@@ -14,7 +14,8 @@ nav .brand{font-family:"Bebas Neue",Impact,sans-serif;font-size:24px;letter-spac
 nav .links{display:flex;gap:22px;align-items:center}
 nav .links a{text-decoration:none;font-size:14px;color:var(--muted)}
 nav .links a:hover{color:var(--ink)}
-.lang{border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer}
+.lang{border:1px solid var(--line);background:rgba(0,0,0,.35);color:var(--ink);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+.lang option{background:#141f18;color:var(--ink)}
 
 /* HERO */
 .hero{position:relative;height:100vh;min-height:640px;overflow:hidden;display:flex;align-items:center}
