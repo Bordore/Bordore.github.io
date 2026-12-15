@@ -23,7 +23,7 @@ const I18N = {
     k4:"Seguí el desarrollo", h_follow:"Sumate desde el principio",
     lead_follow:"Agregalo a tu lista de deseos y seguí cada versión mientras lo construimos.",
     f_steam:"Steam (pronto)", f_itch:"itch.io (pronto)", f_discord:"Discord (pronto)",
-    footer:"Cortarlo todo !!! · Hecho con Godot Engine"
+    footer:"Cortarlo todo !!! · Un juego de Daroan26 · Hecho con Godot Engine"
   },
   en: {
     k_gal:"Beta 0.1", h_gal:"Screenshots",
@@ -49,7 +49,7 @@ const I18N = {
     k4:"Follow development", h_follow:"Join from day one",
     lead_follow:"Add it to your wishlist and follow every version as we build it.",
     f_steam:"Steam (soon)", f_itch:"itch.io (soon)", f_discord:"Discord (soon)",
-    footer:"Cortarlo todo !!! · Made with Godot Engine"
+    footer:"Cortarlo todo !!! · A game by Daroan26 · Made with Godot Engine"
   },
   pt: {
     k_gal:"Beta 0.1", h_gal:"Capturas de tela",
@@ -75,7 +75,7 @@ const I18N = {
     k4:"Acompanhe o desenvolvimento", h_follow:"Participe desde o início",
     lead_follow:"Adicione à sua lista de desejos e acompanhe cada versão enquanto construímos o jogo.",
     f_steam:"Steam (em breve)", f_itch:"itch.io (em breve)", f_discord:"Discord (em breve)",
-    footer:"Cortarlo todo !!! · Feito com Godot Engine"
+    footer:"Cortarlo todo !!! · Um jogo de Daroan26 · Feito com Godot Engine"
   },
   zh: {
     k_gal:"Beta 0.1", h_gal:"游戏截图",
@@ -101,7 +101,7 @@ const I18N = {
     k4:"关注开发", h_follow:"从第一天起加入我们",
     lead_follow:"加入愿望单，跟随我们见证每一个版本的诞生。",
     f_steam:"Steam（即将推出）", f_itch:"itch.io（即将推出）", f_discord:"Discord（即将推出）",
-    footer:"Cortarlo todo !!! · 使用 Godot 引擎制作"
+    footer:"Cortarlo todo !!! · Daroan26 作品 · 使用 Godot 引擎制作"
   },
   ru: {
     k_gal:"Beta 0.1", h_gal:"Скриншоты",
@@ -127,7 +127,7 @@ const I18N = {
     k4:"Следите за разработкой", h_follow:"Присоединяйтесь с первого дня",
     lead_follow:"Добавьте игру в список желаемого и следите за каждой версией.",
     f_steam:"Steam (скоро)", f_itch:"itch.io (скоро)", f_discord:"Discord (скоро)",
-    footer:"Cortarlo todo !!! · Сделано на Godot Engine"
+    footer:"Cortarlo todo !!! · Игра от Daroan26 · Сделано на Godot Engine"
   },
   de: {
     k_gal:"Beta 0.1", h_gal:"Screenshots",
@@ -153,7 +153,7 @@ const I18N = {
     k4:"Entwicklung verfolgen", h_follow:"Sei von Anfang an dabei",
     lead_follow:"Setz es auf deine Wunschliste und verfolge jede Version, während wir es bauen.",
     f_steam:"Steam (bald)", f_itch:"itch.io (bald)", f_discord:"Discord (bald)",
-    footer:"Cortarlo todo !!! · Erstellt mit der Godot Engine"
+    footer:"Cortarlo todo !!! · Ein Spiel von Daroan26 · Erstellt mit der Godot Engine"
   }
 };
 
