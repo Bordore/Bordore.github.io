@@ -1,6 +1,73 @@
 // Para publicar una versión nueva: agregá un objeto al PRINCIPIO de la lista.
 window.VERSIONS = [
   {
+    id: "Beta 0.12 Build 2",
+    date: "2026-12",
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
+    notes: {
+      es: [
+        "Las manos y brazos de la manivela ahora son los mismos para todo: hacha, troncos, carro y controles.",
+        "La manivela da 1 Wh cada 15 s al principio, y los engranajes duplican eso por nivel.",
+        "Después de vender, al salir del Kiosco el dron despega con la carga y vuelve vacío.",
+        "Tala dirigida: la muesca marca hacia dónde cae el árbol. Antes de caer cruje y tiembla, se inclina despacio y después acelera; al golpear levanta polvo y hojas y sacude la cámara.",
+        "Los tocones se sacan a hachazos y dan leña.",
+        "El carrito de mano se empuja: cuesta en las subidas, frena fuerte, se vuelca y se endereza, y si vas rápido en bajada se caen troncos.",
+        "La válvula de la caldera y la palanca del aserradero se manejan con el mouse.",
+        "La tecla Q resalta lo que se puede usar cerca, y hay un cartel fijo con la tecla y la acción."
+      ],
+      en: [
+        "The hands and arms from the crank are now used for everything: hatchet, logs, cart and controls.",
+        "The crank gives 1 Wh every 15 s at first, and gears double that per level.",
+        "After selling, when you leave the Kiosk the drone takes off with the cargo and comes back empty.",
+        "Directional felling: the notch sets where the tree falls. It creaks and shakes, leans slowly, then speeds up; on impact it kicks up dust and leaves and shakes the camera.",
+        "Stumps can be chopped out and give firewood.",
+        "The hand cart is pushed: it struggles uphill, brakes hard, tips over and can be set upright, and logs fall off if you go fast downhill.",
+        "The boiler valve and the sawmill lever are operated with the mouse.",
+        "The Q key highlights usable things nearby, and a fixed sign shows the key and the action."
+      ],
+      pt: [
+        "As mãos e braços da manivela agora são os mesmos para tudo: machado, troncos, carrinho e controles.",
+        "A manivela dá 1 Wh a cada 15 s no começo, e as engrenagens dobram isso por nível.",
+        "Depois de vender, ao sair do Quiosque o drone decola com a carga e volta vazio.",
+        "Derrubada dirigida: o entalhe marca para onde a árvore cai. Antes de cair ela range e treme, inclina devagar e depois acelera; ao bater levanta poeira e folhas e sacode a câmera.",
+        "Os tocos são arrancados a machadadas e dão lenha.",
+        "O carrinho de mão é empurrado: pesa nas subidas, freia forte, tomba e se endireita, e se você descer rápido os troncos caem.",
+        "A válvula da caldeira e a alavanca da serraria são operadas com o mouse.",
+        "A tecla Q destaca o que pode ser usado por perto, e há uma placa fixa com a tecla e a ação."
+      ],
+      zh: [
+        "手摇曲柄的双手和手臂现在通用于一切：斧头、原木、手推车和各种操作。",
+        "手摇曲柄一开始每 15 秒产生 1 Wh，齿轮每升一级翻倍。",
+        "卖完货离开小卖部时，无人机会载着货物起飞，然后空着飞回来。",
+        "定向伐木：切口决定树倒下的方向。倒下前会嘎吱作响并颤动，先慢慢倾斜再加速；落地时扬起尘土和树叶并震动镜头。",
+        "树桩可以用斧头砍掉，并产出柴火。",
+        "手推车需要推着走：上坡吃力，刹车很猛，会翻倒也能扶正，下坡太快原木会掉下来。",
+        "锅炉阀门和锯木厂拉杆用鼠标操作。",
+        "按 Q 键会高亮附近可使用的物品，并有固定提示显示按键和动作。"
+      ],
+      ru: [
+        "Руки от рукоятки теперь используются для всего: топора, брёвен, тачки и управления.",
+        "Рукоятка сначала даёт 1 Вт·ч каждые 15 с, а шестерни удваивают это с каждым уровнем.",
+        "После продажи, когда вы выходите из киоска, дрон взлетает с грузом и возвращается пустым.",
+        "Направленная валка: подпил задаёт, куда упадёт дерево. Перед падением оно трещит и дрожит, медленно кренится, затем ускоряется; при ударе поднимает пыль и листья и трясёт камеру.",
+        "Пни можно вырубить топором, они дают дрова.",
+        "Ручную тачку нужно толкать: в гору тяжело, тормозит резко, опрокидывается и поднимается, а на быстром спуске брёвна падают.",
+        "Вентиль котла и рычаг лесопилки управляются мышью.",
+        "Клавиша Q подсвечивает то, что можно использовать рядом, и есть постоянная подсказка с клавишей и действием."
+      ],
+      de: [
+        "Die Hände und Arme der Kurbel werden jetzt für alles genutzt: Beil, Stämme, Karren und Steuerung.",
+        "Die Kurbel liefert anfangs 1 Wh alle 15 s, Zahnräder verdoppeln das pro Stufe.",
+        "Nach dem Verkauf startet beim Verlassen des Kiosks die Drohne mit der Ladung und kommt leer zurück.",
+        "Gezieltes Fällen: Die Kerbe bestimmt, wohin der Baum fällt. Er knarrt und zittert, neigt sich langsam und wird dann schneller; beim Aufprall wirbelt er Staub und Blätter auf und schüttelt die Kamera.",
+        "Baumstümpfe lassen sich mit dem Beil entfernen und liefern Brennholz.",
+        "Der Handkarren wird geschoben: bergauf schwer, bremst stark, kippt um und lässt sich aufrichten, und bei schneller Talfahrt fallen Stämme herunter.",
+        "Das Kesselventil und der Sägewerkshebel werden mit der Maus bedient.",
+        "Die Taste Q hebt nutzbare Dinge in der Nähe hervor, und ein festes Schild zeigt Taste und Aktion."
+      ]
+    }
+  },
+  {
     id: "Beta 0.12",
     date: "2026-12",
     status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
