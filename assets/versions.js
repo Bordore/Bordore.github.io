@@ -1,6 +1,67 @@
 // Para publicar una versión nueva: agregá un objeto al PRINCIPIO de la lista.
 window.VERSIONS = [
   {
+    id: "Beta 0.12 Build 3",
+    date: "2026-12",
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
+    notes: {
+      es: [
+        "Caballete de descortezar: el tronco pelado vale más y se seca enseguida; la corteza se vende o se quema en la caldera.",
+        "Aserradero con rodillos: se empuja a mano o con cinta motorizada y carga automática.",
+        "Playa de clasificación con tres corrales por diámetro, que da +15 % a tablas y kits.",
+        "Los edificios se pueden mover y desarmar (devuelve el 75 %), y las zonas prohibidas se ven en rojo al colocar.",
+        "Tobogán por la barranca y malacate con cable que sube los troncos.",
+        "Pedidos de vecinos en un tablón del Kiosco, con premio, reputación y pedidos grandes.",
+        "Peones contratables que caminan a las pilas, tronzan y vuelven con troncos al hombro."
+      ],
+      en: [
+        "Debarking trestle: peeled logs are worth more and dry right away; the bark can be sold or burned in the boiler.",
+        "Roller sawmill: push logs by hand or use a motorized belt with automatic loading.",
+        "Sorting yard with three pens by diameter, giving +15% to boards and kits.",
+        "Buildings can be moved and dismantled (75% refund), and forbidden zones show in red while placing.",
+        "A log slide down the slope and a cable winch that hauls logs up.",
+        "Neighbor orders on a board at the Kiosk, with rewards, reputation and big orders.",
+        "Hireable workers who walk to the piles, chop and come back with logs on their shoulders."
+      ],
+      pt: [
+        "Cavalete de descascar: o tronco descascado vale mais e seca na hora; a casca é vendida ou queimada na caldeira.",
+        "Serraria com roletes: empurra-se à mão ou com esteira motorizada e carga automática.",
+        "Pátio de classificação com três currais por diâmetro, que dá +15% a tábuas e kits.",
+        "As construções podem ser movidas e desmontadas (devolve 75%), e as zonas proibidas aparecem em vermelho ao posicionar.",
+        "Tobogã pela ribanceira e guincho com cabo que sobe os troncos.",
+        "Pedidos dos vizinhos num quadro do Quiosque, com prêmio, reputação e pedidos grandes.",
+        "Peões contratáveis que caminham até as pilhas, cortam e voltam com troncos no ombro."
+      ],
+      zh: [
+        "剥皮架：剥皮原木更值钱且立刻变干；树皮可以出售或在锅炉里烧掉。",
+        "滚轮锯木厂：可以手推，也可以用电动传送带自动上料。",
+        "按直径分为三个围栏的分拣场，木板和套件价格 +15%。",
+        "建筑可以移动和拆除（返还 75%），放置时禁止区域显示为红色。",
+        "沿山坡的滑道，以及用钢缆把原木拉上来的绞盘。",
+        "小卖部的告示板上有邻居订单，带奖励、声望和大订单。",
+        "可雇佣的工人会走到原木堆旁砍料，再扛着原木回来。"
+      ],
+      ru: [
+        "Козлы для окорки: окорённое бревно дороже и сразу высыхает; кору можно продать или сжечь в котле.",
+        "Лесопилка с роликами: брёвна толкают вручную или подают моторизованной лентой с автозагрузкой.",
+        "Сортировочная площадка с тремя загонами по диаметру даёт +15% к доскам и наборам.",
+        "Здания можно перемещать и разбирать (возврат 75%), а запретные зоны подсвечиваются красным при установке.",
+        "Жёлоб по склону и лебёдка с тросом, которая поднимает брёвна.",
+        "Заказы соседей на доске у киоска: награды, репутация и крупные заказы.",
+        "Нанимаемые рабочие идут к штабелям, рубят и возвращаются с брёвнами на плече."
+      ],
+      de: [
+        "Entrindungsbock: Geschälte Stämme sind mehr wert und trocknen sofort; die Rinde wird verkauft oder im Kessel verbrannt.",
+        "Rollensägewerk: Stämme von Hand schieben oder per motorisiertem Band mit automatischer Beladung.",
+        "Sortierplatz mit drei Pferchen nach Durchmesser, gibt +15 % auf Bretter und Bausätze.",
+        "Gebäude lassen sich versetzen und abbauen (75 % zurück), Sperrzonen werden beim Platzieren rot angezeigt.",
+        "Eine Holzrutsche den Hang hinunter und eine Seilwinde, die Stämme hochzieht.",
+        "Aufträge der Nachbarn an einer Tafel am Kiosk, mit Belohnung, Ruf und Großaufträgen.",
+        "Anheuerbare Arbeiter gehen zu den Stapeln, hacken und kommen mit Stämmen auf der Schulter zurück."
+      ]
+    }
+  },
+  {
     id: "Beta 0.12 Build 2",
     date: "2026-12",
     status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
