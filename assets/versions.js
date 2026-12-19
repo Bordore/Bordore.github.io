@@ -1,6 +1,85 @@
 // Para publicar una versión nueva: agregá un objeto al PRINCIPIO de la lista.
 window.VERSIONS = [
   {
+    id: "Beta 0.13",
+    date: "2026-12",
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
+    notes: {
+      es: [
+        "Cuadrilla de tronzado: trabajadores que se ven en el mapa caminan hasta las pilas, tronzan y traen los troncos al hombro (Peón y Cuadrilla ahora son una sola investigación).",
+        "Centro de Investigación por dentro: se entra, tiene ventanas de vidrio y un laboratorio de la madera equipado.",
+        "Kiosco: precios en pantallas adentro y un pallet fijo para dejar y sacar materiales (los troncos mojados se secan solos).",
+        "Cajas de 30 junto a cada máquina: lo producido queda ahí hasta que lo sacás.",
+        "Carreta de mano que te sigue, con su propio lugar de carga (el doble que antes).",
+        "Bolsillos y cinturón: hasta 7 espacios en la barra rápida.",
+        "Pozos con agua en el Cuadrante 3 (bomba y guinche) y una cantera en terrazas en el Cuadrante 4.",
+        "Aserradero y playa de clasificación rehechos; hachazo en arco desde el hombro.",
+        "Música ambiental tranquila con una radio para prenderla o apagarla, sonido nuevo del hachazo, y no llueve bajo techo.",
+        "Farolas: 1 al empezar, 1,5 W cada una. Gráficos en Ultra de entrada cuando la PC lo permite."
+      ],
+      en: [
+        "Chopping crew: workers you can see on the map walk to the piles, chop and carry the logs back on their shoulders (Worker and Crew are now a single research).",
+        "Research Center interior: you can walk in, with glass windows and a fully equipped wood lab.",
+        "Kiosk: prices on screens inside and a fixed pallet to drop off and pick up materials (wet logs dry on their own).",
+        "Crates of 30 next to each machine: output stays there until you take it.",
+        "A hand cart that follows you, with its own cargo space (twice as much as before).",
+        "Pockets and a belt: up to 7 quick bar slots.",
+        "Water wells in Quadrant 3 (pump and winch) and a terraced quarry in Quadrant 4.",
+        "Rebuilt sawmill and sorting yard; the axe swing now arcs from the shoulder.",
+        "Calm ambient music with a radio to turn it on or off, a new axe sound, and no rain under roofs.",
+        "Street lamps: 1 at the start, 1.5 W each. Ultra graphics by default when your PC can handle it."
+      ],
+      pt: [
+        "Equipe de corte: trabalhadores visíveis no mapa caminham até as pilhas, cortam e trazem os troncos no ombro (Peão e Equipe agora são uma só pesquisa).",
+        "Centro de Pesquisa por dentro: dá para entrar, com janelas de vidro e um laboratório da madeira equipado.",
+        "Quiosque: preços em telas lá dentro e um pallet fixo para deixar e retirar materiais (troncos molhados secam sozinhos).",
+        "Caixas de 30 ao lado de cada máquina: a produção fica ali até você retirar.",
+        "Carrinho de mão que te segue, com seu próprio espaço de carga (o dobro de antes).",
+        "Bolsos e cinto: até 7 espaços na barra rápida.",
+        "Poços com água no Quadrante 3 (bomba e guincho) e uma pedreira em terraços no Quadrante 4.",
+        "Serraria e pátio de classificação refeitos; machadada em arco a partir do ombro.",
+        "Música ambiente tranquila com um rádio para ligar ou desligar, som novo da machadada, e não chove sob teto.",
+        "Postes de luz: 1 no início, 1,5 W cada. Gráficos em Ultra por padrão quando o PC aguenta."
+      ],
+      zh: [
+        "伐木队：地图上可见的工人会走到原木堆，砍料后把原木扛回来（雇工和伐木队现在合并为同一项研究）。",
+        "研究中心内部：可以进入，有玻璃窗和设备齐全的木材实验室。",
+        "小卖部：室内屏幕显示价格，并有固定托盘用于存放和取出材料（湿原木会自行晾干）。",
+        "每台机器旁有 30 格箱子：产出会留在那里，直到你取走。",
+        "会跟着你走的手推车，有自己的装载空间（是以前的两倍）。",
+        "口袋和腰带：快捷栏最多 7 格。",
+        "第 3 区有带水的井（水泵和绞车），第 4 区有阶梯式采石场。",
+        "锯木厂和分拣场重做；斧头从肩部挥出弧线。",
+        "安静的环境音乐，可用收音机开关；新的斧头音效；屋檐下不会淋雨。",
+        "路灯：开局 1 盏，每盏 1.5 W。电脑性能允许时默认使用超高画质。"
+      ],
+      ru: [
+        "Бригада рубщиков: рабочие, которых видно на карте, идут к штабелям, рубят и приносят брёвна на плече («Рабочий» и «Бригада» теперь одно исследование).",
+        "Исследовательский центр изнутри: в него можно зайти, есть стеклянные окна и оборудованная лаборатория древесины.",
+        "Киоск: цены на экранах внутри и постоянный поддон, чтобы оставлять и забирать материалы (мокрые брёвна сохнут сами).",
+        "Ящики на 30 у каждой машины: продукция лежит там, пока вы её не заберёте.",
+        "Ручная тележка, которая следует за вами, со своим местом для груза (вдвое больше, чем раньше).",
+        "Карманы и пояс: до 7 ячеек на панели быстрого доступа.",
+        "Колодцы с водой в секторе 3 (насос и лебёдка) и террасный карьер в секторе 4.",
+        "Переделаны лесопилка и сортировочная площадка; удар топором идёт дугой от плеча.",
+        "Спокойная фоновая музыка с радио, чтобы её включать и выключать, новый звук удара топора, под крышей дождь не идёт.",
+        "Фонари: 1 в начале, по 1,5 Вт каждый. Графика Ultra по умолчанию, если ПК позволяет."
+      ],
+      de: [
+        "Holzfällertrupp: Arbeiter, die man auf der Karte sieht, gehen zu den Stapeln, hacken und tragen die Stämme auf der Schulter zurück (Arbeiter und Trupp sind jetzt eine einzige Forschung).",
+        "Forschungszentrum von innen: Man kann hineingehen, mit Glasfenstern und einem ausgestatteten Holzlabor.",
+        "Kiosk: Preise auf Bildschirmen drinnen und eine feste Palette zum Abladen und Abholen von Material (nasse Stämme trocknen von selbst).",
+        "Kisten für 30 neben jeder Maschine: Die Produktion bleibt dort, bis du sie herausnimmst.",
+        "Ein Handkarren, der dir folgt, mit eigenem Laderaum (doppelt so viel wie vorher).",
+        "Taschen und Gürtel: bis zu 7 Plätze in der Schnellleiste.",
+        "Wasserbrunnen in Quadrant 3 (Pumpe und Winde) und ein terrassierter Steinbruch in Quadrant 4.",
+        "Sägewerk und Sortierplatz neu gebaut; der Axthieb schwingt im Bogen aus der Schulter.",
+        "Ruhige Ambient-Musik mit einem Radio zum Ein- und Ausschalten, neuer Axt-Sound, und unter Dächern regnet es nicht.",
+        "Straßenlaternen: 1 zu Beginn, je 1,5 W. Ultra-Grafik standardmäßig, wenn der PC es schafft."
+      ]
+    }
+  },
+  {
     id: "Beta 0.12 Build 3",
     date: "2026-12",
     status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
