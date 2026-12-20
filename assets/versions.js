@@ -15,7 +15,9 @@ window.VERSIONS = [
         "Sonido ambiente: pájaros, grillos y lluvia sobre la chapa.",
         "Accesibilidad: teclas reasignables, tamaño de texto, modo daltonismo y opción de menos movimiento de cámara.",
         "Cintas transportadoras, leña en etapas, embolsadora, mantenimiento (filo, insumos, roturas), camión con balanza, autoelevador, Personal (peones) y gráficos más reales (lonas, madera mojada, niebla, caminos).",
-        "El juego pesa menos: las texturas van comprimidas."
+        "El juego pesa menos: las texturas van comprimidas.",
+        "Cintas transportadoras como en los juegos de fábricas: un clic marca el inicio y otro el fin, la tirada se ve como fantasma verde o rojo con tramos, metros y costo antes de pagar, con modo recta o codo de 90°, y se engancha sola a cajas, otras cintas, la boca de venta, el leñero, la embolsadora y la caldera.",
+        "X dos veces sobre una estructura abre un menú para recolocarla gratis o venderla (devuelve el 75 %)."
       ],
       en: [
         "3 new languages: French, Japanese and Korean. That makes 9, the same as the website.",
@@ -27,7 +29,9 @@ window.VERSIONS = [
         "Ambient sound: birds, crickets and rain on the tin roof.",
         "Accessibility: rebindable keys, text size, colorblind mode and a reduced camera motion option.",
         "Conveyor belts, staged firewood, a bagging machine, maintenance (sharpness, supplies, breakdowns), a truck with a scale, a forklift, Staff (workers) and more realistic graphics (tarps, wet wood, fog, paths).",
-        "Smaller download: textures are now compressed."
+        "Smaller download: textures are now compressed.",
+        "Factory-game-style conveyor belts: one click sets the start and another the end, the whole run shows as a green or red ghost with segments, meters and cost before you pay, with straight or 90° elbow mode, and it snaps on its own to machine crates, other belts, the sales chute, the woodshed, the bagger and the boiler.",
+        "Press X twice on a structure to open a menu to move it for free or sell it (75% refund)."
       ],
       pt: [
         "3 idiomas novos: francês, japonês e coreano. Agora são 9, os mesmos do site.",
@@ -39,7 +43,9 @@ window.VERSIONS = [
         "Som ambiente: pássaros, grilos e chuva no telhado de zinco.",
         "Acessibilidade: teclas remapeáveis, tamanho do texto, modo daltônico e opção de menos movimento de câmera.",
         "Esteiras transportadoras, lenha em etapas, ensacadora, manutenção (fio, insumos, quebras), caminhão com balança, empilhadeira, Pessoal (peões) e gráficos mais reais (lonas, madeira molhada, neblina, caminhos).",
-        "O jogo ficou mais leve: as texturas agora são comprimidas."
+        "O jogo ficou mais leve: as texturas agora são comprimidas.",
+        "Esteiras transportadoras como nos jogos de fábrica: um clique marca o início e outro o fim, o trajeto aparece como fantasma verde ou vermelho com trechos, metros e custo antes de pagar, com modo reto ou cotovelo de 90°, e se encaixa sozinha em caixas, outras esteiras, boca de venda, lenheiro, ensacadora e caldeira.",
+        "X duas vezes sobre uma estrutura abre um menu para reposicioná-la de graça ou vendê-la (devolve 75%)."
       ],
       zh: [
         "新增 3 种语言：法语、日语和韩语。现在共 9 种，与官网相同。",
@@ -51,7 +57,9 @@ window.VERSIONS = [
         "环境音：鸟鸣、蟋蟀声和雨打铁皮屋顶的声音。",
         "无障碍：按键可重新绑定、文字大小、色盲模式以及减少镜头晃动选项。",
         "传送带、分阶段柴火、装袋机、维护（锋利度、耗材、故障）、带地磅的卡车、叉车、人员（工人），以及更真实的画面（篷布、湿木、雾、道路）。",
-        "游戏体积更小：纹理已压缩。"
+        "游戏体积更小：纹理已压缩。",
+        "工厂游戏式传送带：点一下设起点、再点一下设终点，付款前整段会以绿色或红色虚影显示段数、米数和费用；有直线和 90° 拐角模式，并会自动连接机器箱子、其他传送带、售卖口、柴火棚、装袋机和锅炉。",
+        "在建筑上连按两次 X 打开菜单，可免费重新放置或出售（返还 75%）。"
       ],
       ru: [
         "3 новых языка: французский, японский и корейский. Теперь их 9, как и на сайте.",
@@ -63,7 +71,9 @@ window.VERSIONS = [
         "Фоновые звуки: птицы, сверчки и дождь по жестяной крыше.",
         "Доступность: переназначение клавиш, размер текста, режим для дальтоников и опция уменьшенного движения камеры.",
         "Конвейеры, поэтапная заготовка дров, фасовочная машина, обслуживание (заточка, расходники, поломки), грузовик с весами, погрузчик, Персонал (рабочие) и более реалистичная графика (тенты, мокрое дерево, туман, дороги).",
-        "Игра стала легче: текстуры теперь сжаты."
+        "Игра стала легче: текстуры теперь сжаты.",
+        "Конвейеры как в играх про заводы: один клик задаёт начало, другой конец, вся линия видна зелёным или красным призраком с числом секций, метрами и ценой до оплаты, есть прямой режим и угол 90°, и лента сама цепляется к ящикам машин, другим лентам, точке продажи, дровянику, фасовщику и котлу.",
+        "Двойное нажатие X на постройке открывает меню: бесплатно переставить или продать (возврат 75%)."
       ],
       de: [
         "3 neue Sprachen: Französisch, Japanisch und Koreanisch. Damit sind es 9, wie auf der Website.",
@@ -75,7 +85,9 @@ window.VERSIONS = [
         "Umgebungsgeräusche: Vögel, Grillen und Regen auf dem Blechdach.",
         "Barrierefreiheit: frei belegbare Tasten, Textgröße, Farbenblind-Modus und Option für weniger Kamerabewegung.",
         "Förderbänder, Brennholz in Stufen, Absackmaschine, Wartung (Schärfe, Verbrauchsmaterial, Defekte), Lkw mit Waage, Gabelstapler, Personal (Arbeiter) und realistischere Grafik (Planen, nasses Holz, Nebel, Wege).",
-        "Kleinerer Download: Texturen sind jetzt komprimiert."
+        "Kleinerer Download: Texturen sind jetzt komprimiert.",
+        "Förderbänder wie in Fabrikspielen: Ein Klick setzt den Start, ein zweiter das Ende, die ganze Strecke erscheint als grüner oder roter Geist mit Abschnitten, Metern und Kosten vor dem Bezahlen, mit Gerade- oder 90°-Bogen-Modus, und sie dockt selbst an Maschinenkisten, andere Bänder, die Verkaufsrutsche, den Holzschuppen, die Absackmaschine und den Kessel an.",
+        "Zweimal X auf einem Bauwerk öffnet ein Menü, um es kostenlos zu versetzen oder zu verkaufen (75 % zurück)."
       ],
       fr: [
         "3 nouvelles langues : français, japonais et coréen. Cela fait 9, les mêmes que le site.",
@@ -87,7 +99,9 @@ window.VERSIONS = [
         "Ambiance sonore : oiseaux, grillons et pluie sur la tôle.",
         "Accessibilité : touches réassignables, taille du texte, mode daltonien et option de mouvement de caméra réduit.",
         "Tapis roulants, bois de chauffage par étapes, ensacheuse, entretien (affûtage, consommables, pannes), camion avec pont-bascule, chariot élévateur, Personnel (ouvriers) et graphismes plus réalistes (bâches, bois mouillé, brouillard, chemins).",
-        "Le jeu est plus léger : les textures sont désormais compressées."
+        "Le jeu est plus léger : les textures sont désormais compressées.",
+        "Tapis roulants comme dans les jeux d'usine : un clic fixe le début et un autre la fin, toute la ligne apparaît en fantôme vert ou rouge avec tronçons, mètres et coût avant de payer, en mode droit ou coude à 90°, et elle se raccorde seule aux caisses des machines, aux autres tapis, à la goulotte de vente, au bûcher, à l'ensacheuse et à la chaudière.",
+        "Appuyer deux fois sur X sur une structure ouvre un menu pour la déplacer gratuitement ou la vendre (75 % remboursés)."
       ],
       ja: [
         "新しく3言語に対応：フランス語、日本語、韓国語。ウェブサイトと同じ9言語になりました。",
@@ -99,7 +113,9 @@ window.VERSIONS = [
         "環境音：鳥のさえずり、コオロギの声、トタン屋根に当たる雨音。",
         "アクセシビリティ：キー割り当ての変更、文字サイズ、色覚サポートモード、カメラの揺れを抑えるオプション。",
         "ベルトコンベア、段階的な薪づくり、袋詰め機、メンテナンス（刃の切れ味、消耗品、故障）、計量器付きトラック、フォークリフト、人員（作業員）、そしてよりリアルなグラフィック（シート、濡れた木材、霧、道）。",
-        "容量が小さくなりました：テクスチャを圧縮しています。"
+        "容量が小さくなりました：テクスチャを圧縮しています。",
+        "工場系ゲームのようなベルトコンベア：1回目のクリックで始点、2回目で終点。支払い前に全体が緑か赤のゴーストで表示され、区間数・メートル・費用がわかります。直線モードと90°コーナーモードがあり、機械の箱、他のベルト、販売口、薪置き場、袋詰め機、ボイラーに自動で接続します。",
+        "建物の上でXを2回押すとメニューが開き、無料で配置し直すか売却できます（75%返却）。"
       ],
       ko: [
         "새 언어 3개: 프랑스어, 일본어, 한국어. 이제 웹사이트와 같은 9개 언어입니다.",
@@ -111,7 +127,9 @@ window.VERSIONS = [
         "환경음: 새소리, 귀뚜라미 소리, 양철 지붕에 떨어지는 빗소리.",
         "접근성: 키 재지정, 글자 크기, 색각 이상 모드, 카메라 움직임 줄이기 옵션.",
         "컨베이어 벨트, 단계별 장작 작업, 포장기, 유지 보수(날 상태, 소모품, 고장), 계량대 트럭, 지게차, 인력(일꾼), 더 사실적인 그래픽(방수포, 젖은 나무, 안개, 길).",
-        "게임 용량 감소: 텍스처를 압축했습니다."
+        "게임 용량 감소: 텍스처를 압축했습니다.",
+        "공장 게임 같은 컨베이어 벨트: 한 번 클릭하면 시작점, 다시 클릭하면 끝점. 결제 전에 전체 구간이 초록색 또는 빨간색 미리보기로 구간 수, 미터, 비용과 함께 표시되며, 직선 모드와 90° 꺾임 모드가 있고, 기계 상자, 다른 벨트, 판매구, 장작 창고, 포장기, 보일러에 자동으로 연결됩니다.",
+        "구조물 위에서 X를 두 번 누르면 메뉴가 열려 무료로 다시 배치하거나 판매할 수 있습니다 (75% 환급)."
       ]
     }
   },
