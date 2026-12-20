@@ -3,7 +3,7 @@ window.VERSIONS = [
   {
     id: "Beta 0.13",
     date: "2026-12",
-    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
     notes: {
       es: [
         "Cuadrilla de tronzado: trabajadores que se ven en el mapa caminan hasta las pilas, tronzan y traen los troncos al hombro (Peón y Cuadrilla ahora son una sola investigación).",
@@ -76,13 +76,49 @@ window.VERSIONS = [
         "Sägewerk und Sortierplatz neu gebaut; der Axthieb schwingt im Bogen aus der Schulter.",
         "Ruhige Ambient-Musik mit einem Radio zum Ein- und Ausschalten, neuer Axt-Sound, und unter Dächern regnet es nicht.",
         "Straßenlaternen: 1 zu Beginn, je 1,5 W. Ultra-Grafik standardmäßig, wenn der PC es schafft."
+      ],
+      fr: [
+        "Équipe de tronçonnage : des ouvriers visibles sur la carte marchent jusqu'aux piles, coupent et rapportent les troncs sur l'épaule (Ouvrier et Équipe ne forment plus qu'une seule recherche).",
+        "Intérieur du Centre de recherche : on peut y entrer, avec des fenêtres vitrées et un laboratoire du bois équipé.",
+        "Kiosque : prix affichés sur des écrans à l'intérieur et une palette fixe pour déposer et reprendre des matériaux (les troncs mouillés sèchent tout seuls).",
+        "Caisses de 30 à côté de chaque machine : la production y reste jusqu'à ce que vous la récupériez.",
+        "Une charrette à bras qui vous suit, avec son propre espace de chargement (deux fois plus qu'avant).",
+        "Poches et ceinture : jusqu'à 7 emplacements dans la barre rapide.",
+        "Puits d'eau dans le quadrant 3 (pompe et treuil) et une carrière en terrasses dans le quadrant 4.",
+        "Scierie et parc de tri refaits ; le coup de hache part de l'épaule en arc.",
+        "Musique d'ambiance calme avec une radio pour l'allumer ou l'éteindre, nouveau son de hache, et il ne pleut plus sous les toits.",
+        "Lampadaires : 1 au départ, 1,5 W chacun. Graphismes en Ultra par défaut quand le PC le permet."
+      ],
+      ja: [
+        "伐採班：マップ上に見える作業員が丸太の山まで歩き、切り出して丸太を肩に担いで戻ってきます（「作業員」と「作業班」は1つの研究に統合）。",
+        "研究センターの内部：中に入れるようになり、ガラス窓と設備の整った木材ラボがあります。",
+        "売店：店内の画面に価格を表示。資材を置いたり取ったりできる固定パレットを設置（濡れた丸太は自然に乾きます）。",
+        "各機械の横に30個入りの箱：生産物は取り出すまでそこに残ります。",
+        "あなたについてくる手押し車。専用の積載スペース付き（以前の2倍）。",
+        "ポケットとベルト：クイックバーが最大7枠に。",
+        "エリア3に水の出る井戸（ポンプとウインチ）、エリア4に段々状の採石場。",
+        "製材所と仕分け場を作り直し、斧は肩から弧を描いて振るようになりました。",
+        "ラジオでオン・オフできる穏やかな環境音楽、新しい斧の音、屋根の下では雨に濡れません。",
+        "街灯：最初は1本、1本あたり1.5 W。PCの性能が足りればグラフィックは最初からウルトラ。"
+      ],
+      ko: [
+        "벌목 작업반: 지도에 보이는 일꾼들이 통나무 더미로 걸어가 자르고, 통나무를 어깨에 메고 돌아옵니다 (일꾼과 작업반이 하나의 연구로 통합).",
+        "연구 센터 내부: 안으로 들어갈 수 있고, 유리창과 장비를 갖춘 목재 연구실이 있습니다.",
+        "키오스크: 안쪽 화면에 가격 표시, 자재를 두고 꺼낼 수 있는 고정 팔레트 (젖은 통나무는 저절로 마릅니다).",
+        "각 기계 옆 30칸 상자: 생산물은 꺼낼 때까지 그곳에 남습니다.",
+        "당신을 따라오는 손수레, 전용 적재 공간 포함 (이전의 두 배).",
+        "주머니와 벨트: 퀵바 최대 7칸.",
+        "구역 3에 물이 나오는 우물 (펌프와 윈치), 구역 4에 계단식 채석장.",
+        "제재소와 분류장 재제작, 도끼질이 어깨에서 호를 그리며 나갑니다.",
+        "라디오로 켜고 끌 수 있는 잔잔한 배경 음악, 새로운 도끼 소리, 지붕 아래에서는 비를 맞지 않습니다.",
+        "가로등: 시작 시 1개, 개당 1.5 W. PC 사양이 되면 그래픽이 기본으로 울트라."
       ]
     }
   },
   {
     id: "Beta 0.12 Build 3",
     date: "2026-12",
-    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
     notes: {
       es: [
         "Caballete de descortezar: el tronco pelado vale más y se seca enseguida; la corteza se vende o se quema en la caldera.",
@@ -137,13 +173,40 @@ window.VERSIONS = [
         "Eine Holzrutsche den Hang hinunter und eine Seilwinde, die Stämme hochzieht.",
         "Aufträge der Nachbarn an einer Tafel am Kiosk, mit Belohnung, Ruf und Großaufträgen.",
         "Anheuerbare Arbeiter gehen zu den Stapeln, hacken und kommen mit Stämmen auf der Schulter zurück."
+      ],
+      fr: [
+        "Chevalet d'écorçage : le tronc écorcé vaut plus et sèche tout de suite ; l'écorce se vend ou se brûle dans la chaudière.",
+        "Scierie à rouleaux : on pousse les troncs à la main ou avec un tapis motorisé à chargement automatique.",
+        "Parc de tri avec trois enclos par diamètre, qui donne +15 % aux planches et aux kits.",
+        "Les bâtiments peuvent être déplacés et démontés (75 % remboursés), et les zones interdites apparaissent en rouge pendant le placement.",
+        "Un toboggan le long de la falaise et un treuil à câble qui remonte les troncs.",
+        "Commandes des voisins sur un tableau du Kiosque, avec récompenses, réputation et grosses commandes.",
+        "Des ouvriers à embaucher qui marchent jusqu'aux piles, coupent et reviennent avec des troncs sur l'épaule."
+      ],
+      ja: [
+        "皮むき台：皮をむいた丸太は高く売れ、すぐに乾きます。樹皮は売るか、ボイラーで燃やせます。",
+        "ローラー式製材所：丸太を手で押すか、自動積み込み付きの電動ベルトで送ります。",
+        "直径別に3つの囲いがある仕分け場。板材とキットが+15%。",
+        "建物を移動・解体できるように（75%返却）。配置中は禁止エリアが赤く表示されます。",
+        "崖を下る丸太滑り台と、丸太を引き上げるケーブル式ウインチ。",
+        "売店の掲示板に近所の人からの注文。報酬、評判、大口注文あり。",
+        "雇える作業員が丸太の山まで歩き、切り出して丸太を肩に担いで戻ってきます。"
+      ],
+      ko: [
+        "껍질 벗기기 작업대: 껍질을 벗긴 통나무는 더 비싸고 바로 마릅니다. 나무껍질은 팔거나 보일러에서 태울 수 있습니다.",
+        "롤러 제재소: 통나무를 손으로 밀거나 자동 적재되는 전동 벨트를 사용합니다.",
+        "지름별 우리 3개가 있는 분류장, 판재와 키트 +15%.",
+        "건물을 옮기고 해체할 수 있으며 (75% 환급), 배치할 때 금지 구역이 빨간색으로 표시됩니다.",
+        "절벽을 따라 내려가는 통나무 미끄럼틀과 통나무를 끌어올리는 케이블 윈치.",
+        "키오스크 게시판의 이웃 주문: 보상, 평판, 대량 주문.",
+        "고용할 수 있는 일꾼들이 통나무 더미로 걸어가 자르고 통나무를 어깨에 메고 돌아옵니다."
       ]
     }
   },
   {
     id: "Beta 0.12 Build 2",
     date: "2026-12",
-    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
     notes: {
       es: [
         "Las manos y brazos de la manivela ahora son los mismos para todo: hacha, troncos, carro y controles.",
@@ -204,13 +267,43 @@ window.VERSIONS = [
         "Der Handkarren wird geschoben: bergauf schwer, bremst stark, kippt um und lässt sich aufrichten, und bei schneller Talfahrt fallen Stämme herunter.",
         "Das Kesselventil und der Sägewerkshebel werden mit der Maus bedient.",
         "Die Taste Q hebt nutzbare Dinge in der Nähe hervor, und ein festes Schild zeigt Taste und Aktion."
+      ],
+      fr: [
+        "Les mains et les bras de la manivelle servent désormais à tout : hachette, troncs, charrette et commandes.",
+        "La manivelle donne 1 Wh toutes les 15 s au début, et les engrenages doublent ce chiffre à chaque niveau.",
+        "Après une vente, en sortant du Kiosque, le drone décolle avec la cargaison et revient à vide.",
+        "Abattage dirigé : l'entaille décide où tombe l'arbre. Il craque et tremble, penche lentement puis accélère ; à l'impact, il soulève poussière et feuilles et secoue la caméra.",
+        "Les souches s'arrachent à coups de hache et donnent du bois de chauffage.",
+        "La charrette à bras se pousse : elle peine en montée, freine fort, se renverse et se redresse, et des troncs tombent si vous descendez trop vite.",
+        "La vanne de la chaudière et le levier de la scierie se manipulent à la souris.",
+        "La touche Q met en évidence ce qui est utilisable à proximité, et un panneau fixe indique la touche et l'action."
+      ],
+      ja: [
+        "クランクの手と腕を、斧・丸太・荷車・操作のすべてで共通に使うようになりました。",
+        "クランクは最初15秒ごとに1 Wh、ギアのレベルが上がるごとに倍増します。",
+        "売却後、売店を出るとドローンが荷物を積んで飛び立ち、空で戻ってきます。",
+        "方向を決めた伐採：受け口で倒れる方向が決まります。倒れる前にきしんで揺れ、ゆっくり傾いてから加速。地面に当たると土ぼこりと葉が舞い、カメラが揺れます。",
+        "切り株は斧で掘り起こせ、薪になります。",
+        "手押し車は押して運びます：上り坂は重く、ブレーキは強く、横転しても起こせます。下り坂で速すぎると丸太が落ちます。",
+        "ボイラーのバルブと製材所のレバーはマウスで操作します。",
+        "Qキーで近くの使えるものを強調表示。キーと動作を示す固定の案内も表示されます。"
+      ],
+      ko: [
+        "크랭크의 손과 팔을 이제 도끼, 통나무, 수레, 조작 등 모든 곳에 사용합니다.",
+        "크랭크는 처음에 15초마다 1 Wh를 만들고, 기어 레벨마다 두 배가 됩니다.",
+        "판매 후 키오스크를 나서면 드론이 화물을 싣고 이륙했다가 빈 채로 돌아옵니다.",
+        "방향 벌목: 홈을 파는 위치로 나무가 쓰러질 방향이 정해집니다. 쓰러지기 전 삐걱이며 떨리고, 천천히 기울다가 가속하며, 땅에 부딪히면 먼지와 잎이 날리고 카메라가 흔들립니다.",
+        "그루터기는 도끼로 파낼 수 있고 장작이 됩니다.",
+        "손수레는 밀어서 움직입니다: 오르막은 힘들고, 브레이크는 세며, 넘어지면 다시 세울 수 있고, 내리막을 빨리 달리면 통나무가 떨어집니다.",
+        "보일러 밸브와 제재소 레버는 마우스로 조작합니다.",
+        "Q 키로 주변의 사용 가능한 물건을 강조하고, 키와 동작을 알려 주는 고정 안내가 표시됩니다."
       ]
     }
   },
   {
     id: "Beta 0.12",
     date: "2026-12",
-    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
     notes: {
       es: [
         "Barra rápida de 4 espacios y un hacha clavada en un tocón que hay que agarrar. Al principio sale 1 tronco por golpe.",
@@ -337,13 +430,76 @@ window.VERSIONS = [
         "Realistischere Bäume mit Wurzeln, Ästen und dichter Krone.",
         "Zentrierte Schnellleiste und neues Beil-Symbol.",
         "Fehlerbehebungen: Gebäude lassen sich nicht mehr auf Totem, Klotz oder Laternen setzen, und beschädigte Spielstände laden robuster."
+      ],
+      fr: [
+        "Barre rapide à 4 emplacements et une hachette plantée dans une souche qu'il faut saisir. Au début, chaque coup donne 1 tronc.",
+        "Transport à acheter : brouette, charrettes, charrette à cheval, tracteur et camions.",
+        "Le Kiosque est désormais un dépôt d'achat de bois, avec un terminal de vente, un tableau des prix et un drone cargo.",
+        "Un totem avec les statistiques et l'avancement de chaque quadrant.",
+        "Piles triangulaires qui continuent sous terre dans une fosse.",
+        "Arbres abattables : ils tombent, laissent des troncs au sol et ne repoussent jamais.",
+        "Copeaux, sciure et entailles visibles en coupant, plus une manivelle animée.",
+        "Grillage entre les quadrants et un mur de briques au bord de la carte.",
+        "Centre de recherche, lampadaires et banc de batteries réalistes. L'énergie se mesure en W et Wh.",
+        "Soleil, lune avec ses phases, étoiles et nouveaux sons.",
+        "Bras complets avec épaule, coude et avant-bras qui se plient naturellement ; la manivelle se tourne debout et à deux mains.",
+        "Un gros billot de fendage : on retire la hachette et on la replante.",
+        "Un totem électrique avec un écran de statistiques et de quadrants à côté du Kiosque.",
+        "On peut entrer dans le Kiosque, et le terminal de vente est à l'intérieur.",
+        "Image plus douce et sans grain.",
+        "Les piles reposent sur une fosse pleine de troncs.",
+        "Arbres plus réalistes, avec racines, branches et feuillage dense.",
+        "Barre rapide centrée et nouvelle icône de hachette.",
+        "Corrections : impossible de placer des bâtiments sur le totem, le billot ou les lampadaires, et le chargement des sauvegardes endommagées est plus robuste."
+      ],
+      ja: [
+        "4枠のクイックバーと、切り株に刺さった手斧（まず手に取る必要あり）。最初は1回の打撃で丸太1本。",
+        "購入できる運搬手段：手押し車、荷車、馬車、トラクター、トラック。",
+        "売店が木材買取所に。販売端末、価格ボード、貨物ドローン付き。",
+        "統計と各エリアの進行状況を表示するトーテム。",
+        "地下の穴まで続く三角形の丸太の山。",
+        "木を伐採可能に：倒れて地面に丸太を残し、二度と生えてきません。",
+        "伐採時の木くず、おがくず、切り口の表現と、アニメーション付きの手回しクランク。",
+        "エリア間の金網フェンスと、マップの端のレンガ塀。",
+        "リアルな研究センター、街灯、バッテリーバンク。電力は W と Wh で表示。",
+        "太陽、満ち欠けする月、星、そして新しいサウンド。",
+        "肩・肘・前腕が自然に曲がる腕。クランクは立ったまま両手で回します。",
+        "大きな薪割り台：手斧を抜いて、また刺し直せます。",
+        "売店の横に、統計とエリアの画面を備えた電子トーテム。",
+        "売店の中に入れるようになり、販売端末は店内に。",
+        "粒子感のない、より滑らかな映像。",
+        "丸太の山が、丸太で満ちた穴の上に載るように。",
+        "根、枝、茂った樹冠を持つ、よりリアルな木。",
+        "クイックバーを中央に配置し、手斧のアイコンを新しく。",
+        "修正：トーテム、薪割り台、街灯の上に建物を置けないように。破損したセーブデータの読み込みもより安定。"
+      ],
+      ko: [
+        "4칸 퀵바와 그루터기에 박힌 손도끼 (먼저 집어야 함). 처음에는 한 번 칠 때 통나무 1개.",
+        "구매 가능한 운송 수단: 손수레, 수레, 마차, 트랙터, 트럭.",
+        "키오스크가 목재 매입소로 바뀌었습니다: 판매 단말기, 가격표, 화물 드론.",
+        "통계와 각 구역의 진행 상황을 보여 주는 토템.",
+        "땅속 구덩이까지 이어지는 삼각형 통나무 더미.",
+        "벨 수 있는 나무: 쓰러지면 땅에 통나무를 남기고 다시 자라지 않습니다.",
+        "벌목 시 나뭇조각, 톱밥, 절단 자국 표현과 애니메이션 손 크랭크.",
+        "구역 사이 철망 울타리와 지도 가장자리의 벽돌 담.",
+        "사실적인 연구 센터, 가로등, 배터리 뱅크. 전력은 W와 Wh로 측정합니다.",
+        "태양, 위상이 바뀌는 달, 별, 새로운 사운드.",
+        "어깨, 팔꿈치, 팔뚝이 자연스럽게 굽는 팔. 크랭크는 서서 두 손으로 돌립니다.",
+        "커다란 장작 패기 받침대: 손도끼를 뽑았다가 다시 박을 수 있습니다.",
+        "키오스크 옆에 통계와 구역 화면이 있는 전자 토템.",
+        "키오스크 안으로 들어갈 수 있고, 판매 단말기는 안에 있습니다.",
+        "노이즈 없이 더 부드러운 화면.",
+        "통나무 더미가 통나무로 가득 찬 구덩이 위에 놓입니다.",
+        "뿌리, 가지, 무성한 수관을 가진 더 사실적인 나무.",
+        "가운데로 옮긴 퀵바와 새 손도끼 아이콘.",
+        "수정: 토템, 받침대, 가로등 위에 건물을 놓을 수 없게 했고, 손상된 세이브 불러오기가 더 안정적입니다."
       ]
     }
   },
   {
     id: "Beta 0.11",
     date: "2026-12",
-    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
     notes: {
       es: [
         "Optimización de rendimiento: el juego corre fluido en PCs con video integrado.",
@@ -368,13 +524,25 @@ window.VERSIONS = [
       de: [
         "Leistungsoptimierung: Das Spiel läuft flüssig auf PCs mit integrierter Grafik.",
         "5 Grafikstufen mit automatischer PC-Erkennung und einem kurzen Test im Ladebildschirm."
+      ],
+      fr: [
+        "Optimisation des performances : le jeu tourne de façon fluide sur les PC à graphismes intégrés.",
+        "5 niveaux de qualité graphique avec détection automatique du PC et un test rapide sur l'écran de chargement."
+      ],
+      ja: [
+        "パフォーマンス最適化：内蔵グラフィックのPCでも快適に動作。",
+        "5段階の画質設定。PCを自動判別し、ロード画面で簡単なテストを実施。"
+      ],
+      ko: [
+        "성능 최적화: 내장 그래픽 PC에서도 부드럽게 실행됩니다.",
+        "PC 자동 감지와 로딩 화면의 간단한 테스트를 갖춘 5단계 그래픽 품질."
       ]
     }
   },
   {
     id: "Beta 0.1",
     date: "2026-12",
-    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar" },
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
     notes: {
       es: [
         "Primer prototipo jugable en primera persona, con las manos visibles.",
@@ -411,6 +579,24 @@ window.VERSIONS = [
         "Stapel mit dem Beil zerlegen, physikalisch rollende Stämme und Verkauf am Kiosk.",
         "Hauptmenü, Spielstand speichern und 6 Sprachen.",
         "Grafik-Leistungseinstellungen und ein filmischer Ladebildschirm."
+      ],
+      fr: [
+        "Premier prototype jouable à la première personne, avec les mains visibles.",
+        "Couper des piles de troncs à la hachette, troncs qui roulent avec la physique et vente au Kiosque.",
+        "Menu principal, sauvegarde et 6 langues.",
+        "Réglages de performances graphiques et écran de chargement cinématique."
+      ],
+      ja: [
+        "手が見える、初めてのプレイ可能な一人称プロトタイプ。",
+        "手斧で丸太の山を切り出し、物理で転がる丸太、売店での販売。",
+        "メインメニュー、セーブ機能、6言語対応。",
+        "グラフィック性能設定と映画風のロード画面。"
+      ],
+      ko: [
+        "손이 보이는 첫 플레이 가능한 1인칭 프로토타입.",
+        "손도끼로 통나무 더미 자르기, 물리로 구르는 통나무, 키오스크 판매.",
+        "메인 메뉴, 저장 기능, 6개 언어.",
+        "그래픽 성능 설정과 영화 같은 로딩 화면."
       ]
     }
   }
