@@ -1,6 +1,121 @@
 // Para publicar una versión nueva: agregá un objeto al PRINCIPIO de la lista.
 window.VERSIONS = [
   {
+    id: "Beta 0.13 Build 3",
+    date: "2026-12",
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
+    notes: {
+      es: [
+        "3 idiomas nuevos: francés, japonés y coreano. Ya son 9, los mismos que la web.",
+        "Tutorial guiado para los primeros 15 minutos: 9 objetivos con un premio cada uno.",
+        "Motosierra: corta mucho más rápido que el hacha. Gasta nafta y aceite de cadena, y la cadena se afila con lima en el banco de trabajo.",
+        "Tractor con carro forestal y grúa con grapo: va solo a las pilas lejanas, carga con la grúa y trae los troncos al acopio.",
+        "Mercado vivo: si vendés mucho de golpe, el precio baja y después se recupera.",
+        "Estaciones del año: precios y secado distintos, árboles dorados en otoño y pasto seco en verano.",
+        "Sonido ambiente: pájaros, grillos y lluvia sobre la chapa.",
+        "Accesibilidad: teclas reasignables, tamaño de texto, modo daltonismo y opción de menos movimiento de cámara.",
+        "Cintas transportadoras, leña en etapas, embolsadora, mantenimiento (filo, insumos, roturas), camión con balanza, autoelevador, Personal (peones) y gráficos más reales (lonas, madera mojada, niebla, caminos).",
+        "El juego pesa menos: las texturas van comprimidas."
+      ],
+      en: [
+        "3 new languages: French, Japanese and Korean. That makes 9, the same as the website.",
+        "Guided tutorial for the first 15 minutes: 9 goals, each with a reward.",
+        "Chainsaw: cuts much faster than the axe. It uses fuel and chain oil, and you sharpen the chain with a file at the workbench.",
+        "Tractor with a forestry trailer and a grapple crane: it drives itself to distant piles, loads with the crane and brings the logs back to the yard.",
+        "Living market: sell a lot at once and the price drops, then recovers.",
+        "Seasons: different prices and drying, golden trees in autumn and dry grass in summer.",
+        "Ambient sound: birds, crickets and rain on the tin roof.",
+        "Accessibility: rebindable keys, text size, colorblind mode and a reduced camera motion option.",
+        "Conveyor belts, staged firewood, a bagging machine, maintenance (sharpness, supplies, breakdowns), a truck with a scale, a forklift, Staff (workers) and more realistic graphics (tarps, wet wood, fog, paths).",
+        "Smaller download: textures are now compressed."
+      ],
+      pt: [
+        "3 idiomas novos: francês, japonês e coreano. Agora são 9, os mesmos do site.",
+        "Tutorial guiado para os primeiros 15 minutos: 9 objetivos, cada um com um prêmio.",
+        "Motosserra: corta muito mais rápido que o machado. Gasta gasolina e óleo de corrente, e a corrente é afiada com lima na bancada.",
+        "Trator com carreta florestal e grua com garra: vai sozinho às pilhas distantes, carrega com a grua e traz os troncos ao pátio.",
+        "Mercado vivo: se você vender muito de uma vez, o preço cai e depois se recupera.",
+        "Estações do ano: preços e secagem diferentes, árvores douradas no outono e grama seca no verão.",
+        "Som ambiente: pássaros, grilos e chuva no telhado de zinco.",
+        "Acessibilidade: teclas remapeáveis, tamanho do texto, modo daltônico e opção de menos movimento de câmera.",
+        "Esteiras transportadoras, lenha em etapas, ensacadora, manutenção (fio, insumos, quebras), caminhão com balança, empilhadeira, Pessoal (peões) e gráficos mais reais (lonas, madeira molhada, neblina, caminhos).",
+        "O jogo ficou mais leve: as texturas agora são comprimidas."
+      ],
+      zh: [
+        "新增 3 种语言：法语、日语和韩语。现在共 9 种，与官网相同。",
+        "前 15 分钟的引导教程：9 个目标，每个都有奖励。",
+        "电锯：比斧头快得多。会消耗汽油和链条油，链条要在工作台上用锉刀打磨。",
+        "带林业拖车和抓斗吊臂的拖拉机：自动开到远处的原木堆，用吊臂装车，把原木运回堆场。",
+        "动态市场：一次卖太多价格会下跌，之后再慢慢恢复。",
+        "四季：价格和晾干速度各不相同，秋天树叶金黄，夏天草地干枯。",
+        "环境音：鸟鸣、蟋蟀声和雨打铁皮屋顶的声音。",
+        "无障碍：按键可重新绑定、文字大小、色盲模式以及减少镜头晃动选项。",
+        "传送带、分阶段柴火、装袋机、维护（锋利度、耗材、故障）、带地磅的卡车、叉车、人员（工人），以及更真实的画面（篷布、湿木、雾、道路）。",
+        "游戏体积更小：纹理已压缩。"
+      ],
+      ru: [
+        "3 новых языка: французский, японский и корейский. Теперь их 9, как и на сайте.",
+        "Обучение на первые 15 минут: 9 целей, за каждую награда.",
+        "Бензопила: режет намного быстрее топора. Расходует бензин и цепное масло, а цепь затачивается напильником на верстаке.",
+        "Трактор с лесовозным прицепом и манипулятором с захватом: сам едет к дальним штабелям, грузит краном и привозит брёвна на склад.",
+        "Живой рынок: если продать много сразу, цена падает, а потом восстанавливается.",
+        "Времена года: разные цены и скорость сушки, золотые деревья осенью и сухая трава летом.",
+        "Фоновые звуки: птицы, сверчки и дождь по жестяной крыше.",
+        "Доступность: переназначение клавиш, размер текста, режим для дальтоников и опция уменьшенного движения камеры.",
+        "Конвейеры, поэтапная заготовка дров, фасовочная машина, обслуживание (заточка, расходники, поломки), грузовик с весами, погрузчик, Персонал (рабочие) и более реалистичная графика (тенты, мокрое дерево, туман, дороги).",
+        "Игра стала легче: текстуры теперь сжаты."
+      ],
+      de: [
+        "3 neue Sprachen: Französisch, Japanisch und Koreanisch. Damit sind es 9, wie auf der Website.",
+        "Geführtes Tutorial für die ersten 15 Minuten: 9 Ziele mit je einer Belohnung.",
+        "Kettensäge: schneidet viel schneller als die Axt. Sie verbraucht Benzin und Kettenöl, und die Kette wird an der Werkbank mit der Feile geschärft.",
+        "Traktor mit Rückewagen und Greiferkran: fährt selbst zu weit entfernten Stapeln, lädt mit dem Kran und bringt die Stämme zum Lager.",
+        "Lebendiger Markt: Wer viel auf einmal verkauft, drückt den Preis, der sich danach wieder erholt.",
+        "Jahreszeiten: unterschiedliche Preise und Trocknung, goldene Bäume im Herbst und trockenes Gras im Sommer.",
+        "Umgebungsgeräusche: Vögel, Grillen und Regen auf dem Blechdach.",
+        "Barrierefreiheit: frei belegbare Tasten, Textgröße, Farbenblind-Modus und Option für weniger Kamerabewegung.",
+        "Förderbänder, Brennholz in Stufen, Absackmaschine, Wartung (Schärfe, Verbrauchsmaterial, Defekte), Lkw mit Waage, Gabelstapler, Personal (Arbeiter) und realistischere Grafik (Planen, nasses Holz, Nebel, Wege).",
+        "Kleinerer Download: Texturen sind jetzt komprimiert."
+      ],
+      fr: [
+        "3 nouvelles langues : français, japonais et coréen. Cela fait 9, les mêmes que le site.",
+        "Tutoriel guidé pour les 15 premières minutes : 9 objectifs avec une récompense chacun.",
+        "Tronçonneuse : coupe bien plus vite que la hache. Elle consomme de l'essence et de l'huile de chaîne, et la chaîne s'affûte à la lime sur l'établi.",
+        "Tracteur avec remorque forestière et grue à grappin : il va seul jusqu'aux piles éloignées, charge avec la grue et rapporte les troncs au dépôt.",
+        "Marché vivant : si vous vendez beaucoup d'un coup, le prix baisse puis remonte.",
+        "Saisons : prix et séchage différents, arbres dorés en automne et herbe sèche en été.",
+        "Ambiance sonore : oiseaux, grillons et pluie sur la tôle.",
+        "Accessibilité : touches réassignables, taille du texte, mode daltonien et option de mouvement de caméra réduit.",
+        "Tapis roulants, bois de chauffage par étapes, ensacheuse, entretien (affûtage, consommables, pannes), camion avec pont-bascule, chariot élévateur, Personnel (ouvriers) et graphismes plus réalistes (bâches, bois mouillé, brouillard, chemins).",
+        "Le jeu est plus léger : les textures sont désormais compressées."
+      ],
+      ja: [
+        "新しく3言語に対応：フランス語、日本語、韓国語。ウェブサイトと同じ9言語になりました。",
+        "最初の15分間のガイド付きチュートリアル：9つの目標と、それぞれの報酬。",
+        "チェーンソー：斧よりはるかに速く切れます。燃料とチェーンオイルを消費し、チェーンは作業台でヤスリを使って研ぎます。",
+        "林業用トレーラーとグラップルクレーン付きのトラクター：遠くの丸太の山まで自動で向かい、クレーンで積み込んで集積場まで運びます。",
+        "変動する市場：一度に大量に売ると値段が下がり、その後回復します。",
+        "四季：季節ごとに価格と乾燥速度が変化。秋は木々が黄金色に、夏は草が枯れます。",
+        "環境音：鳥のさえずり、コオロギの声、トタン屋根に当たる雨音。",
+        "アクセシビリティ：キー割り当ての変更、文字サイズ、色覚サポートモード、カメラの揺れを抑えるオプション。",
+        "ベルトコンベア、段階的な薪づくり、袋詰め機、メンテナンス（刃の切れ味、消耗品、故障）、計量器付きトラック、フォークリフト、人員（作業員）、そしてよりリアルなグラフィック（シート、濡れた木材、霧、道）。",
+        "容量が小さくなりました：テクスチャを圧縮しています。"
+      ],
+      ko: [
+        "새 언어 3개: 프랑스어, 일본어, 한국어. 이제 웹사이트와 같은 9개 언어입니다.",
+        "처음 15분을 위한 안내 튜토리얼: 목표 9개, 목표마다 보상.",
+        "전기톱: 도끼보다 훨씬 빨리 자릅니다. 휘발유와 체인 오일을 쓰고, 체인은 작업대에서 줄로 갈아야 합니다.",
+        "임업용 트레일러와 집게 크레인이 달린 트랙터: 먼 통나무 더미까지 알아서 가서 크레인으로 싣고 통나무를 야적장으로 가져옵니다.",
+        "살아 있는 시장: 한꺼번에 많이 팔면 가격이 내려갔다가 다시 회복됩니다.",
+        "계절: 가격과 건조 속도가 달라지고, 가을에는 나무가 금빛으로, 여름에는 풀이 마릅니다.",
+        "환경음: 새소리, 귀뚜라미 소리, 양철 지붕에 떨어지는 빗소리.",
+        "접근성: 키 재지정, 글자 크기, 색각 이상 모드, 카메라 움직임 줄이기 옵션.",
+        "컨베이어 벨트, 단계별 장작 작업, 포장기, 유지 보수(날 상태, 소모품, 고장), 계량대 트럭, 지게차, 인력(일꾼), 더 사실적인 그래픽(방수포, 젖은 나무, 안개, 길).",
+        "게임 용량 감소: 텍스처를 압축했습니다."
+      ]
+    }
+  },
+  {
     id: "Beta 0.13",
     date: "2026-12",
     status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
