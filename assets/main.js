@@ -1,8 +1,8 @@
 const I18N = {
   es: {
-    k_gal:"Beta 0.13", h_gal:"Capturas",
+    k_gal:"Beta 0.13 Build 3", h_gal:"Capturas",
     nav_game:"El juego", nav_how:"Cómo se juega", nav_versions:"Versiones", nav_follow:"Seguinos",
-    badge:"Beta 0.13 · en desarrollo",
+    badge:"Beta 0.13 Build 3 · en desarrollo",
     tagline:"Una hectárea de lagos y lomas tapada por 170 millones de troncos ya talados. Empezás con una hachita. Terminás con una industria entera.",
     counter_label:"troncos por despejar",
     cta_wish:"Wishlist en Steam (pronto)", cta_versions:"Ver los avances",
@@ -26,9 +26,9 @@ const I18N = {
     footer:"Cortarlo todo !!! · Un juego de Daroan26 · Hecho con Godot Engine"
   },
   en: {
-    k_gal:"Beta 0.13", h_gal:"Screenshots",
+    k_gal:"Beta 0.13 Build 3", h_gal:"Screenshots",
     nav_game:"The game", nav_how:"How to play", nav_versions:"Updates", nav_follow:"Follow",
-    badge:"Beta 0.13 · in development",
+    badge:"Beta 0.13 Build 3 · in development",
     tagline:"One hectare of lakes and hills buried under 170 million felled logs. You start with a tiny hatchet. You end with a whole industry.",
     counter_label:"logs to clear",
     cta_wish:"Wishlist on Steam (soon)", cta_versions:"See the progress",
@@ -52,9 +52,9 @@ const I18N = {
     footer:"Cortarlo todo !!! · A game by Daroan26 · Made with Godot Engine"
   },
   pt: {
-    k_gal:"Beta 0.13", h_gal:"Capturas de tela",
+    k_gal:"Beta 0.13 Build 3", h_gal:"Capturas de tela",
     nav_game:"O jogo", nav_how:"Como jogar", nav_versions:"Versões", nav_follow:"Siga",
-    badge:"Beta 0.13 · em desenvolvimento",
+    badge:"Beta 0.13 Build 3 · em desenvolvimento",
     tagline:"Um hectare de lagos e colinas soterrado por 170 milhões de troncos já cortados. Você começa com uma machadinha. Termina com uma indústria inteira.",
     counter_label:"troncos para limpar",
     cta_wish:"Lista de desejos na Steam (em breve)", cta_versions:"Ver o progresso",
@@ -78,9 +78,9 @@ const I18N = {
     footer:"Cortarlo todo !!! · Um jogo de Daroan26 · Feito com Godot Engine"
   },
   zh: {
-    k_gal:"Beta 0.13", h_gal:"游戏截图",
+    k_gal:"Beta 0.13 Build 3", h_gal:"游戏截图",
     nav_game:"游戏介绍", nav_how:"玩法", nav_versions:"版本更新", nav_follow:"关注我们",
-    badge:"Beta 0.13 · 开发中",
+    badge:"Beta 0.13 Build 3 · 开发中",
     tagline:"一公顷的湖泊与丘陵，被 1.7 亿根已砍伐的原木掩埋。你从一把小斧头开始，最终建立起一整座工业。",
     counter_label:"根原木待清理",
     cta_wish:"在 Steam 加入愿望单（即将推出）", cta_versions:"查看开发进度",
@@ -104,9 +104,9 @@ const I18N = {
     footer:"Cortarlo todo !!! · Daroan26 作品 · 使用 Godot 引擎制作"
   },
   ru: {
-    k_gal:"Beta 0.13", h_gal:"Скриншоты",
+    k_gal:"Beta 0.13 Build 3", h_gal:"Скриншоты",
     nav_game:"Об игре", nav_how:"Как играть", nav_versions:"Обновления", nav_follow:"Следить",
-    badge:"Beta 0.13 · в разработке",
+    badge:"Beta 0.13 Build 3 · в разработке",
     tagline:"Гектар озёр и холмов, заваленный 170 миллионами уже срубленных брёвен. Вы начинаете с маленького топорика, а заканчиваете целой индустрией.",
     counter_label:"брёвен нужно убрать",
     cta_wish:"В список желаемого в Steam (скоро)", cta_versions:"Смотреть прогресс",
@@ -130,9 +130,9 @@ const I18N = {
     footer:"Cortarlo todo !!! · Игра от Daroan26 · Сделано на Godot Engine"
   },
   de: {
-    k_gal:"Beta 0.13", h_gal:"Screenshots",
+    k_gal:"Beta 0.13 Build 3", h_gal:"Screenshots",
     nav_game:"Das Spiel", nav_how:"Spielprinzip", nav_versions:"Updates", nav_follow:"Folgen",
-    badge:"Beta 0.13 · in Entwicklung",
+    badge:"Beta 0.13 Build 3 · in Entwicklung",
     tagline:"Ein Hektar voller Seen und Hügel, begraben unter 170 Millionen gefällten Stämmen. Du beginnst mit einem kleinen Beil. Du endest mit einer ganzen Industrie.",
     counter_label:"Stämme zu räumen",
     cta_wish:"Auf die Steam-Wunschliste (bald)", cta_versions:"Fortschritt ansehen",
@@ -156,13 +156,13 @@ const I18N = {
     footer:"Cortarlo todo !!! · Ein Spiel von Daroan26 · Erstellt mit der Godot Engine"
   },
   fr: {
-    k_gal:"Beta 0.13",
+    k_gal:"Beta 0.13 Build 3",
     h_gal:"Captures d'écran",
     nav_game:"Le jeu",
     nav_how:"Comment jouer",
     nav_versions:"Versions",
     nav_follow:"Suivre",
-    badge:"Beta 0.13 · en développement",
+    badge:"Beta 0.13 Build 3 · en développement",
     tagline:"Un hectare de lacs et de collines enseveli sous 170 millions de troncs déjà abattus. Vous commencez avec une petite hachette. Vous finissez avec toute une industrie.",
     counter_label:"troncs à dégager",
     cta_wish:"Liste de souhaits Steam (bientôt)",
@@ -207,13 +207,13 @@ const I18N = {
     footer:"Cortarlo todo !!! · Un jeu de Daroan26 · Fait avec Godot Engine"
   },
   ja: {
-    k_gal:"Beta 0.13",
+    k_gal:"Beta 0.13 Build 3",
     h_gal:"スクリーンショット",
     nav_game:"ゲーム紹介",
     nav_how:"遊び方",
     nav_versions:"アップデート",
     nav_follow:"フォロー",
-    badge:"Beta 0.13 · 開発中",
+    badge:"Beta 0.13 Build 3 · 開発中",
     tagline:"湖と丘の広がる1ヘクタールの土地が、伐採済みの丸太1億7000万本に埋もれている。小さな手斧から始めて、最後には一大産業を築き上げよう。",
     counter_label:"片付ける丸太",
     cta_wish:"Steamでウィッシュリスト（近日）",
@@ -258,13 +258,13 @@ const I18N = {
     footer:"Cortarlo todo !!! · Daroan26 制作 · Godot Engine で開発"
   },
   ko: {
-    k_gal:"Beta 0.13",
+    k_gal:"Beta 0.13 Build 3",
     h_gal:"스크린샷",
     nav_game:"게임 소개",
     nav_how:"플레이 방법",
     nav_versions:"업데이트",
     nav_follow:"팔로우",
-    badge:"Beta 0.13 · 개발 중",
+    badge:"Beta 0.13 Build 3 · 개발 중",
     tagline:"호수와 언덕이 있는 1헥타르의 땅이 이미 베어 낸 통나무 1억 7천만 개에 묻혀 있습니다. 작은 손도끼로 시작해 거대한 산업을 일구세요.",
     counter_label:"치워야 할 통나무",
     cta_wish:"Steam 위시리스트 (곧)",
