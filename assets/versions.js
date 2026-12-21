@@ -17,7 +17,11 @@ window.VERSIONS = [
         "Cintas transportadoras, leña en etapas, embolsadora, mantenimiento (filo, insumos, roturas), camión con balanza, autoelevador, Personal (peones) y gráficos más reales (lonas, madera mojada, niebla, caminos).",
         "El juego pesa menos: las texturas van comprimidas.",
         "Cintas transportadoras como en los juegos de fábricas: un clic marca el inicio y otro el fin, la tirada se ve como fantasma verde o rojo con tramos, metros y costo antes de pagar, con modo recta o codo de 90°, y se engancha sola a cajas, otras cintas, la boca de venta, el leñero, la embolsadora y la caldera.",
-        "X dos veces sobre una estructura abre un menú para recolocarla gratis o venderla (devuelve el 75 %)."
+        "X dos veces sobre una estructura abre un menú para recolocarla gratis o venderla (devuelve el 75 %).",
+        "Cintas mejoradas: curvas reales de 2 m de radio con rodillos que giran, tramos de hasta 5 m que se cobran uno por uno, fantasma ámbar si no alcanza la plata, uniones y desviador con filtro por producto, cintas elevadas con rampas, contador en la boca de venta, avisos de cinta trabada o sin energía y sonido según la carga.",
+        "Aserradero de cinta rehecho: se entra caminando, el carro con la sierra se empuja a mano (mantené E en la manija y cada pasada saca una tabla), o anda solo con la mejora \"Aserradero automático\" o un operario; los costaneros se apilan al costado y hay carteles de máquina parada.",
+        "Partidora vertical: la cuña baja y parte el tronco en cuartos que se vuelcan, con astillas.",
+        "Tajo para leña: la leña partida va a un pallet al lado, que se junta con E o sale por cinta al Kiosco."
       ],
       en: [
         "3 new languages: French, Japanese and Korean. That makes 9, the same as the website.",
@@ -31,7 +35,11 @@ window.VERSIONS = [
         "Conveyor belts, staged firewood, a bagging machine, maintenance (sharpness, supplies, breakdowns), a truck with a scale, a forklift, Staff (workers) and more realistic graphics (tarps, wet wood, fog, paths).",
         "Smaller download: textures are now compressed.",
         "Factory-game-style conveyor belts: one click sets the start and another the end, the whole run shows as a green or red ghost with segments, meters and cost before you pay, with straight or 90° elbow mode, and it snaps on its own to machine crates, other belts, the sales chute, the woodshed, the bagger and the boiler.",
-        "Press X twice on a structure to open a menu to move it for free or sell it (75% refund)."
+        "Press X twice on a structure to open a menu to move it for free or sell it (75% refund).",
+        "Better belts: real 2 m radius curves with spinning rollers, segments up to 5 m charged one by one, an amber ghost when you can't afford it, mergers and a splitter with a product filter, raised belts with ramps, a counter at the sales chute, warnings for jammed or unpowered belts, and sound that follows the load.",
+        "Rebuilt band sawmill: you can walk in, push the saw carriage by hand (hold E on the handle; each pass cuts one board), or let it run on its own with the \"Automatic sawmill\" upgrade or an operator; slabs stack at the side and stopped machines show a sign.",
+        "Vertical log splitter: the wedge comes down and splits the log into quarters that tip over, with flying chips.",
+        "Chopping block: split firewood goes onto a pallet next to it, collected with E or sent by belt to the Kiosk."
       ],
       pt: [
         "3 idiomas novos: francês, japonês e coreano. Agora são 9, os mesmos do site.",
@@ -45,7 +53,11 @@ window.VERSIONS = [
         "Esteiras transportadoras, lenha em etapas, ensacadora, manutenção (fio, insumos, quebras), caminhão com balança, empilhadeira, Pessoal (peões) e gráficos mais reais (lonas, madeira molhada, neblina, caminhos).",
         "O jogo ficou mais leve: as texturas agora são comprimidas.",
         "Esteiras transportadoras como nos jogos de fábrica: um clique marca o início e outro o fim, o trajeto aparece como fantasma verde ou vermelho com trechos, metros e custo antes de pagar, com modo reto ou cotovelo de 90°, e se encaixa sozinha em caixas, outras esteiras, boca de venda, lenheiro, ensacadora e caldeira.",
-        "X duas vezes sobre uma estrutura abre um menu para reposicioná-la de graça ou vendê-la (devolve 75%)."
+        "X duas vezes sobre uma estrutura abre um menu para reposicioná-la de graça ou vendê-la (devolve 75%).",
+        "Esteiras melhores: curvas reais de 2 m de raio com roletes que giram, trechos de até 5 m cobrados um a um, fantasma âmbar quando falta dinheiro, junções e desviador com filtro por produto, esteiras elevadas com rampas, contador na boca de venda, avisos de esteira travada ou sem energia e som conforme a carga.",
+        "Serraria de fita refeita: dá para entrar andando, o carro com a serra é empurrado à mão (segure E na alavanca; cada passada tira uma tábua) ou anda sozinho com a melhoria \"Serraria automática\" ou um operador; as costaneiras se empilham ao lado e há placas de máquina parada.",
+        "Rachador vertical: a cunha desce e racha o tronco em quatro partes que tombam, com lascas.",
+        "Cepo para lenha: a lenha rachada vai para um pallet ao lado, recolhido com E ou levado por esteira ao Quiosque."
       ],
       zh: [
         "新增 3 种语言：法语、日语和韩语。现在共 9 种，与官网相同。",
@@ -59,7 +71,11 @@ window.VERSIONS = [
         "传送带、分阶段柴火、装袋机、维护（锋利度、耗材、故障）、带地磅的卡车、叉车、人员（工人），以及更真实的画面（篷布、湿木、雾、道路）。",
         "游戏体积更小：纹理已压缩。",
         "工厂游戏式传送带：点一下设起点、再点一下设终点，付款前整段会以绿色或红色虚影显示段数、米数和费用；有直线和 90° 拐角模式，并会自动连接机器箱子、其他传送带、售卖口、柴火棚、装袋机和锅炉。",
-        "在建筑上连按两次 X 打开菜单，可免费重新放置或出售（返还 75%）。"
+        "在建筑上连按两次 X 打开菜单，可免费重新放置或出售（返还 75%）。",
+        "传送带升级：半径 2 米的真实弯道和转动的滚轮，每段最长 5 米并逐段收费，钱不够时显示琥珀色虚影，带产品筛选的合流器和分流器，带坡道的高架传送带，售卖口计数器，卡住或断电提示，以及随负载变化的音效。",
+        "重做的带锯锯木厂：可以走进去，手推锯车（在把手上按住 E，每推一次切出一块木板），也可以用“自动锯木厂”升级或操作员让它自动运行；边皮堆在一旁，停机时会显示提示牌。",
+        "立式劈木机：楔子落下把原木劈成四块并倒下，木屑飞溅。",
+        "劈柴墩：劈好的柴火放到旁边的托盘上，可按 E 收集或用传送带送到小卖部。"
       ],
       ru: [
         "3 новых языка: французский, японский и корейский. Теперь их 9, как и на сайте.",
@@ -73,7 +89,11 @@ window.VERSIONS = [
         "Конвейеры, поэтапная заготовка дров, фасовочная машина, обслуживание (заточка, расходники, поломки), грузовик с весами, погрузчик, Персонал (рабочие) и более реалистичная графика (тенты, мокрое дерево, туман, дороги).",
         "Игра стала легче: текстуры теперь сжаты.",
         "Конвейеры как в играх про заводы: один клик задаёт начало, другой конец, вся линия видна зелёным или красным призраком с числом секций, метрами и ценой до оплаты, есть прямой режим и угол 90°, и лента сама цепляется к ящикам машин, другим лентам, точке продажи, дровянику, фасовщику и котлу.",
-        "Двойное нажатие X на постройке открывает меню: бесплатно переставить или продать (возврат 75%)."
+        "Двойное нажатие X на постройке открывает меню: бесплатно переставить или продать (возврат 75%).",
+        "Улучшенные ленты: настоящие повороты радиусом 2 м с вращающимися роликами, секции до 5 м с оплатой за каждую, янтарный призрак, если не хватает денег, слияния и разветвитель с фильтром по товару, приподнятые ленты с пандусами, счётчик в точке продажи, предупреждения о заторе или отсутствии питания и звук по нагрузке.",
+        "Переделанная ленточная пилорама: в неё можно зайти, тележку с пилой толкают вручную (держите E на рукоятке, каждый проход даёт доску), или она работает сама с улучшением «Автоматическая пилорама» или с оператором; горбыль складывается сбоку, а у остановленных машин появляется табличка.",
+        "Вертикальный дровокол: клин опускается и раскалывает бревно на четверти, которые падают, летят щепки.",
+        "Колода для дров: колотые дрова идут на поддон рядом, их собирают клавишей E или отправляют лентой в киоск."
       ],
       de: [
         "3 neue Sprachen: Französisch, Japanisch und Koreanisch. Damit sind es 9, wie auf der Website.",
@@ -87,7 +107,11 @@ window.VERSIONS = [
         "Förderbänder, Brennholz in Stufen, Absackmaschine, Wartung (Schärfe, Verbrauchsmaterial, Defekte), Lkw mit Waage, Gabelstapler, Personal (Arbeiter) und realistischere Grafik (Planen, nasses Holz, Nebel, Wege).",
         "Kleinerer Download: Texturen sind jetzt komprimiert.",
         "Förderbänder wie in Fabrikspielen: Ein Klick setzt den Start, ein zweiter das Ende, die ganze Strecke erscheint als grüner oder roter Geist mit Abschnitten, Metern und Kosten vor dem Bezahlen, mit Gerade- oder 90°-Bogen-Modus, und sie dockt selbst an Maschinenkisten, andere Bänder, die Verkaufsrutsche, den Holzschuppen, die Absackmaschine und den Kessel an.",
-        "Zweimal X auf einem Bauwerk öffnet ein Menü, um es kostenlos zu versetzen oder zu verkaufen (75 % zurück)."
+        "Zweimal X auf einem Bauwerk öffnet ein Menü, um es kostenlos zu versetzen oder zu verkaufen (75 % zurück).",
+        "Bessere Bänder: echte Kurven mit 2 m Radius und drehenden Rollen, Abschnitte bis 5 m, einzeln bezahlt, ein bernsteinfarbener Geist, wenn das Geld nicht reicht, Zusammenführungen und Weiche mit Produktfilter, erhöhte Bänder mit Rampen, Zähler an der Verkaufsrutsche, Warnungen bei Stau oder fehlendem Strom und Sound je nach Last.",
+        "Neu gebautes Bandsägewerk: begehbar, den Sägewagen schiebst du von Hand (E am Griff halten, jeder Durchgang ergibt ein Brett), oder er läuft allein mit dem Upgrade \"Automatisches Sägewerk\" oder einem Bediener; Schwarten stapeln sich daneben, und stehende Maschinen zeigen ein Schild.",
+        "Vertikaler Holzspalter: Der Keil fährt herunter und spaltet den Stamm in Viertel, die umkippen, mit fliegenden Spänen.",
+        "Hackklotz: Gespaltenes Brennholz landet auf einer Palette daneben, die man mit E einsammelt oder per Band zum Kiosk schickt."
       ],
       fr: [
         "3 nouvelles langues : français, japonais et coréen. Cela fait 9, les mêmes que le site.",
@@ -101,7 +125,11 @@ window.VERSIONS = [
         "Tapis roulants, bois de chauffage par étapes, ensacheuse, entretien (affûtage, consommables, pannes), camion avec pont-bascule, chariot élévateur, Personnel (ouvriers) et graphismes plus réalistes (bâches, bois mouillé, brouillard, chemins).",
         "Le jeu est plus léger : les textures sont désormais compressées.",
         "Tapis roulants comme dans les jeux d'usine : un clic fixe le début et un autre la fin, toute la ligne apparaît en fantôme vert ou rouge avec tronçons, mètres et coût avant de payer, en mode droit ou coude à 90°, et elle se raccorde seule aux caisses des machines, aux autres tapis, à la goulotte de vente, au bûcher, à l'ensacheuse et à la chaudière.",
-        "Appuyer deux fois sur X sur une structure ouvre un menu pour la déplacer gratuitement ou la vendre (75 % remboursés)."
+        "Appuyer deux fois sur X sur une structure ouvre un menu pour la déplacer gratuitement ou la vendre (75 % remboursés).",
+        "Tapis améliorés : vraies courbes de 2 m de rayon avec rouleaux qui tournent, tronçons jusqu'à 5 m payés un par un, fantôme ambre quand l'argent manque, jonctions et aiguillage avec filtre par produit, tapis surélevés avec rampes, compteur à la goulotte de vente, alertes de tapis bloqué ou sans énergie, et son selon la charge.",
+        "Scierie à ruban refaite : on y entre à pied, on pousse le chariot de scie à la main (maintenez E sur la poignée, chaque passe donne une planche), ou elle tourne seule avec l'amélioration « Scierie automatique » ou un opérateur ; les dosses s'empilent sur le côté et un panneau signale les machines à l'arrêt.",
+        "Fendeuse verticale : le coin descend et fend le tronc en quartiers qui basculent, avec des copeaux.",
+        "Billot à bûches : le bois fendu va sur une palette à côté, à ramasser avec E ou à envoyer par tapis au Kiosque."
       ],
       ja: [
         "新しく3言語に対応：フランス語、日本語、韓国語。ウェブサイトと同じ9言語になりました。",
@@ -115,7 +143,11 @@ window.VERSIONS = [
         "ベルトコンベア、段階的な薪づくり、袋詰め機、メンテナンス（刃の切れ味、消耗品、故障）、計量器付きトラック、フォークリフト、人員（作業員）、そしてよりリアルなグラフィック（シート、濡れた木材、霧、道）。",
         "容量が小さくなりました：テクスチャを圧縮しています。",
         "工場系ゲームのようなベルトコンベア：1回目のクリックで始点、2回目で終点。支払い前に全体が緑か赤のゴーストで表示され、区間数・メートル・費用がわかります。直線モードと90°コーナーモードがあり、機械の箱、他のベルト、販売口、薪置き場、袋詰め機、ボイラーに自動で接続します。",
-        "建物の上でXを2回押すとメニューが開き、無料で配置し直すか売却できます（75%返却）。"
+        "建物の上でXを2回押すとメニューが開き、無料で配置し直すか売却できます（75%返却）。",
+        "ベルトの改良：半径2 mの本物のカーブと回転するローラー、最大5 mの区間ごとに支払い、お金が足りないときは琥珀色のゴースト、製品フィルター付きの合流器と分岐器、スロープ付きの高架ベルト、販売口のカウンター、詰まりや電力不足の警告、積載量に応じた音。",
+        "バンドソー製材所を作り直し：歩いて中に入れます。のこぎり台車は手で押し（ハンドルでEを長押し、1往復で板1枚）、「自動製材所」アップグレードか作業員がいれば自動で動きます。背板は横に積まれ、停止中の機械には看板が出ます。",
+        "縦型薪割り機：くさびが下りて丸太を4つに割り、割れた木が倒れて木くずが飛びます。",
+        "薪割り台：割った薪は横のパレットに置かれ、Eで回収するかベルトで売店へ送れます。"
       ],
       ko: [
         "새 언어 3개: 프랑스어, 일본어, 한국어. 이제 웹사이트와 같은 9개 언어입니다.",
@@ -129,7 +161,11 @@ window.VERSIONS = [
         "컨베이어 벨트, 단계별 장작 작업, 포장기, 유지 보수(날 상태, 소모품, 고장), 계량대 트럭, 지게차, 인력(일꾼), 더 사실적인 그래픽(방수포, 젖은 나무, 안개, 길).",
         "게임 용량 감소: 텍스처를 압축했습니다.",
         "공장 게임 같은 컨베이어 벨트: 한 번 클릭하면 시작점, 다시 클릭하면 끝점. 결제 전에 전체 구간이 초록색 또는 빨간색 미리보기로 구간 수, 미터, 비용과 함께 표시되며, 직선 모드와 90° 꺾임 모드가 있고, 기계 상자, 다른 벨트, 판매구, 장작 창고, 포장기, 보일러에 자동으로 연결됩니다.",
-        "구조물 위에서 X를 두 번 누르면 메뉴가 열려 무료로 다시 배치하거나 판매할 수 있습니다 (75% 환급)."
+        "구조물 위에서 X를 두 번 누르면 메뉴가 열려 무료로 다시 배치하거나 판매할 수 있습니다 (75% 환급).",
+        "벨트 개선: 반지름 2 m의 실제 곡선과 돌아가는 롤러, 최대 5 m 구간을 하나씩 결제, 돈이 부족하면 호박색 미리보기, 제품 필터가 있는 합류기와 분기기, 경사로가 있는 고가 벨트, 판매구 카운터, 벨트 막힘·전원 없음 경고, 적재량에 따라 달라지는 소리.",
+        "다시 만든 띠톱 제재소: 걸어서 들어갈 수 있고, 톱 대차를 손으로 밀거나(손잡이에서 E를 누르고 있으면 한 번 지날 때마다 판재 1장) \"자동 제재소\" 업그레이드나 작업자로 자동 운전합니다. 피죽은 옆에 쌓이고 멈춘 기계에는 안내판이 뜹니다.",
+        "수직 장작 패기 기계: 쐐기가 내려와 통나무를 네 조각으로 쪼개고, 조각이 넘어지며 나뭇조각이 튑니다.",
+        "장작 패기 받침대: 쪼갠 장작은 옆 팔레트에 쌓이고, E로 모으거나 벨트로 키오스크에 보냅니다."
       ]
     }
   },
