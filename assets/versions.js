@@ -21,7 +21,11 @@ window.VERSIONS = [
         "Cintas mejoradas: curvas reales de 2 m de radio con rodillos que giran, tramos de hasta 5 m que se cobran uno por uno, fantasma ámbar si no alcanza la plata, uniones y desviador con filtro por producto, cintas elevadas con rampas, contador en la boca de venta, avisos de cinta trabada o sin energía y sonido según la carga.",
         "Aserradero de cinta rehecho: se entra caminando, el carro con la sierra se empuja a mano (mantené E en la manija y cada pasada saca una tabla), o anda solo con la mejora \"Aserradero automático\" o un operario; los costaneros se apilan al costado y hay carteles de máquina parada.",
         "Partidora vertical: la cuña baja y parte el tronco en cuartos que se vuelcan, con astillas.",
-        "Tajo para leña: la leña partida va a un pallet al lado, que se junta con E o sale por cinta al Kiosco."
+        "Tajo para leña: la leña partida va a un pallet al lado, que se junta con E o sale por cinta al Kiosco.",
+        "Manos y antebrazos nuevos con anatomía real: nudillos, tendones, uñas, almohadillas, base del pulgar, muñeca sin cortes y manga de franela a cuadros arremangada; piel con poros, vello, manchitas, rojeces, bronceado y luz que atraviesa los dedos.",
+        "Agarre más natural: cada dedo cierra distinto, la herramienta acompaña a la mano, la izquierda se desliza por el mango y las dos manos van sobre la manija de la sierra de cinta.",
+        "Guantes de trabajo de cuero (investigación en Herramientas): se ven puestos y dan hachazos más rápidos y más energía en la manivela.",
+        "Hachazo con las dos manos firmes en el mango: la de arriba baja hasta la de abajo al golpear."
       ],
       en: [
         "3 new languages: French, Japanese and Korean. That makes 9, the same as the website.",
@@ -39,7 +43,11 @@ window.VERSIONS = [
         "Better belts: real 2 m radius curves with spinning rollers, segments up to 5 m charged one by one, an amber ghost when you can't afford it, mergers and a splitter with a product filter, raised belts with ramps, a counter at the sales chute, warnings for jammed or unpowered belts, and sound that follows the load.",
         "Rebuilt band sawmill: you can walk in, push the saw carriage by hand (hold E on the handle; each pass cuts one board), or let it run on its own with the \"Automatic sawmill\" upgrade or an operator; slabs stack at the side and stopped machines show a sign.",
         "Vertical log splitter: the wedge comes down and splits the log into quarters that tip over, with flying chips.",
-        "Chopping block: split firewood goes onto a pallet next to it, collected with E or sent by belt to the Kiosk."
+        "Chopping block: split firewood goes onto a pallet next to it, collected with E or sent by belt to the Kiosk.",
+        "New hands and forearms with real anatomy: knuckles, tendons, nails, finger pads, thumb base, a seamless wrist and a rolled-up plaid flannel sleeve; skin with pores, hair, freckles, redness, a tan and light shining through the fingers.",
+        "More natural grip: each finger closes differently, the tool moves with the hand, the left hand slides along the handle and both hands rest on the band saw handle.",
+        "Leather work gloves (Tools research): you see them on your hands, and they give faster axe swings and more crank energy.",
+        "Axe swing with both hands firmly on the handle: the top hand slides down to the bottom one on impact."
       ],
       pt: [
         "3 idiomas novos: francês, japonês e coreano. Agora são 9, os mesmos do site.",
@@ -57,7 +65,11 @@ window.VERSIONS = [
         "Esteiras melhores: curvas reais de 2 m de raio com roletes que giram, trechos de até 5 m cobrados um a um, fantasma âmbar quando falta dinheiro, junções e desviador com filtro por produto, esteiras elevadas com rampas, contador na boca de venda, avisos de esteira travada ou sem energia e som conforme a carga.",
         "Serraria de fita refeita: dá para entrar andando, o carro com a serra é empurrado à mão (segure E na alavanca; cada passada tira uma tábua) ou anda sozinho com a melhoria \"Serraria automática\" ou um operador; as costaneiras se empilham ao lado e há placas de máquina parada.",
         "Rachador vertical: a cunha desce e racha o tronco em quatro partes que tombam, com lascas.",
-        "Cepo para lenha: a lenha rachada vai para um pallet ao lado, recolhido com E ou levado por esteira ao Quiosque."
+        "Cepo para lenha: a lenha rachada vai para um pallet ao lado, recolhido com E ou levado por esteira ao Quiosque.",
+        "Mãos e antebraços novos com anatomia real: nós dos dedos, tendões, unhas, polpas, base do polegar, pulso sem cortes e manga de flanela xadrez arregaçada; pele com poros, pelos, pintas, vermelhidão, bronzeado e luz atravessando os dedos.",
+        "Pegada mais natural: cada dedo fecha de um jeito, a ferramenta acompanha a mão, a mão esquerda desliza pelo cabo e as duas mãos vão na alça da serra de fita.",
+        "Luvas de trabalho de couro (pesquisa em Ferramentas): aparecem nas mãos e dão machadadas mais rápidas e mais energia na manivela.",
+        "Machadada com as duas mãos firmes no cabo: a de cima desce até a de baixo ao golpear."
       ],
       zh: [
         "新增 3 种语言：法语、日语和韩语。现在共 9 种，与官网相同。",
@@ -75,7 +87,11 @@ window.VERSIONS = [
         "传送带升级：半径 2 米的真实弯道和转动的滚轮，每段最长 5 米并逐段收费，钱不够时显示琥珀色虚影，带产品筛选的合流器和分流器，带坡道的高架传送带，售卖口计数器，卡住或断电提示，以及随负载变化的音效。",
         "重做的带锯锯木厂：可以走进去，手推锯车（在把手上按住 E，每推一次切出一块木板），也可以用“自动锯木厂”升级或操作员让它自动运行；边皮堆在一旁，停机时会显示提示牌。",
         "立式劈木机：楔子落下把原木劈成四块并倒下，木屑飞溅。",
-        "劈柴墩：劈好的柴火放到旁边的托盘上，可按 E 收集或用传送带送到小卖部。"
+        "劈柴墩：劈好的柴火放到旁边的托盘上，可按 E 收集或用传送带送到小卖部。",
+        "全新的手和前臂，解剖结构真实：指关节、肌腱、指甲、指腹、拇指根部、无断层的手腕，以及卷起的格子法兰绒袖子；皮肤有毛孔、汗毛、小斑点、泛红、晒痕，光线还能透过手指。",
+        "更自然的握持：每根手指的弯曲各不相同，工具随手移动，左手会沿着斧柄滑动，双手同时握住带锯的把手。",
+        "皮革工作手套（工具类研究）：戴上后可见，挥斧更快，摇曲柄产生更多能量。",
+        "挥斧时双手牢牢握住斧柄：击打时上方的手会滑到下方的手旁。"
       ],
       ru: [
         "3 новых языка: французский, японский и корейский. Теперь их 9, как и на сайте.",
@@ -93,7 +109,11 @@ window.VERSIONS = [
         "Улучшенные ленты: настоящие повороты радиусом 2 м с вращающимися роликами, секции до 5 м с оплатой за каждую, янтарный призрак, если не хватает денег, слияния и разветвитель с фильтром по товару, приподнятые ленты с пандусами, счётчик в точке продажи, предупреждения о заторе или отсутствии питания и звук по нагрузке.",
         "Переделанная ленточная пилорама: в неё можно зайти, тележку с пилой толкают вручную (держите E на рукоятке, каждый проход даёт доску), или она работает сама с улучшением «Автоматическая пилорама» или с оператором; горбыль складывается сбоку, а у остановленных машин появляется табличка.",
         "Вертикальный дровокол: клин опускается и раскалывает бревно на четверти, которые падают, летят щепки.",
-        "Колода для дров: колотые дрова идут на поддон рядом, их собирают клавишей E или отправляют лентой в киоск."
+        "Колода для дров: колотые дрова идут на поддон рядом, их собирают клавишей E или отправляют лентой в киоск.",
+        "Новые кисти и предплечья с настоящей анатомией: костяшки, сухожилия, ногти, подушечки пальцев, основание большого пальца, запястье без швов и закатанный клетчатый фланелевый рукав; кожа с порами, волосками, веснушками, покраснениями, загаром и светом, просвечивающим сквозь пальцы.",
+        "Более естественный хват: каждый палец сгибается по-своему, инструмент движется вместе с рукой, левая рука скользит по рукояти, а обе руки лежат на ручке ленточной пилы.",
+        "Кожаные рабочие перчатки (исследование «Инструменты»): видны на руках, ускоряют удары топором и дают больше энергии на рукоятке.",
+        "Удар топором обеими руками, крепко держащими рукоять: верхняя рука на ударе съезжает к нижней."
       ],
       de: [
         "3 neue Sprachen: Französisch, Japanisch und Koreanisch. Damit sind es 9, wie auf der Website.",
@@ -111,7 +131,11 @@ window.VERSIONS = [
         "Bessere Bänder: echte Kurven mit 2 m Radius und drehenden Rollen, Abschnitte bis 5 m, einzeln bezahlt, ein bernsteinfarbener Geist, wenn das Geld nicht reicht, Zusammenführungen und Weiche mit Produktfilter, erhöhte Bänder mit Rampen, Zähler an der Verkaufsrutsche, Warnungen bei Stau oder fehlendem Strom und Sound je nach Last.",
         "Neu gebautes Bandsägewerk: begehbar, den Sägewagen schiebst du von Hand (E am Griff halten, jeder Durchgang ergibt ein Brett), oder er läuft allein mit dem Upgrade \"Automatisches Sägewerk\" oder einem Bediener; Schwarten stapeln sich daneben, und stehende Maschinen zeigen ein Schild.",
         "Vertikaler Holzspalter: Der Keil fährt herunter und spaltet den Stamm in Viertel, die umkippen, mit fliegenden Spänen.",
-        "Hackklotz: Gespaltenes Brennholz landet auf einer Palette daneben, die man mit E einsammelt oder per Band zum Kiosk schickt."
+        "Hackklotz: Gespaltenes Brennholz landet auf einer Palette daneben, die man mit E einsammelt oder per Band zum Kiosk schickt.",
+        "Neue Hände und Unterarme mit echter Anatomie: Knöchel, Sehnen, Nägel, Fingerballen, Daumenballen, ein nahtloses Handgelenk und ein hochgekrempelter karierter Flanellärmel; Haut mit Poren, Härchen, Sommersprossen, Rötungen, Bräune und Licht, das durch die Finger scheint.",
+        "Natürlicherer Griff: Jeder Finger schließt anders, das Werkzeug bewegt sich mit der Hand, die linke Hand gleitet am Stiel entlang, und beide Hände liegen am Griff der Bandsäge.",
+        "Arbeitshandschuhe aus Leder (Forschung bei Werkzeuge): sichtbar an den Händen, für schnellere Axthiebe und mehr Energie an der Kurbel.",
+        "Axthieb mit beiden Händen fest am Stiel: Die obere Hand gleitet beim Schlag zur unteren hinunter."
       ],
       fr: [
         "3 nouvelles langues : français, japonais et coréen. Cela fait 9, les mêmes que le site.",
@@ -129,7 +153,11 @@ window.VERSIONS = [
         "Tapis améliorés : vraies courbes de 2 m de rayon avec rouleaux qui tournent, tronçons jusqu'à 5 m payés un par un, fantôme ambre quand l'argent manque, jonctions et aiguillage avec filtre par produit, tapis surélevés avec rampes, compteur à la goulotte de vente, alertes de tapis bloqué ou sans énergie, et son selon la charge.",
         "Scierie à ruban refaite : on y entre à pied, on pousse le chariot de scie à la main (maintenez E sur la poignée, chaque passe donne une planche), ou elle tourne seule avec l'amélioration « Scierie automatique » ou un opérateur ; les dosses s'empilent sur le côté et un panneau signale les machines à l'arrêt.",
         "Fendeuse verticale : le coin descend et fend le tronc en quartiers qui basculent, avec des copeaux.",
-        "Billot à bûches : le bois fendu va sur une palette à côté, à ramasser avec E ou à envoyer par tapis au Kiosque."
+        "Billot à bûches : le bois fendu va sur une palette à côté, à ramasser avec E ou à envoyer par tapis au Kiosque.",
+        "Nouvelles mains et avant-bras à l'anatomie réelle : jointures, tendons, ongles, pulpe des doigts, base du pouce, poignet sans raccord et manche de flanelle à carreaux retroussée ; peau avec pores, poils, taches de rousseur, rougeurs, bronzage et lumière qui traverse les doigts.",
+        "Prise plus naturelle : chaque doigt se ferme différemment, l'outil suit la main, la main gauche glisse le long du manche et les deux mains tiennent la poignée de la scie à ruban.",
+        "Gants de travail en cuir (recherche Outils) : visibles sur les mains, ils donnent des coups de hache plus rapides et plus d'énergie à la manivelle.",
+        "Coup de hache avec les deux mains bien sur le manche : la main du haut descend vers celle du bas à l'impact."
       ],
       ja: [
         "新しく3言語に対応：フランス語、日本語、韓国語。ウェブサイトと同じ9言語になりました。",
@@ -147,7 +175,11 @@ window.VERSIONS = [
         "ベルトの改良：半径2 mの本物のカーブと回転するローラー、最大5 mの区間ごとに支払い、お金が足りないときは琥珀色のゴースト、製品フィルター付きの合流器と分岐器、スロープ付きの高架ベルト、販売口のカウンター、詰まりや電力不足の警告、積載量に応じた音。",
         "バンドソー製材所を作り直し：歩いて中に入れます。のこぎり台車は手で押し（ハンドルでEを長押し、1往復で板1枚）、「自動製材所」アップグレードか作業員がいれば自動で動きます。背板は横に積まれ、停止中の機械には看板が出ます。",
         "縦型薪割り機：くさびが下りて丸太を4つに割り、割れた木が倒れて木くずが飛びます。",
-        "薪割り台：割った薪は横のパレットに置かれ、Eで回収するかベルトで売店へ送れます。"
+        "薪割り台：割った薪は横のパレットに置かれ、Eで回収するかベルトで売店へ送れます。",
+        "実際の解剖学に基づいた新しい手と前腕：指の関節、腱、爪、指の腹、親指の付け根、継ぎ目のない手首、まくり上げたチェックのフランネルの袖。肌には毛穴、産毛、そばかす、赤み、日焼けがあり、光が指を透かします。",
+        "より自然な握り：指ごとに曲がり方が違い、道具が手に合わせて動き、左手は柄に沿って滑り、両手でバンドソーのハンドルを握ります。",
+        "革の作業用手袋（「道具」の研究）：手にはめた状態で表示され、斧を振る速度とクランクで生まれるエネルギーが上がります。",
+        "両手でしっかり柄を握る斧の一撃：振り下ろすときに上の手が下の手まで滑り降ります。"
       ],
       ko: [
         "새 언어 3개: 프랑스어, 일본어, 한국어. 이제 웹사이트와 같은 9개 언어입니다.",
@@ -165,7 +197,11 @@ window.VERSIONS = [
         "벨트 개선: 반지름 2 m의 실제 곡선과 돌아가는 롤러, 최대 5 m 구간을 하나씩 결제, 돈이 부족하면 호박색 미리보기, 제품 필터가 있는 합류기와 분기기, 경사로가 있는 고가 벨트, 판매구 카운터, 벨트 막힘·전원 없음 경고, 적재량에 따라 달라지는 소리.",
         "다시 만든 띠톱 제재소: 걸어서 들어갈 수 있고, 톱 대차를 손으로 밀거나(손잡이에서 E를 누르고 있으면 한 번 지날 때마다 판재 1장) \"자동 제재소\" 업그레이드나 작업자로 자동 운전합니다. 피죽은 옆에 쌓이고 멈춘 기계에는 안내판이 뜹니다.",
         "수직 장작 패기 기계: 쐐기가 내려와 통나무를 네 조각으로 쪼개고, 조각이 넘어지며 나뭇조각이 튑니다.",
-        "장작 패기 받침대: 쪼갠 장작은 옆 팔레트에 쌓이고, E로 모으거나 벨트로 키오스크에 보냅니다."
+        "장작 패기 받침대: 쪼갠 장작은 옆 팔레트에 쌓이고, E로 모으거나 벨트로 키오스크에 보냅니다.",
+        "실제 해부 구조를 갖춘 새 손과 팔뚝: 손가락 마디, 힘줄, 손톱, 손가락 끝살, 엄지 뿌리, 이음매 없는 손목, 걷어 올린 체크무늬 플란넬 소매. 피부에는 모공, 잔털, 주근깨, 붉은 기, 그을림이 있고 빛이 손가락을 투과합니다.",
+        "더 자연스러운 쥐기: 손가락마다 다르게 굽고, 도구가 손을 따라 움직이며, 왼손은 자루를 따라 미끄러지고, 두 손이 띠톱 손잡이를 잡습니다.",
+        "가죽 작업 장갑(도구 연구): 손에 낀 모습이 보이고, 도끼질이 빨라지며 크랭크에서 더 많은 에너지를 얻습니다.",
+        "두 손으로 자루를 단단히 잡는 도끼질: 내리칠 때 위쪽 손이 아래쪽 손까지 미끄러져 내려옵니다."
       ]
     }
   },
