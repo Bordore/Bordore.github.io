@@ -35,7 +35,9 @@ window.VERSIONS = [
         "Manos y antebrazos nuevos con anatomía real: nudillos, tendones, uñas, almohadillas, base del pulgar, muñeca sin cortes y manga de franela a cuadros arremangada; piel con poros, vello, manchitas, rojeces, bronceado y luz que atraviesa los dedos.",
         "Agarre más natural: cada dedo cierra distinto, la herramienta acompaña a la mano, la izquierda se desliza por el mango y las dos manos van sobre la manija de la sierra de cinta.",
         "Guantes de trabajo de cuero (investigación en Herramientas): se ven puestos y dan hachazos más rápidos y más energía en la manivela.",
-        "Hachazo con las dos manos firmes en el mango: la de arriba baja hasta la de abajo al golpear."
+        "Hachazo con las dos manos firmes en el mango: la de arriba baja hasta la de abajo al golpear.",
+        "Peones realistas: cuerpo de una pieza que se dobla en codos y rodillas, cara con ojos, cejas y barba, camisa de franela a cuadros, jean, cinturón, botas de cuero y sombrero de fieltro, y cada uno distinto; con equipo de seguridad usan casco y guantes. Hachan con las dos manos, caminan con balanceo, cargan el tronco al hombro y el operario agarra la manija del aserradero con las dos manos.",
+        "Manos del jugador corregidas: los dedos ya no se hunden en la palma, los pulgares cierran sobre el mango (manivela incluida), el hachazo no pega los dedos a la cámara, el aserradero se agarra desde arriba y la motosierra con la mano en el medio de la manija."
       ],
       en: [
         "Chopping crew: workers you can see on the map walk to the piles, chop and carry the logs back on their shoulders (Worker and Crew are now a single research).",
@@ -67,7 +69,9 @@ window.VERSIONS = [
         "New hands and forearms with real anatomy: knuckles, tendons, nails, finger pads, thumb base, a seamless wrist and a rolled-up plaid flannel sleeve; skin with pores, hair, freckles, redness, a tan and light shining through the fingers.",
         "More natural grip: each finger closes differently, the tool moves with the hand, the left hand slides along the handle and both hands rest on the band saw handle.",
         "Leather work gloves (Tools research): you see them on your hands, and they give faster axe swings and more crank energy.",
-        "Axe swing with both hands firmly on the handle: the top hand slides down to the bottom one on impact."
+        "Axe swing with both hands firmly on the handle: the top hand slides down to the bottom one on impact.",
+        "Realistic workers: a one-piece body that bends at elbows and knees, faces with eyes, brows and beards, plaid flannel shirts, jeans, belts, leather boots and felt hats, each one different; with safety gear they wear helmets and gloves. They chop with both hands, walk with a natural sway, carry logs on their shoulder, and the sawmill operator holds the handle with both hands.",
+        "Player hand fixes: fingers no longer sink into the palm, thumbs close over the handle (crank included), the axe swing no longer pushes fingers into the camera, the sawmill is gripped from above and the chainsaw with the hand in the middle of the handle."
       ],
       pt: [
         "Equipe de corte: trabalhadores visíveis no mapa caminham até as pilhas, cortam e trazem os troncos no ombro (Peão e Equipe agora são uma só pesquisa).",
@@ -99,7 +103,9 @@ window.VERSIONS = [
         "Mãos e antebraços novos com anatomia real: nós dos dedos, tendões, unhas, polpas, base do polegar, pulso sem cortes e manga de flanela xadrez arregaçada; pele com poros, pelos, pintas, vermelhidão, bronzeado e luz atravessando os dedos.",
         "Pegada mais natural: cada dedo fecha de um jeito, a ferramenta acompanha a mão, a mão esquerda desliza pelo cabo e as duas mãos vão na alça da serra de fita.",
         "Luvas de trabalho de couro (pesquisa em Ferramentas): aparecem nas mãos e dão machadadas mais rápidas e mais energia na manivela.",
-        "Machadada com as duas mãos firmes no cabo: a de cima desce até a de baixo ao golpear."
+        "Machadada com as duas mãos firmes no cabo: a de cima desce até a de baixo ao golpear.",
+        "Peões realistas: corpo de uma peça que dobra nos cotovelos e joelhos, rosto com olhos, sobrancelhas e barba, camisa de flanela xadrez, jeans, cinto, botas de couro e chapéu de feltro, cada um diferente; com equipamento de segurança usam capacete e luvas. Cortam com as duas mãos, andam com balanço, levam o tronco no ombro e o operador segura a alavanca da serraria com as duas mãos.",
+        "Mãos do jogador corrigidas: os dedos não afundam mais na palma, os polegares fecham sobre o cabo (manivela incluída), a machadada não cola os dedos na câmera, a serraria é segurada por cima e a motosserra com a mão no meio da alça."
       ],
       zh: [
         "伐木队：地图上可见的工人会走到原木堆，砍料后把原木扛回来（雇工和伐木队现在合并为同一项研究）。",
@@ -131,7 +137,9 @@ window.VERSIONS = [
         "全新的手和前臂，解剖结构真实：指关节、肌腱、指甲、指腹、拇指根部、无断层的手腕，以及卷起的格子法兰绒袖子；皮肤有毛孔、汗毛、小斑点、泛红、晒痕，光线还能透过手指。",
         "更自然的握持：每根手指的弯曲各不相同，工具随手移动，左手会沿着斧柄滑动，双手同时握住带锯的把手。",
         "皮革工作手套（工具类研究）：戴上后可见，挥斧更快，摇曲柄产生更多能量。",
-        "挥斧时双手牢牢握住斧柄：击打时上方的手会滑到下方的手旁。"
+        "挥斧时双手牢牢握住斧柄：击打时上方的手会滑到下方的手旁。",
+        "逼真的工人：一体式身体可在肘部和膝盖弯曲，脸上有眼睛、眉毛和胡子，穿格子法兰绒衬衫、牛仔裤、皮带、皮靴，戴毡帽，每个人都不一样；配备安全装备时戴头盔和手套。他们双手握斧砍料，走路时自然摆动，把原木扛在肩上，锯木厂操作员双手握住把手。",
+        "玩家双手修正：手指不再陷进手掌，拇指会扣住握柄（包括手摇曲柄），挥斧时手指不再贴到镜头上，锯木厂从上方握持，电锯的手放在把手中间。"
       ],
       ru: [
         "Бригада рубщиков: рабочие, которых видно на карте, идут к штабелям, рубят и приносят брёвна на плече («Рабочий» и «Бригада» теперь одно исследование).",
@@ -163,7 +171,9 @@ window.VERSIONS = [
         "Новые кисти и предплечья с настоящей анатомией: костяшки, сухожилия, ногти, подушечки пальцев, основание большого пальца, запястье без швов и закатанный клетчатый фланелевый рукав; кожа с порами, волосками, веснушками, покраснениями, загаром и светом, просвечивающим сквозь пальцы.",
         "Более естественный хват: каждый палец сгибается по-своему, инструмент движется вместе с рукой, левая рука скользит по рукояти, а обе руки лежат на ручке ленточной пилы.",
         "Кожаные рабочие перчатки (исследование «Инструменты»): видны на руках, ускоряют удары топором и дают больше энергии на рукоятке.",
-        "Удар топором обеими руками, крепко держащими рукоять: верхняя рука на ударе съезжает к нижней."
+        "Удар топором обеими руками, крепко держащими рукоять: верхняя рука на ударе съезжает к нижней.",
+        "Реалистичные рабочие: цельное тело, сгибающееся в локтях и коленях, лица с глазами, бровями и бородой, клетчатые фланелевые рубашки, джинсы, ремни, кожаные ботинки и фетровые шляпы, все разные; в защитном снаряжении носят каски и перчатки. Рубят двумя руками, ходят с естественным покачиванием, носят бревно на плече, а оператор пилорамы держит рукоять двумя руками.",
+        "Исправлены руки игрока: пальцы больше не утопают в ладони, большие пальцы обхватывают рукоять (и у рукоятки генератора), при ударе топором пальцы не упираются в камеру, пилорама берётся сверху, а бензопила — рукой посередине рукояти."
       ],
       de: [
         "Holzfällertrupp: Arbeiter, die man auf der Karte sieht, gehen zu den Stapeln, hacken und tragen die Stämme auf der Schulter zurück (Arbeiter und Trupp sind jetzt eine einzige Forschung).",
@@ -195,7 +205,9 @@ window.VERSIONS = [
         "Neue Hände und Unterarme mit echter Anatomie: Knöchel, Sehnen, Nägel, Fingerballen, Daumenballen, ein nahtloses Handgelenk und ein hochgekrempelter karierter Flanellärmel; Haut mit Poren, Härchen, Sommersprossen, Rötungen, Bräune und Licht, das durch die Finger scheint.",
         "Natürlicherer Griff: Jeder Finger schließt anders, das Werkzeug bewegt sich mit der Hand, die linke Hand gleitet am Stiel entlang, und beide Hände liegen am Griff der Bandsäge.",
         "Arbeitshandschuhe aus Leder (Forschung bei Werkzeuge): sichtbar an den Händen, für schnellere Axthiebe und mehr Energie an der Kurbel.",
-        "Axthieb mit beiden Händen fest am Stiel: Die obere Hand gleitet beim Schlag zur unteren hinunter."
+        "Axthieb mit beiden Händen fest am Stiel: Die obere Hand gleitet beim Schlag zur unteren hinunter.",
+        "Realistische Arbeiter: ein Körper aus einem Stück, der sich in Ellbogen und Knien beugt, Gesichter mit Augen, Brauen und Bart, karierte Flanellhemden, Jeans, Gürtel, Lederstiefel und Filzhüte, jeder anders; mit Schutzausrüstung tragen sie Helm und Handschuhe. Sie hacken beidhändig, gehen mit natürlichem Schwung, tragen Stämme auf der Schulter, und der Sägewerksbediener hält den Griff mit beiden Händen.",
+        "Korrekturen an den Händen des Spielers: Finger sinken nicht mehr in die Handfläche, Daumen schließen sich um den Griff (auch an der Kurbel), beim Axthieb kleben keine Finger mehr an der Kamera, das Sägewerk wird von oben gegriffen und die Kettensäge mit der Hand in der Mitte des Griffs."
       ],
       fr: [
         "Équipe de tronçonnage : des ouvriers visibles sur la carte marchent jusqu'aux piles, coupent et rapportent les troncs sur l'épaule (Ouvrier et Équipe ne forment plus qu'une seule recherche).",
@@ -227,7 +239,9 @@ window.VERSIONS = [
         "Nouvelles mains et avant-bras à l'anatomie réelle : jointures, tendons, ongles, pulpe des doigts, base du pouce, poignet sans raccord et manche de flanelle à carreaux retroussée ; peau avec pores, poils, taches de rousseur, rougeurs, bronzage et lumière qui traverse les doigts.",
         "Prise plus naturelle : chaque doigt se ferme différemment, l'outil suit la main, la main gauche glisse le long du manche et les deux mains tiennent la poignée de la scie à ruban.",
         "Gants de travail en cuir (recherche Outils) : visibles sur les mains, ils donnent des coups de hache plus rapides et plus d'énergie à la manivelle.",
-        "Coup de hache avec les deux mains bien sur le manche : la main du haut descend vers celle du bas à l'impact."
+        "Coup de hache avec les deux mains bien sur le manche : la main du haut descend vers celle du bas à l'impact.",
+        "Ouvriers réalistes : corps d'une seule pièce qui plie aux coudes et aux genoux, visages avec yeux, sourcils et barbe, chemise en flanelle à carreaux, jean, ceinture, bottes en cuir et chapeau de feutre, chacun différent ; avec l'équipement de sécurité, ils portent casque et gants. Ils coupent à deux mains, marchent avec un balancement naturel, portent le tronc sur l'épaule, et l'opérateur de la scierie tient la poignée à deux mains.",
+        "Mains du joueur corrigées : les doigts ne s'enfoncent plus dans la paume, les pouces se ferment sur le manche (manivelle comprise), le coup de hache ne colle plus les doigts à la caméra, la scierie se saisit par le dessus et la tronçonneuse avec la main au milieu de la poignée."
       ],
       ja: [
         "伐採班：マップ上に見える作業員が丸太の山まで歩き、切り出して丸太を肩に担いで戻ってきます（「作業員」と「作業班」は1つの研究に統合）。",
@@ -259,7 +273,9 @@ window.VERSIONS = [
         "実際の解剖学に基づいた新しい手と前腕：指の関節、腱、爪、指の腹、親指の付け根、継ぎ目のない手首、まくり上げたチェックのフランネルの袖。肌には毛穴、産毛、そばかす、赤み、日焼けがあり、光が指を透かします。",
         "より自然な握り：指ごとに曲がり方が違い、道具が手に合わせて動き、左手は柄に沿って滑り、両手でバンドソーのハンドルを握ります。",
         "革の作業用手袋（「道具」の研究）：手にはめた状態で表示され、斧を振る速度とクランクで生まれるエネルギーが上がります。",
-        "両手でしっかり柄を握る斧の一撃：振り下ろすときに上の手が下の手まで滑り降ります。"
+        "両手でしっかり柄を握る斧の一撃：振り下ろすときに上の手が下の手まで滑り降ります。",
+        "リアルな作業員：肘と膝で曲がる一体型の体、目・眉・ひげのある顔、チェックのフランネルシャツ、ジーンズ、ベルト、革のブーツ、フェルト帽で、一人ひとり違います。安全装備ではヘルメットと手袋を着用。両手で斧を振り、自然に揺れながら歩き、丸太を肩に担ぎ、製材所の作業員は両手でハンドルを握ります。",
+        "プレイヤーの手を修正：指が手のひらに埋まらなくなり、親指が柄（クランクも含む）をしっかり握り、斧を振るときに指がカメラに張り付かなくなり、製材所は上から、チェーンソーはハンドルの中央を握ります。"
       ],
       ko: [
         "벌목 작업반: 지도에 보이는 일꾼들이 통나무 더미로 걸어가 자르고, 통나무를 어깨에 메고 돌아옵니다 (일꾼과 작업반이 하나의 연구로 통합).",
@@ -291,7 +307,9 @@ window.VERSIONS = [
         "실제 해부 구조를 갖춘 새 손과 팔뚝: 손가락 마디, 힘줄, 손톱, 손가락 끝살, 엄지 뿌리, 이음매 없는 손목, 걷어 올린 체크무늬 플란넬 소매. 피부에는 모공, 잔털, 주근깨, 붉은 기, 그을림이 있고 빛이 손가락을 투과합니다.",
         "더 자연스러운 쥐기: 손가락마다 다르게 굽고, 도구가 손을 따라 움직이며, 왼손은 자루를 따라 미끄러지고, 두 손이 띠톱 손잡이를 잡습니다.",
         "가죽 작업 장갑(도구 연구): 손에 낀 모습이 보이고, 도끼질이 빨라지며 크랭크에서 더 많은 에너지를 얻습니다.",
-        "두 손으로 자루를 단단히 잡는 도끼질: 내리칠 때 위쪽 손이 아래쪽 손까지 미끄러져 내려옵니다."
+        "두 손으로 자루를 단단히 잡는 도끼질: 내리칠 때 위쪽 손이 아래쪽 손까지 미끄러져 내려옵니다.",
+        "사실적인 일꾼: 팔꿈치와 무릎에서 굽는 일체형 몸, 눈·눈썹·수염이 있는 얼굴, 체크무늬 플란넬 셔츠, 청바지, 벨트, 가죽 부츠, 펠트 모자를 갖췄고 모두 다르게 생겼습니다. 안전 장비를 갖추면 헬멧과 장갑을 씁니다. 두 손으로 도끼질하고, 자연스럽게 흔들며 걷고, 통나무를 어깨에 메며, 제재소 작업자는 두 손으로 손잡이를 잡습니다.",
+        "플레이어 손 수정: 손가락이 더 이상 손바닥에 파묻히지 않고, 엄지가 자루(크랭크 포함)를 감싸며, 도끼질할 때 손가락이 카메라에 붙지 않고, 제재소는 위에서 잡고 전기톱은 손잡이 가운데를 잡습니다."
       ]
     }
   },
