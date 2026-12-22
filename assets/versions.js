@@ -1,11 +1,21 @@
 // Para publicar una versión nueva: agregá un objeto al PRINCIPIO de la lista.
 window.VERSIONS = [
   {
-    id: "Beta 0.13 Build 3",
+    id: "Beta 0.13",
     date: "2026-12",
     status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
     notes: {
       es: [
+        "Cuadrilla de tronzado: trabajadores que se ven en el mapa caminan hasta las pilas, tronzan y traen los troncos al hombro (Peón y Cuadrilla ahora son una sola investigación).",
+        "Centro de Investigación por dentro: se entra, tiene ventanas de vidrio y un laboratorio de la madera equipado.",
+        "Kiosco: precios en pantallas adentro y un pallet fijo para dejar y sacar materiales (los troncos mojados se secan solos).",
+        "Cajas de 30 junto a cada máquina: lo producido queda ahí hasta que lo sacás.",
+        "Carreta de mano que te sigue, con su propio lugar de carga (el doble que antes).",
+        "Bolsillos y cinturón: hasta 7 espacios en la barra rápida.",
+        "Pozos con agua en el Cuadrante 3 (bomba y guinche) y una cantera en terrazas en el Cuadrante 4.",
+        "Aserradero y playa de clasificación rehechos; hachazo en arco desde el hombro.",
+        "Música ambiental tranquila con una radio para prenderla o apagarla, sonido nuevo del hachazo, y no llueve bajo techo.",
+        "Farolas: 1 al empezar, 1,5 W cada una. Gráficos en Ultra de entrada cuando la PC lo permite.",
         "3 idiomas nuevos: francés, japonés y coreano. Ya son 9, los mismos que la web.",
         "Tutorial guiado para los primeros 15 minutos: 9 objetivos con un premio cada uno.",
         "Motosierra: corta mucho más rápido que el hacha. Gasta nafta y aceite de cadena, y la cadena se afila con lima en el banco de trabajo.",
@@ -28,6 +38,16 @@ window.VERSIONS = [
         "Hachazo con las dos manos firmes en el mango: la de arriba baja hasta la de abajo al golpear."
       ],
       en: [
+        "Chopping crew: workers you can see on the map walk to the piles, chop and carry the logs back on their shoulders (Worker and Crew are now a single research).",
+        "Research Center interior: you can walk in, with glass windows and a fully equipped wood lab.",
+        "Kiosk: prices on screens inside and a fixed pallet to drop off and pick up materials (wet logs dry on their own).",
+        "Crates of 30 next to each machine: output stays there until you take it.",
+        "A hand cart that follows you, with its own cargo space (twice as much as before).",
+        "Pockets and a belt: up to 7 quick bar slots.",
+        "Water wells in Quadrant 3 (pump and winch) and a terraced quarry in Quadrant 4.",
+        "Rebuilt sawmill and sorting yard; the axe swing now arcs from the shoulder.",
+        "Calm ambient music with a radio to turn it on or off, a new axe sound, and no rain under roofs.",
+        "Street lamps: 1 at the start, 1.5 W each. Ultra graphics by default when your PC can handle it.",
         "3 new languages: French, Japanese and Korean. That makes 9, the same as the website.",
         "Guided tutorial for the first 15 minutes: 9 goals, each with a reward.",
         "Chainsaw: cuts much faster than the axe. It uses fuel and chain oil, and you sharpen the chain with a file at the workbench.",
@@ -50,6 +70,16 @@ window.VERSIONS = [
         "Axe swing with both hands firmly on the handle: the top hand slides down to the bottom one on impact."
       ],
       pt: [
+        "Equipe de corte: trabalhadores visíveis no mapa caminham até as pilhas, cortam e trazem os troncos no ombro (Peão e Equipe agora são uma só pesquisa).",
+        "Centro de Pesquisa por dentro: dá para entrar, com janelas de vidro e um laboratório da madeira equipado.",
+        "Quiosque: preços em telas lá dentro e um pallet fixo para deixar e retirar materiais (troncos molhados secam sozinhos).",
+        "Caixas de 30 ao lado de cada máquina: a produção fica ali até você retirar.",
+        "Carrinho de mão que te segue, com seu próprio espaço de carga (o dobro de antes).",
+        "Bolsos e cinto: até 7 espaços na barra rápida.",
+        "Poços com água no Quadrante 3 (bomba e guincho) e uma pedreira em terraços no Quadrante 4.",
+        "Serraria e pátio de classificação refeitos; machadada em arco a partir do ombro.",
+        "Música ambiente tranquila com um rádio para ligar ou desligar, som novo da machadada, e não chove sob teto.",
+        "Postes de luz: 1 no início, 1,5 W cada. Gráficos em Ultra por padrão quando o PC aguenta.",
         "3 idiomas novos: francês, japonês e coreano. Agora são 9, os mesmos do site.",
         "Tutorial guiado para os primeiros 15 minutos: 9 objetivos, cada um com um prêmio.",
         "Motosserra: corta muito mais rápido que o machado. Gasta gasolina e óleo de corrente, e a corrente é afiada com lima na bancada.",
@@ -72,6 +102,16 @@ window.VERSIONS = [
         "Machadada com as duas mãos firmes no cabo: a de cima desce até a de baixo ao golpear."
       ],
       zh: [
+        "伐木队：地图上可见的工人会走到原木堆，砍料后把原木扛回来（雇工和伐木队现在合并为同一项研究）。",
+        "研究中心内部：可以进入，有玻璃窗和设备齐全的木材实验室。",
+        "小卖部：室内屏幕显示价格，并有固定托盘用于存放和取出材料（湿原木会自行晾干）。",
+        "每台机器旁有 30 格箱子：产出会留在那里，直到你取走。",
+        "会跟着你走的手推车，有自己的装载空间（是以前的两倍）。",
+        "口袋和腰带：快捷栏最多 7 格。",
+        "第 3 区有带水的井（水泵和绞车），第 4 区有阶梯式采石场。",
+        "锯木厂和分拣场重做；斧头从肩部挥出弧线。",
+        "安静的环境音乐，可用收音机开关；新的斧头音效；屋檐下不会淋雨。",
+        "路灯：开局 1 盏，每盏 1.5 W。电脑性能允许时默认使用超高画质。",
         "新增 3 种语言：法语、日语和韩语。现在共 9 种，与官网相同。",
         "前 15 分钟的引导教程：9 个目标，每个都有奖励。",
         "电锯：比斧头快得多。会消耗汽油和链条油，链条要在工作台上用锉刀打磨。",
@@ -94,6 +134,16 @@ window.VERSIONS = [
         "挥斧时双手牢牢握住斧柄：击打时上方的手会滑到下方的手旁。"
       ],
       ru: [
+        "Бригада рубщиков: рабочие, которых видно на карте, идут к штабелям, рубят и приносят брёвна на плече («Рабочий» и «Бригада» теперь одно исследование).",
+        "Исследовательский центр изнутри: в него можно зайти, есть стеклянные окна и оборудованная лаборатория древесины.",
+        "Киоск: цены на экранах внутри и постоянный поддон, чтобы оставлять и забирать материалы (мокрые брёвна сохнут сами).",
+        "Ящики на 30 у каждой машины: продукция лежит там, пока вы её не заберёте.",
+        "Ручная тележка, которая следует за вами, со своим местом для груза (вдвое больше, чем раньше).",
+        "Карманы и пояс: до 7 ячеек на панели быстрого доступа.",
+        "Колодцы с водой в секторе 3 (насос и лебёдка) и террасный карьер в секторе 4.",
+        "Переделаны лесопилка и сортировочная площадка; удар топором идёт дугой от плеча.",
+        "Спокойная фоновая музыка с радио, чтобы её включать и выключать, новый звук удара топора, под крышей дождь не идёт.",
+        "Фонари: 1 в начале, по 1,5 Вт каждый. Графика Ultra по умолчанию, если ПК позволяет.",
         "3 новых языка: французский, японский и корейский. Теперь их 9, как и на сайте.",
         "Обучение на первые 15 минут: 9 целей, за каждую награда.",
         "Бензопила: режет намного быстрее топора. Расходует бензин и цепное масло, а цепь затачивается напильником на верстаке.",
@@ -116,6 +166,16 @@ window.VERSIONS = [
         "Удар топором обеими руками, крепко держащими рукоять: верхняя рука на ударе съезжает к нижней."
       ],
       de: [
+        "Holzfällertrupp: Arbeiter, die man auf der Karte sieht, gehen zu den Stapeln, hacken und tragen die Stämme auf der Schulter zurück (Arbeiter und Trupp sind jetzt eine einzige Forschung).",
+        "Forschungszentrum von innen: Man kann hineingehen, mit Glasfenstern und einem ausgestatteten Holzlabor.",
+        "Kiosk: Preise auf Bildschirmen drinnen und eine feste Palette zum Abladen und Abholen von Material (nasse Stämme trocknen von selbst).",
+        "Kisten für 30 neben jeder Maschine: Die Produktion bleibt dort, bis du sie herausnimmst.",
+        "Ein Handkarren, der dir folgt, mit eigenem Laderaum (doppelt so viel wie vorher).",
+        "Taschen und Gürtel: bis zu 7 Plätze in der Schnellleiste.",
+        "Wasserbrunnen in Quadrant 3 (Pumpe und Winde) und ein terrassierter Steinbruch in Quadrant 4.",
+        "Sägewerk und Sortierplatz neu gebaut; der Axthieb schwingt im Bogen aus der Schulter.",
+        "Ruhige Ambient-Musik mit einem Radio zum Ein- und Ausschalten, neuer Axt-Sound, und unter Dächern regnet es nicht.",
+        "Straßenlaternen: 1 zu Beginn, je 1,5 W. Ultra-Grafik standardmäßig, wenn der PC es schafft.",
         "3 neue Sprachen: Französisch, Japanisch und Koreanisch. Damit sind es 9, wie auf der Website.",
         "Geführtes Tutorial für die ersten 15 Minuten: 9 Ziele mit je einer Belohnung.",
         "Kettensäge: schneidet viel schneller als die Axt. Sie verbraucht Benzin und Kettenöl, und die Kette wird an der Werkbank mit der Feile geschärft.",
@@ -138,6 +198,16 @@ window.VERSIONS = [
         "Axthieb mit beiden Händen fest am Stiel: Die obere Hand gleitet beim Schlag zur unteren hinunter."
       ],
       fr: [
+        "Équipe de tronçonnage : des ouvriers visibles sur la carte marchent jusqu'aux piles, coupent et rapportent les troncs sur l'épaule (Ouvrier et Équipe ne forment plus qu'une seule recherche).",
+        "Intérieur du Centre de recherche : on peut y entrer, avec des fenêtres vitrées et un laboratoire du bois équipé.",
+        "Kiosque : prix affichés sur des écrans à l'intérieur et une palette fixe pour déposer et reprendre des matériaux (les troncs mouillés sèchent tout seuls).",
+        "Caisses de 30 à côté de chaque machine : la production y reste jusqu'à ce que vous la récupériez.",
+        "Une charrette à bras qui vous suit, avec son propre espace de chargement (deux fois plus qu'avant).",
+        "Poches et ceinture : jusqu'à 7 emplacements dans la barre rapide.",
+        "Puits d'eau dans le quadrant 3 (pompe et treuil) et une carrière en terrasses dans le quadrant 4.",
+        "Scierie et parc de tri refaits ; le coup de hache part de l'épaule en arc.",
+        "Musique d'ambiance calme avec une radio pour l'allumer ou l'éteindre, nouveau son de hache, et il ne pleut plus sous les toits.",
+        "Lampadaires : 1 au départ, 1,5 W chacun. Graphismes en Ultra par défaut quand le PC le permet.",
         "3 nouvelles langues : français, japonais et coréen. Cela fait 9, les mêmes que le site.",
         "Tutoriel guidé pour les 15 premières minutes : 9 objectifs avec une récompense chacun.",
         "Tronçonneuse : coupe bien plus vite que la hache. Elle consomme de l'essence et de l'huile de chaîne, et la chaîne s'affûte à la lime sur l'établi.",
@@ -160,6 +230,16 @@ window.VERSIONS = [
         "Coup de hache avec les deux mains bien sur le manche : la main du haut descend vers celle du bas à l'impact."
       ],
       ja: [
+        "伐採班：マップ上に見える作業員が丸太の山まで歩き、切り出して丸太を肩に担いで戻ってきます（「作業員」と「作業班」は1つの研究に統合）。",
+        "研究センターの内部：中に入れるようになり、ガラス窓と設備の整った木材ラボがあります。",
+        "売店：店内の画面に価格を表示。資材を置いたり取ったりできる固定パレットを設置（濡れた丸太は自然に乾きます）。",
+        "各機械の横に30個入りの箱：生産物は取り出すまでそこに残ります。",
+        "あなたについてくる手押し車。専用の積載スペース付き（以前の2倍）。",
+        "ポケットとベルト：クイックバーが最大7枠に。",
+        "エリア3に水の出る井戸（ポンプとウインチ）、エリア4に段々状の採石場。",
+        "製材所と仕分け場を作り直し、斧は肩から弧を描いて振るようになりました。",
+        "ラジオでオン・オフできる穏やかな環境音楽、新しい斧の音、屋根の下では雨に濡れません。",
+        "街灯：最初は1本、1本あたり1.5 W。PCの性能が足りればグラフィックは最初からウルトラ。",
         "新しく3言語に対応：フランス語、日本語、韓国語。ウェブサイトと同じ9言語になりました。",
         "最初の15分間のガイド付きチュートリアル：9つの目標と、それぞれの報酬。",
         "チェーンソー：斧よりはるかに速く切れます。燃料とチェーンオイルを消費し、チェーンは作業台でヤスリを使って研ぎます。",
@@ -182,6 +262,16 @@ window.VERSIONS = [
         "両手でしっかり柄を握る斧の一撃：振り下ろすときに上の手が下の手まで滑り降ります。"
       ],
       ko: [
+        "벌목 작업반: 지도에 보이는 일꾼들이 통나무 더미로 걸어가 자르고, 통나무를 어깨에 메고 돌아옵니다 (일꾼과 작업반이 하나의 연구로 통합).",
+        "연구 센터 내부: 안으로 들어갈 수 있고, 유리창과 장비를 갖춘 목재 연구실이 있습니다.",
+        "키오스크: 안쪽 화면에 가격 표시, 자재를 두고 꺼낼 수 있는 고정 팔레트 (젖은 통나무는 저절로 마릅니다).",
+        "각 기계 옆 30칸 상자: 생산물은 꺼낼 때까지 그곳에 남습니다.",
+        "당신을 따라오는 손수레, 전용 적재 공간 포함 (이전의 두 배).",
+        "주머니와 벨트: 퀵바 최대 7칸.",
+        "구역 3에 물이 나오는 우물 (펌프와 윈치), 구역 4에 계단식 채석장.",
+        "제재소와 분류장 재제작, 도끼질이 어깨에서 호를 그리며 나갑니다.",
+        "라디오로 켜고 끌 수 있는 잔잔한 배경 음악, 새로운 도끼 소리, 지붕 아래에서는 비를 맞지 않습니다.",
+        "가로등: 시작 시 1개, 개당 1.5 W. PC 사양이 되면 그래픽이 기본으로 울트라.",
         "새 언어 3개: 프랑스어, 일본어, 한국어. 이제 웹사이트와 같은 9개 언어입니다.",
         "처음 15분을 위한 안내 튜토리얼: 목표 9개, 목표마다 보상.",
         "전기톱: 도끼보다 훨씬 빨리 자릅니다. 휘발유와 체인 오일을 쓰고, 체인은 작업대에서 줄로 갈아야 합니다.",
@@ -202,306 +292,6 @@ window.VERSIONS = [
         "더 자연스러운 쥐기: 손가락마다 다르게 굽고, 도구가 손을 따라 움직이며, 왼손은 자루를 따라 미끄러지고, 두 손이 띠톱 손잡이를 잡습니다.",
         "가죽 작업 장갑(도구 연구): 손에 낀 모습이 보이고, 도끼질이 빨라지며 크랭크에서 더 많은 에너지를 얻습니다.",
         "두 손으로 자루를 단단히 잡는 도끼질: 내리칠 때 위쪽 손이 아래쪽 손까지 미끄러져 내려옵니다."
-      ]
-    }
-  },
-  {
-    id: "Beta 0.13",
-    date: "2026-12",
-    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
-    notes: {
-      es: [
-        "Cuadrilla de tronzado: trabajadores que se ven en el mapa caminan hasta las pilas, tronzan y traen los troncos al hombro (Peón y Cuadrilla ahora son una sola investigación).",
-        "Centro de Investigación por dentro: se entra, tiene ventanas de vidrio y un laboratorio de la madera equipado.",
-        "Kiosco: precios en pantallas adentro y un pallet fijo para dejar y sacar materiales (los troncos mojados se secan solos).",
-        "Cajas de 30 junto a cada máquina: lo producido queda ahí hasta que lo sacás.",
-        "Carreta de mano que te sigue, con su propio lugar de carga (el doble que antes).",
-        "Bolsillos y cinturón: hasta 7 espacios en la barra rápida.",
-        "Pozos con agua en el Cuadrante 3 (bomba y guinche) y una cantera en terrazas en el Cuadrante 4.",
-        "Aserradero y playa de clasificación rehechos; hachazo en arco desde el hombro.",
-        "Música ambiental tranquila con una radio para prenderla o apagarla, sonido nuevo del hachazo, y no llueve bajo techo.",
-        "Farolas: 1 al empezar, 1,5 W cada una. Gráficos en Ultra de entrada cuando la PC lo permite."
-      ],
-      en: [
-        "Chopping crew: workers you can see on the map walk to the piles, chop and carry the logs back on their shoulders (Worker and Crew are now a single research).",
-        "Research Center interior: you can walk in, with glass windows and a fully equipped wood lab.",
-        "Kiosk: prices on screens inside and a fixed pallet to drop off and pick up materials (wet logs dry on their own).",
-        "Crates of 30 next to each machine: output stays there until you take it.",
-        "A hand cart that follows you, with its own cargo space (twice as much as before).",
-        "Pockets and a belt: up to 7 quick bar slots.",
-        "Water wells in Quadrant 3 (pump and winch) and a terraced quarry in Quadrant 4.",
-        "Rebuilt sawmill and sorting yard; the axe swing now arcs from the shoulder.",
-        "Calm ambient music with a radio to turn it on or off, a new axe sound, and no rain under roofs.",
-        "Street lamps: 1 at the start, 1.5 W each. Ultra graphics by default when your PC can handle it."
-      ],
-      pt: [
-        "Equipe de corte: trabalhadores visíveis no mapa caminham até as pilhas, cortam e trazem os troncos no ombro (Peão e Equipe agora são uma só pesquisa).",
-        "Centro de Pesquisa por dentro: dá para entrar, com janelas de vidro e um laboratório da madeira equipado.",
-        "Quiosque: preços em telas lá dentro e um pallet fixo para deixar e retirar materiais (troncos molhados secam sozinhos).",
-        "Caixas de 30 ao lado de cada máquina: a produção fica ali até você retirar.",
-        "Carrinho de mão que te segue, com seu próprio espaço de carga (o dobro de antes).",
-        "Bolsos e cinto: até 7 espaços na barra rápida.",
-        "Poços com água no Quadrante 3 (bomba e guincho) e uma pedreira em terraços no Quadrante 4.",
-        "Serraria e pátio de classificação refeitos; machadada em arco a partir do ombro.",
-        "Música ambiente tranquila com um rádio para ligar ou desligar, som novo da machadada, e não chove sob teto.",
-        "Postes de luz: 1 no início, 1,5 W cada. Gráficos em Ultra por padrão quando o PC aguenta."
-      ],
-      zh: [
-        "伐木队：地图上可见的工人会走到原木堆，砍料后把原木扛回来（雇工和伐木队现在合并为同一项研究）。",
-        "研究中心内部：可以进入，有玻璃窗和设备齐全的木材实验室。",
-        "小卖部：室内屏幕显示价格，并有固定托盘用于存放和取出材料（湿原木会自行晾干）。",
-        "每台机器旁有 30 格箱子：产出会留在那里，直到你取走。",
-        "会跟着你走的手推车，有自己的装载空间（是以前的两倍）。",
-        "口袋和腰带：快捷栏最多 7 格。",
-        "第 3 区有带水的井（水泵和绞车），第 4 区有阶梯式采石场。",
-        "锯木厂和分拣场重做；斧头从肩部挥出弧线。",
-        "安静的环境音乐，可用收音机开关；新的斧头音效；屋檐下不会淋雨。",
-        "路灯：开局 1 盏，每盏 1.5 W。电脑性能允许时默认使用超高画质。"
-      ],
-      ru: [
-        "Бригада рубщиков: рабочие, которых видно на карте, идут к штабелям, рубят и приносят брёвна на плече («Рабочий» и «Бригада» теперь одно исследование).",
-        "Исследовательский центр изнутри: в него можно зайти, есть стеклянные окна и оборудованная лаборатория древесины.",
-        "Киоск: цены на экранах внутри и постоянный поддон, чтобы оставлять и забирать материалы (мокрые брёвна сохнут сами).",
-        "Ящики на 30 у каждой машины: продукция лежит там, пока вы её не заберёте.",
-        "Ручная тележка, которая следует за вами, со своим местом для груза (вдвое больше, чем раньше).",
-        "Карманы и пояс: до 7 ячеек на панели быстрого доступа.",
-        "Колодцы с водой в секторе 3 (насос и лебёдка) и террасный карьер в секторе 4.",
-        "Переделаны лесопилка и сортировочная площадка; удар топором идёт дугой от плеча.",
-        "Спокойная фоновая музыка с радио, чтобы её включать и выключать, новый звук удара топора, под крышей дождь не идёт.",
-        "Фонари: 1 в начале, по 1,5 Вт каждый. Графика Ultra по умолчанию, если ПК позволяет."
-      ],
-      de: [
-        "Holzfällertrupp: Arbeiter, die man auf der Karte sieht, gehen zu den Stapeln, hacken und tragen die Stämme auf der Schulter zurück (Arbeiter und Trupp sind jetzt eine einzige Forschung).",
-        "Forschungszentrum von innen: Man kann hineingehen, mit Glasfenstern und einem ausgestatteten Holzlabor.",
-        "Kiosk: Preise auf Bildschirmen drinnen und eine feste Palette zum Abladen und Abholen von Material (nasse Stämme trocknen von selbst).",
-        "Kisten für 30 neben jeder Maschine: Die Produktion bleibt dort, bis du sie herausnimmst.",
-        "Ein Handkarren, der dir folgt, mit eigenem Laderaum (doppelt so viel wie vorher).",
-        "Taschen und Gürtel: bis zu 7 Plätze in der Schnellleiste.",
-        "Wasserbrunnen in Quadrant 3 (Pumpe und Winde) und ein terrassierter Steinbruch in Quadrant 4.",
-        "Sägewerk und Sortierplatz neu gebaut; der Axthieb schwingt im Bogen aus der Schulter.",
-        "Ruhige Ambient-Musik mit einem Radio zum Ein- und Ausschalten, neuer Axt-Sound, und unter Dächern regnet es nicht.",
-        "Straßenlaternen: 1 zu Beginn, je 1,5 W. Ultra-Grafik standardmäßig, wenn der PC es schafft."
-      ],
-      fr: [
-        "Équipe de tronçonnage : des ouvriers visibles sur la carte marchent jusqu'aux piles, coupent et rapportent les troncs sur l'épaule (Ouvrier et Équipe ne forment plus qu'une seule recherche).",
-        "Intérieur du Centre de recherche : on peut y entrer, avec des fenêtres vitrées et un laboratoire du bois équipé.",
-        "Kiosque : prix affichés sur des écrans à l'intérieur et une palette fixe pour déposer et reprendre des matériaux (les troncs mouillés sèchent tout seuls).",
-        "Caisses de 30 à côté de chaque machine : la production y reste jusqu'à ce que vous la récupériez.",
-        "Une charrette à bras qui vous suit, avec son propre espace de chargement (deux fois plus qu'avant).",
-        "Poches et ceinture : jusqu'à 7 emplacements dans la barre rapide.",
-        "Puits d'eau dans le quadrant 3 (pompe et treuil) et une carrière en terrasses dans le quadrant 4.",
-        "Scierie et parc de tri refaits ; le coup de hache part de l'épaule en arc.",
-        "Musique d'ambiance calme avec une radio pour l'allumer ou l'éteindre, nouveau son de hache, et il ne pleut plus sous les toits.",
-        "Lampadaires : 1 au départ, 1,5 W chacun. Graphismes en Ultra par défaut quand le PC le permet."
-      ],
-      ja: [
-        "伐採班：マップ上に見える作業員が丸太の山まで歩き、切り出して丸太を肩に担いで戻ってきます（「作業員」と「作業班」は1つの研究に統合）。",
-        "研究センターの内部：中に入れるようになり、ガラス窓と設備の整った木材ラボがあります。",
-        "売店：店内の画面に価格を表示。資材を置いたり取ったりできる固定パレットを設置（濡れた丸太は自然に乾きます）。",
-        "各機械の横に30個入りの箱：生産物は取り出すまでそこに残ります。",
-        "あなたについてくる手押し車。専用の積載スペース付き（以前の2倍）。",
-        "ポケットとベルト：クイックバーが最大7枠に。",
-        "エリア3に水の出る井戸（ポンプとウインチ）、エリア4に段々状の採石場。",
-        "製材所と仕分け場を作り直し、斧は肩から弧を描いて振るようになりました。",
-        "ラジオでオン・オフできる穏やかな環境音楽、新しい斧の音、屋根の下では雨に濡れません。",
-        "街灯：最初は1本、1本あたり1.5 W。PCの性能が足りればグラフィックは最初からウルトラ。"
-      ],
-      ko: [
-        "벌목 작업반: 지도에 보이는 일꾼들이 통나무 더미로 걸어가 자르고, 통나무를 어깨에 메고 돌아옵니다 (일꾼과 작업반이 하나의 연구로 통합).",
-        "연구 센터 내부: 안으로 들어갈 수 있고, 유리창과 장비를 갖춘 목재 연구실이 있습니다.",
-        "키오스크: 안쪽 화면에 가격 표시, 자재를 두고 꺼낼 수 있는 고정 팔레트 (젖은 통나무는 저절로 마릅니다).",
-        "각 기계 옆 30칸 상자: 생산물은 꺼낼 때까지 그곳에 남습니다.",
-        "당신을 따라오는 손수레, 전용 적재 공간 포함 (이전의 두 배).",
-        "주머니와 벨트: 퀵바 최대 7칸.",
-        "구역 3에 물이 나오는 우물 (펌프와 윈치), 구역 4에 계단식 채석장.",
-        "제재소와 분류장 재제작, 도끼질이 어깨에서 호를 그리며 나갑니다.",
-        "라디오로 켜고 끌 수 있는 잔잔한 배경 음악, 새로운 도끼 소리, 지붕 아래에서는 비를 맞지 않습니다.",
-        "가로등: 시작 시 1개, 개당 1.5 W. PC 사양이 되면 그래픽이 기본으로 울트라."
-      ]
-    }
-  },
-  {
-    id: "Beta 0.12 Build 3",
-    date: "2026-12",
-    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
-    notes: {
-      es: [
-        "Caballete de descortezar: el tronco pelado vale más y se seca enseguida; la corteza se vende o se quema en la caldera.",
-        "Aserradero con rodillos: se empuja a mano o con cinta motorizada y carga automática.",
-        "Playa de clasificación con tres corrales por diámetro, que da +15 % a tablas y kits.",
-        "Los edificios se pueden mover y desarmar (devuelve el 75 %), y las zonas prohibidas se ven en rojo al colocar.",
-        "Tobogán por la barranca y malacate con cable que sube los troncos.",
-        "Pedidos de vecinos en un tablón del Kiosco, con premio, reputación y pedidos grandes.",
-        "Peones contratables que caminan a las pilas, tronzan y vuelven con troncos al hombro."
-      ],
-      en: [
-        "Debarking trestle: peeled logs are worth more and dry right away; the bark can be sold or burned in the boiler.",
-        "Roller sawmill: push logs by hand or use a motorized belt with automatic loading.",
-        "Sorting yard with three pens by diameter, giving +15% to boards and kits.",
-        "Buildings can be moved and dismantled (75% refund), and forbidden zones show in red while placing.",
-        "A log slide down the slope and a cable winch that hauls logs up.",
-        "Neighbor orders on a board at the Kiosk, with rewards, reputation and big orders.",
-        "Hireable workers who walk to the piles, chop and come back with logs on their shoulders."
-      ],
-      pt: [
-        "Cavalete de descascar: o tronco descascado vale mais e seca na hora; a casca é vendida ou queimada na caldeira.",
-        "Serraria com roletes: empurra-se à mão ou com esteira motorizada e carga automática.",
-        "Pátio de classificação com três currais por diâmetro, que dá +15% a tábuas e kits.",
-        "As construções podem ser movidas e desmontadas (devolve 75%), e as zonas proibidas aparecem em vermelho ao posicionar.",
-        "Tobogã pela ribanceira e guincho com cabo que sobe os troncos.",
-        "Pedidos dos vizinhos num quadro do Quiosque, com prêmio, reputação e pedidos grandes.",
-        "Peões contratáveis que caminham até as pilhas, cortam e voltam com troncos no ombro."
-      ],
-      zh: [
-        "剥皮架：剥皮原木更值钱且立刻变干；树皮可以出售或在锅炉里烧掉。",
-        "滚轮锯木厂：可以手推，也可以用电动传送带自动上料。",
-        "按直径分为三个围栏的分拣场，木板和套件价格 +15%。",
-        "建筑可以移动和拆除（返还 75%），放置时禁止区域显示为红色。",
-        "沿山坡的滑道，以及用钢缆把原木拉上来的绞盘。",
-        "小卖部的告示板上有邻居订单，带奖励、声望和大订单。",
-        "可雇佣的工人会走到原木堆旁砍料，再扛着原木回来。"
-      ],
-      ru: [
-        "Козлы для окорки: окорённое бревно дороже и сразу высыхает; кору можно продать или сжечь в котле.",
-        "Лесопилка с роликами: брёвна толкают вручную или подают моторизованной лентой с автозагрузкой.",
-        "Сортировочная площадка с тремя загонами по диаметру даёт +15% к доскам и наборам.",
-        "Здания можно перемещать и разбирать (возврат 75%), а запретные зоны подсвечиваются красным при установке.",
-        "Жёлоб по склону и лебёдка с тросом, которая поднимает брёвна.",
-        "Заказы соседей на доске у киоска: награды, репутация и крупные заказы.",
-        "Нанимаемые рабочие идут к штабелям, рубят и возвращаются с брёвнами на плече."
-      ],
-      de: [
-        "Entrindungsbock: Geschälte Stämme sind mehr wert und trocknen sofort; die Rinde wird verkauft oder im Kessel verbrannt.",
-        "Rollensägewerk: Stämme von Hand schieben oder per motorisiertem Band mit automatischer Beladung.",
-        "Sortierplatz mit drei Pferchen nach Durchmesser, gibt +15 % auf Bretter und Bausätze.",
-        "Gebäude lassen sich versetzen und abbauen (75 % zurück), Sperrzonen werden beim Platzieren rot angezeigt.",
-        "Eine Holzrutsche den Hang hinunter und eine Seilwinde, die Stämme hochzieht.",
-        "Aufträge der Nachbarn an einer Tafel am Kiosk, mit Belohnung, Ruf und Großaufträgen.",
-        "Anheuerbare Arbeiter gehen zu den Stapeln, hacken und kommen mit Stämmen auf der Schulter zurück."
-      ],
-      fr: [
-        "Chevalet d'écorçage : le tronc écorcé vaut plus et sèche tout de suite ; l'écorce se vend ou se brûle dans la chaudière.",
-        "Scierie à rouleaux : on pousse les troncs à la main ou avec un tapis motorisé à chargement automatique.",
-        "Parc de tri avec trois enclos par diamètre, qui donne +15 % aux planches et aux kits.",
-        "Les bâtiments peuvent être déplacés et démontés (75 % remboursés), et les zones interdites apparaissent en rouge pendant le placement.",
-        "Un toboggan le long de la falaise et un treuil à câble qui remonte les troncs.",
-        "Commandes des voisins sur un tableau du Kiosque, avec récompenses, réputation et grosses commandes.",
-        "Des ouvriers à embaucher qui marchent jusqu'aux piles, coupent et reviennent avec des troncs sur l'épaule."
-      ],
-      ja: [
-        "皮むき台：皮をむいた丸太は高く売れ、すぐに乾きます。樹皮は売るか、ボイラーで燃やせます。",
-        "ローラー式製材所：丸太を手で押すか、自動積み込み付きの電動ベルトで送ります。",
-        "直径別に3つの囲いがある仕分け場。板材とキットが+15%。",
-        "建物を移動・解体できるように（75%返却）。配置中は禁止エリアが赤く表示されます。",
-        "崖を下る丸太滑り台と、丸太を引き上げるケーブル式ウインチ。",
-        "売店の掲示板に近所の人からの注文。報酬、評判、大口注文あり。",
-        "雇える作業員が丸太の山まで歩き、切り出して丸太を肩に担いで戻ってきます。"
-      ],
-      ko: [
-        "껍질 벗기기 작업대: 껍질을 벗긴 통나무는 더 비싸고 바로 마릅니다. 나무껍질은 팔거나 보일러에서 태울 수 있습니다.",
-        "롤러 제재소: 통나무를 손으로 밀거나 자동 적재되는 전동 벨트를 사용합니다.",
-        "지름별 우리 3개가 있는 분류장, 판재와 키트 +15%.",
-        "건물을 옮기고 해체할 수 있으며 (75% 환급), 배치할 때 금지 구역이 빨간색으로 표시됩니다.",
-        "절벽을 따라 내려가는 통나무 미끄럼틀과 통나무를 끌어올리는 케이블 윈치.",
-        "키오스크 게시판의 이웃 주문: 보상, 평판, 대량 주문.",
-        "고용할 수 있는 일꾼들이 통나무 더미로 걸어가 자르고 통나무를 어깨에 메고 돌아옵니다."
-      ]
-    }
-  },
-  {
-    id: "Beta 0.12 Build 2",
-    date: "2026-12",
-    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
-    notes: {
-      es: [
-        "Las manos y brazos de la manivela ahora son los mismos para todo: hacha, troncos, carro y controles.",
-        "La manivela da 1 Wh cada 15 s al principio, y los engranajes duplican eso por nivel.",
-        "Después de vender, al salir del Kiosco el dron despega con la carga y vuelve vacío.",
-        "Tala dirigida: la muesca marca hacia dónde cae el árbol. Antes de caer cruje y tiembla, se inclina despacio y después acelera; al golpear levanta polvo y hojas y sacude la cámara.",
-        "Los tocones se sacan a hachazos y dan leña.",
-        "El carrito de mano se empuja: cuesta en las subidas, frena fuerte, se vuelca y se endereza, y si vas rápido en bajada se caen troncos.",
-        "La válvula de la caldera y la palanca del aserradero se manejan con el mouse.",
-        "La tecla Q resalta lo que se puede usar cerca, y hay un cartel fijo con la tecla y la acción."
-      ],
-      en: [
-        "The hands and arms from the crank are now used for everything: hatchet, logs, cart and controls.",
-        "The crank gives 1 Wh every 15 s at first, and gears double that per level.",
-        "After selling, when you leave the Kiosk the drone takes off with the cargo and comes back empty.",
-        "Directional felling: the notch sets where the tree falls. It creaks and shakes, leans slowly, then speeds up; on impact it kicks up dust and leaves and shakes the camera.",
-        "Stumps can be chopped out and give firewood.",
-        "The hand cart is pushed: it struggles uphill, brakes hard, tips over and can be set upright, and logs fall off if you go fast downhill.",
-        "The boiler valve and the sawmill lever are operated with the mouse.",
-        "The Q key highlights usable things nearby, and a fixed sign shows the key and the action."
-      ],
-      pt: [
-        "As mãos e braços da manivela agora são os mesmos para tudo: machado, troncos, carrinho e controles.",
-        "A manivela dá 1 Wh a cada 15 s no começo, e as engrenagens dobram isso por nível.",
-        "Depois de vender, ao sair do Quiosque o drone decola com a carga e volta vazio.",
-        "Derrubada dirigida: o entalhe marca para onde a árvore cai. Antes de cair ela range e treme, inclina devagar e depois acelera; ao bater levanta poeira e folhas e sacode a câmera.",
-        "Os tocos são arrancados a machadadas e dão lenha.",
-        "O carrinho de mão é empurrado: pesa nas subidas, freia forte, tomba e se endireita, e se você descer rápido os troncos caem.",
-        "A válvula da caldeira e a alavanca da serraria são operadas com o mouse.",
-        "A tecla Q destaca o que pode ser usado por perto, e há uma placa fixa com a tecla e a ação."
-      ],
-      zh: [
-        "手摇曲柄的双手和手臂现在通用于一切：斧头、原木、手推车和各种操作。",
-        "手摇曲柄一开始每 15 秒产生 1 Wh，齿轮每升一级翻倍。",
-        "卖完货离开小卖部时，无人机会载着货物起飞，然后空着飞回来。",
-        "定向伐木：切口决定树倒下的方向。倒下前会嘎吱作响并颤动，先慢慢倾斜再加速；落地时扬起尘土和树叶并震动镜头。",
-        "树桩可以用斧头砍掉，并产出柴火。",
-        "手推车需要推着走：上坡吃力，刹车很猛，会翻倒也能扶正，下坡太快原木会掉下来。",
-        "锅炉阀门和锯木厂拉杆用鼠标操作。",
-        "按 Q 键会高亮附近可使用的物品，并有固定提示显示按键和动作。"
-      ],
-      ru: [
-        "Руки от рукоятки теперь используются для всего: топора, брёвен, тачки и управления.",
-        "Рукоятка сначала даёт 1 Вт·ч каждые 15 с, а шестерни удваивают это с каждым уровнем.",
-        "После продажи, когда вы выходите из киоска, дрон взлетает с грузом и возвращается пустым.",
-        "Направленная валка: подпил задаёт, куда упадёт дерево. Перед падением оно трещит и дрожит, медленно кренится, затем ускоряется; при ударе поднимает пыль и листья и трясёт камеру.",
-        "Пни можно вырубить топором, они дают дрова.",
-        "Ручную тачку нужно толкать: в гору тяжело, тормозит резко, опрокидывается и поднимается, а на быстром спуске брёвна падают.",
-        "Вентиль котла и рычаг лесопилки управляются мышью.",
-        "Клавиша Q подсвечивает то, что можно использовать рядом, и есть постоянная подсказка с клавишей и действием."
-      ],
-      de: [
-        "Die Hände und Arme der Kurbel werden jetzt für alles genutzt: Beil, Stämme, Karren und Steuerung.",
-        "Die Kurbel liefert anfangs 1 Wh alle 15 s, Zahnräder verdoppeln das pro Stufe.",
-        "Nach dem Verkauf startet beim Verlassen des Kiosks die Drohne mit der Ladung und kommt leer zurück.",
-        "Gezieltes Fällen: Die Kerbe bestimmt, wohin der Baum fällt. Er knarrt und zittert, neigt sich langsam und wird dann schneller; beim Aufprall wirbelt er Staub und Blätter auf und schüttelt die Kamera.",
-        "Baumstümpfe lassen sich mit dem Beil entfernen und liefern Brennholz.",
-        "Der Handkarren wird geschoben: bergauf schwer, bremst stark, kippt um und lässt sich aufrichten, und bei schneller Talfahrt fallen Stämme herunter.",
-        "Das Kesselventil und der Sägewerkshebel werden mit der Maus bedient.",
-        "Die Taste Q hebt nutzbare Dinge in der Nähe hervor, und ein festes Schild zeigt Taste und Aktion."
-      ],
-      fr: [
-        "Les mains et les bras de la manivelle servent désormais à tout : hachette, troncs, charrette et commandes.",
-        "La manivelle donne 1 Wh toutes les 15 s au début, et les engrenages doublent ce chiffre à chaque niveau.",
-        "Après une vente, en sortant du Kiosque, le drone décolle avec la cargaison et revient à vide.",
-        "Abattage dirigé : l'entaille décide où tombe l'arbre. Il craque et tremble, penche lentement puis accélère ; à l'impact, il soulève poussière et feuilles et secoue la caméra.",
-        "Les souches s'arrachent à coups de hache et donnent du bois de chauffage.",
-        "La charrette à bras se pousse : elle peine en montée, freine fort, se renverse et se redresse, et des troncs tombent si vous descendez trop vite.",
-        "La vanne de la chaudière et le levier de la scierie se manipulent à la souris.",
-        "La touche Q met en évidence ce qui est utilisable à proximité, et un panneau fixe indique la touche et l'action."
-      ],
-      ja: [
-        "クランクの手と腕を、斧・丸太・荷車・操作のすべてで共通に使うようになりました。",
-        "クランクは最初15秒ごとに1 Wh、ギアのレベルが上がるごとに倍増します。",
-        "売却後、売店を出るとドローンが荷物を積んで飛び立ち、空で戻ってきます。",
-        "方向を決めた伐採：受け口で倒れる方向が決まります。倒れる前にきしんで揺れ、ゆっくり傾いてから加速。地面に当たると土ぼこりと葉が舞い、カメラが揺れます。",
-        "切り株は斧で掘り起こせ、薪になります。",
-        "手押し車は押して運びます：上り坂は重く、ブレーキは強く、横転しても起こせます。下り坂で速すぎると丸太が落ちます。",
-        "ボイラーのバルブと製材所のレバーはマウスで操作します。",
-        "Qキーで近くの使えるものを強調表示。キーと動作を示す固定の案内も表示されます。"
-      ],
-      ko: [
-        "크랭크의 손과 팔을 이제 도끼, 통나무, 수레, 조작 등 모든 곳에 사용합니다.",
-        "크랭크는 처음에 15초마다 1 Wh를 만들고, 기어 레벨마다 두 배가 됩니다.",
-        "판매 후 키오스크를 나서면 드론이 화물을 싣고 이륙했다가 빈 채로 돌아옵니다.",
-        "방향 벌목: 홈을 파는 위치로 나무가 쓰러질 방향이 정해집니다. 쓰러지기 전 삐걱이며 떨리고, 천천히 기울다가 가속하며, 땅에 부딪히면 먼지와 잎이 날리고 카메라가 흔들립니다.",
-        "그루터기는 도끼로 파낼 수 있고 장작이 됩니다.",
-        "손수레는 밀어서 움직입니다: 오르막은 힘들고, 브레이크는 세며, 넘어지면 다시 세울 수 있고, 내리막을 빨리 달리면 통나무가 떨어집니다.",
-        "보일러 밸브와 제재소 레버는 마우스로 조작합니다.",
-        "Q 키로 주변의 사용 가능한 물건을 강조하고, 키와 동작을 알려 주는 고정 안내가 표시됩니다."
       ]
     }
   },
@@ -529,7 +319,22 @@ window.VERSIONS = [
         "Las pilas apoyan sobre la fosa llena de troncos.",
         "Árboles más reales, con raíces, ramas y una copa tupida.",
         "Barra rápida centrada e ícono nuevo del hacha.",
-        "Arreglos: no se pueden colocar edificios encima del tótem, del tocón ni de las farolas, y la carga de partidas dañadas es más robusta."
+        "Arreglos: no se pueden colocar edificios encima del tótem, del tocón ni de las farolas, y la carga de partidas dañadas es más robusta.",
+        "Las manos y brazos de la manivela ahora son los mismos para todo: hacha, troncos, carro y controles.",
+        "La manivela da 1 Wh cada 15 s al principio, y los engranajes duplican eso por nivel.",
+        "Después de vender, al salir del Kiosco el dron despega con la carga y vuelve vacío.",
+        "Tala dirigida: la muesca marca hacia dónde cae el árbol. Antes de caer cruje y tiembla, se inclina despacio y después acelera; al golpear levanta polvo y hojas y sacude la cámara.",
+        "Los tocones se sacan a hachazos y dan leña.",
+        "El carrito de mano se empuja: cuesta en las subidas, frena fuerte, se vuelca y se endereza, y si vas rápido en bajada se caen troncos.",
+        "La válvula de la caldera y la palanca del aserradero se manejan con el mouse.",
+        "La tecla Q resalta lo que se puede usar cerca, y hay un cartel fijo con la tecla y la acción.",
+        "Caballete de descortezar: el tronco pelado vale más y se seca enseguida; la corteza se vende o se quema en la caldera.",
+        "Aserradero con rodillos: se empuja a mano o con cinta motorizada y carga automática.",
+        "Playa de clasificación con tres corrales por diámetro, que da +15 % a tablas y kits.",
+        "Los edificios se pueden mover y desarmar (devuelve el 75 %), y las zonas prohibidas se ven en rojo al colocar.",
+        "Tobogán por la barranca y malacate con cable que sube los troncos.",
+        "Pedidos de vecinos en un tablón del Kiosco, con premio, reputación y pedidos grandes.",
+        "Peones contratables que caminan a las pilas, tronzan y vuelven con troncos al hombro."
       ],
       en: [
         "4-slot quick bar and a hatchet stuck in a stump that you have to grab. At first you get 1 log per swing.",
@@ -550,7 +355,22 @@ window.VERSIONS = [
         "Piles rest on a pit full of logs.",
         "More realistic trees, with roots, branches and a dense canopy.",
         "Centered quick bar and a new hatchet icon.",
-        "Fixes: buildings can't be placed on the totem, the stump or street lamps, and loading damaged saves is more robust."
+        "Fixes: buildings can't be placed on the totem, the stump or street lamps, and loading damaged saves is more robust.",
+        "The hands and arms from the crank are now used for everything: hatchet, logs, cart and controls.",
+        "The crank gives 1 Wh every 15 s at first, and gears double that per level.",
+        "After selling, when you leave the Kiosk the drone takes off with the cargo and comes back empty.",
+        "Directional felling: the notch sets where the tree falls. It creaks and shakes, leans slowly, then speeds up; on impact it kicks up dust and leaves and shakes the camera.",
+        "Stumps can be chopped out and give firewood.",
+        "The hand cart is pushed: it struggles uphill, brakes hard, tips over and can be set upright, and logs fall off if you go fast downhill.",
+        "The boiler valve and the sawmill lever are operated with the mouse.",
+        "The Q key highlights usable things nearby, and a fixed sign shows the key and the action.",
+        "Debarking trestle: peeled logs are worth more and dry right away; the bark can be sold or burned in the boiler.",
+        "Roller sawmill: push logs by hand or use a motorized belt with automatic loading.",
+        "Sorting yard with three pens by diameter, giving +15% to boards and kits.",
+        "Buildings can be moved and dismantled (75% refund), and forbidden zones show in red while placing.",
+        "A log slide down the slope and a cable winch that hauls logs up.",
+        "Neighbor orders on a board at the Kiosk, with rewards, reputation and big orders.",
+        "Hireable workers who walk to the piles, chop and come back with logs on their shoulders."
       ],
       pt: [
         "Barra rápida de 4 espaços e um machado cravado num toco que você precisa pegar. No começo sai 1 tronco por golpe.",
@@ -571,7 +391,22 @@ window.VERSIONS = [
         "As pilhas se apoiam sobre a cova cheia de troncos.",
         "Árvores mais reais, com raízes, galhos e copa densa.",
         "Barra rápida centralizada e novo ícone do machado.",
-        "Correções: não dá para colocar construções em cima do totem, do toco nem dos postes, e o carregamento de saves danificados ficou mais robusto."
+        "Correções: não dá para colocar construções em cima do totem, do toco nem dos postes, e o carregamento de saves danificados ficou mais robusto.",
+        "As mãos e braços da manivela agora são os mesmos para tudo: machado, troncos, carrinho e controles.",
+        "A manivela dá 1 Wh a cada 15 s no começo, e as engrenagens dobram isso por nível.",
+        "Depois de vender, ao sair do Quiosque o drone decola com a carga e volta vazio.",
+        "Derrubada dirigida: o entalhe marca para onde a árvore cai. Antes de cair ela range e treme, inclina devagar e depois acelera; ao bater levanta poeira e folhas e sacode a câmera.",
+        "Os tocos são arrancados a machadadas e dão lenha.",
+        "O carrinho de mão é empurrado: pesa nas subidas, freia forte, tomba e se endireita, e se você descer rápido os troncos caem.",
+        "A válvula da caldeira e a alavanca da serraria são operadas com o mouse.",
+        "A tecla Q destaca o que pode ser usado por perto, e há uma placa fixa com a tecla e a ação.",
+        "Cavalete de descascar: o tronco descascado vale mais e seca na hora; a casca é vendida ou queimada na caldeira.",
+        "Serraria com roletes: empurra-se à mão ou com esteira motorizada e carga automática.",
+        "Pátio de classificação com três currais por diâmetro, que dá +15% a tábuas e kits.",
+        "As construções podem ser movidas e desmontadas (devolve 75%), e as zonas proibidas aparecem em vermelho ao posicionar.",
+        "Tobogã pela ribanceira e guincho com cabo que sobe os troncos.",
+        "Pedidos dos vizinhos num quadro do Quiosque, com prêmio, reputação e pedidos grandes.",
+        "Peões contratáveis que caminham até as pilhas, cortam e voltam com troncos no ombro."
       ],
       zh: [
         "4 格快捷栏，斧头插在树桩上需要先拔出来。一开始每次挥砍只得到 1 根原木。",
@@ -592,7 +427,22 @@ window.VERSIONS = [
         "原木堆坐落在装满原木的坑上。",
         "更真实的树木，有树根、枝干和茂密的树冠。",
         "快捷栏居中，并换上新的斧头图标。",
-        "修复：不能再把建筑放在图腾柱、树桩或路灯上，读取损坏存档更稳定。"
+        "修复：不能再把建筑放在图腾柱、树桩或路灯上，读取损坏存档更稳定。",
+        "手摇曲柄的双手和手臂现在通用于一切：斧头、原木、手推车和各种操作。",
+        "手摇曲柄一开始每 15 秒产生 1 Wh，齿轮每升一级翻倍。",
+        "卖完货离开小卖部时，无人机会载着货物起飞，然后空着飞回来。",
+        "定向伐木：切口决定树倒下的方向。倒下前会嘎吱作响并颤动，先慢慢倾斜再加速；落地时扬起尘土和树叶并震动镜头。",
+        "树桩可以用斧头砍掉，并产出柴火。",
+        "手推车需要推着走：上坡吃力，刹车很猛，会翻倒也能扶正，下坡太快原木会掉下来。",
+        "锅炉阀门和锯木厂拉杆用鼠标操作。",
+        "按 Q 键会高亮附近可使用的物品，并有固定提示显示按键和动作。",
+        "剥皮架：剥皮原木更值钱且立刻变干；树皮可以出售或在锅炉里烧掉。",
+        "滚轮锯木厂：可以手推，也可以用电动传送带自动上料。",
+        "按直径分为三个围栏的分拣场，木板和套件价格 +15%。",
+        "建筑可以移动和拆除（返还 75%），放置时禁止区域显示为红色。",
+        "沿山坡的滑道，以及用钢缆把原木拉上来的绞盘。",
+        "小卖部的告示板上有邻居订单，带奖励、声望和大订单。",
+        "可雇佣的工人会走到原木堆旁砍料，再扛着原木回来。"
       ],
       ru: [
         "Панель быстрого доступа на 4 ячейки и топор, воткнутый в пень, — его нужно взять. Сначала один удар даёт 1 бревно.",
@@ -613,7 +463,22 @@ window.VERSIONS = [
         "Штабеля стоят на котловане, полном брёвен.",
         "Более реалистичные деревья с корнями, ветвями и густой кроной.",
         "Панель быстрого доступа по центру и новый значок топора.",
-        "Исправления: здания нельзя ставить на тотем, колоду и фонари, загрузка повреждённых сохранений стала надёжнее."
+        "Исправления: здания нельзя ставить на тотем, колоду и фонари, загрузка повреждённых сохранений стала надёжнее.",
+        "Руки от рукоятки теперь используются для всего: топора, брёвен, тачки и управления.",
+        "Рукоятка сначала даёт 1 Вт·ч каждые 15 с, а шестерни удваивают это с каждым уровнем.",
+        "После продажи, когда вы выходите из киоска, дрон взлетает с грузом и возвращается пустым.",
+        "Направленная валка: подпил задаёт, куда упадёт дерево. Перед падением оно трещит и дрожит, медленно кренится, затем ускоряется; при ударе поднимает пыль и листья и трясёт камеру.",
+        "Пни можно вырубить топором, они дают дрова.",
+        "Ручную тачку нужно толкать: в гору тяжело, тормозит резко, опрокидывается и поднимается, а на быстром спуске брёвна падают.",
+        "Вентиль котла и рычаг лесопилки управляются мышью.",
+        "Клавиша Q подсвечивает то, что можно использовать рядом, и есть постоянная подсказка с клавишей и действием.",
+        "Козлы для окорки: окорённое бревно дороже и сразу высыхает; кору можно продать или сжечь в котле.",
+        "Лесопилка с роликами: брёвна толкают вручную или подают моторизованной лентой с автозагрузкой.",
+        "Сортировочная площадка с тремя загонами по диаметру даёт +15% к доскам и наборам.",
+        "Здания можно перемещать и разбирать (возврат 75%), а запретные зоны подсвечиваются красным при установке.",
+        "Жёлоб по склону и лебёдка с тросом, которая поднимает брёвна.",
+        "Заказы соседей на доске у киоска: награды, репутация и крупные заказы.",
+        "Нанимаемые рабочие идут к штабелям, рубят и возвращаются с брёвнами на плече."
       ],
       de: [
         "Schnellleiste mit 4 Plätzen und ein Beil, das in einem Baumstumpf steckt und erst gegriffen werden muss. Am Anfang gibt es 1 Stamm pro Schlag.",
@@ -634,7 +499,22 @@ window.VERSIONS = [
         "Die Stapel liegen auf einer Grube voller Stämme.",
         "Realistischere Bäume mit Wurzeln, Ästen und dichter Krone.",
         "Zentrierte Schnellleiste und neues Beil-Symbol.",
-        "Fehlerbehebungen: Gebäude lassen sich nicht mehr auf Totem, Klotz oder Laternen setzen, und beschädigte Spielstände laden robuster."
+        "Fehlerbehebungen: Gebäude lassen sich nicht mehr auf Totem, Klotz oder Laternen setzen, und beschädigte Spielstände laden robuster.",
+        "Die Hände und Arme der Kurbel werden jetzt für alles genutzt: Beil, Stämme, Karren und Steuerung.",
+        "Die Kurbel liefert anfangs 1 Wh alle 15 s, Zahnräder verdoppeln das pro Stufe.",
+        "Nach dem Verkauf startet beim Verlassen des Kiosks die Drohne mit der Ladung und kommt leer zurück.",
+        "Gezieltes Fällen: Die Kerbe bestimmt, wohin der Baum fällt. Er knarrt und zittert, neigt sich langsam und wird dann schneller; beim Aufprall wirbelt er Staub und Blätter auf und schüttelt die Kamera.",
+        "Baumstümpfe lassen sich mit dem Beil entfernen und liefern Brennholz.",
+        "Der Handkarren wird geschoben: bergauf schwer, bremst stark, kippt um und lässt sich aufrichten, und bei schneller Talfahrt fallen Stämme herunter.",
+        "Das Kesselventil und der Sägewerkshebel werden mit der Maus bedient.",
+        "Die Taste Q hebt nutzbare Dinge in der Nähe hervor, und ein festes Schild zeigt Taste und Aktion.",
+        "Entrindungsbock: Geschälte Stämme sind mehr wert und trocknen sofort; die Rinde wird verkauft oder im Kessel verbrannt.",
+        "Rollensägewerk: Stämme von Hand schieben oder per motorisiertem Band mit automatischer Beladung.",
+        "Sortierplatz mit drei Pferchen nach Durchmesser, gibt +15 % auf Bretter und Bausätze.",
+        "Gebäude lassen sich versetzen und abbauen (75 % zurück), Sperrzonen werden beim Platzieren rot angezeigt.",
+        "Eine Holzrutsche den Hang hinunter und eine Seilwinde, die Stämme hochzieht.",
+        "Aufträge der Nachbarn an einer Tafel am Kiosk, mit Belohnung, Ruf und Großaufträgen.",
+        "Anheuerbare Arbeiter gehen zu den Stapeln, hacken und kommen mit Stämmen auf der Schulter zurück."
       ],
       fr: [
         "Barre rapide à 4 emplacements et une hachette plantée dans une souche qu'il faut saisir. Au début, chaque coup donne 1 tronc.",
@@ -655,7 +535,22 @@ window.VERSIONS = [
         "Les piles reposent sur une fosse pleine de troncs.",
         "Arbres plus réalistes, avec racines, branches et feuillage dense.",
         "Barre rapide centrée et nouvelle icône de hachette.",
-        "Corrections : impossible de placer des bâtiments sur le totem, le billot ou les lampadaires, et le chargement des sauvegardes endommagées est plus robuste."
+        "Corrections : impossible de placer des bâtiments sur le totem, le billot ou les lampadaires, et le chargement des sauvegardes endommagées est plus robuste.",
+        "Les mains et les bras de la manivelle servent désormais à tout : hachette, troncs, charrette et commandes.",
+        "La manivelle donne 1 Wh toutes les 15 s au début, et les engrenages doublent ce chiffre à chaque niveau.",
+        "Après une vente, en sortant du Kiosque, le drone décolle avec la cargaison et revient à vide.",
+        "Abattage dirigé : l'entaille décide où tombe l'arbre. Il craque et tremble, penche lentement puis accélère ; à l'impact, il soulève poussière et feuilles et secoue la caméra.",
+        "Les souches s'arrachent à coups de hache et donnent du bois de chauffage.",
+        "La charrette à bras se pousse : elle peine en montée, freine fort, se renverse et se redresse, et des troncs tombent si vous descendez trop vite.",
+        "La vanne de la chaudière et le levier de la scierie se manipulent à la souris.",
+        "La touche Q met en évidence ce qui est utilisable à proximité, et un panneau fixe indique la touche et l'action.",
+        "Chevalet d'écorçage : le tronc écorcé vaut plus et sèche tout de suite ; l'écorce se vend ou se brûle dans la chaudière.",
+        "Scierie à rouleaux : on pousse les troncs à la main ou avec un tapis motorisé à chargement automatique.",
+        "Parc de tri avec trois enclos par diamètre, qui donne +15 % aux planches et aux kits.",
+        "Les bâtiments peuvent être déplacés et démontés (75 % remboursés), et les zones interdites apparaissent en rouge pendant le placement.",
+        "Un toboggan le long de la falaise et un treuil à câble qui remonte les troncs.",
+        "Commandes des voisins sur un tableau du Kiosque, avec récompenses, réputation et grosses commandes.",
+        "Des ouvriers à embaucher qui marchent jusqu'aux piles, coupent et reviennent avec des troncs sur l'épaule."
       ],
       ja: [
         "4枠のクイックバーと、切り株に刺さった手斧（まず手に取る必要あり）。最初は1回の打撃で丸太1本。",
@@ -676,7 +571,22 @@ window.VERSIONS = [
         "丸太の山が、丸太で満ちた穴の上に載るように。",
         "根、枝、茂った樹冠を持つ、よりリアルな木。",
         "クイックバーを中央に配置し、手斧のアイコンを新しく。",
-        "修正：トーテム、薪割り台、街灯の上に建物を置けないように。破損したセーブデータの読み込みもより安定。"
+        "修正：トーテム、薪割り台、街灯の上に建物を置けないように。破損したセーブデータの読み込みもより安定。",
+        "クランクの手と腕を、斧・丸太・荷車・操作のすべてで共通に使うようになりました。",
+        "クランクは最初15秒ごとに1 Wh、ギアのレベルが上がるごとに倍増します。",
+        "売却後、売店を出るとドローンが荷物を積んで飛び立ち、空で戻ってきます。",
+        "方向を決めた伐採：受け口で倒れる方向が決まります。倒れる前にきしんで揺れ、ゆっくり傾いてから加速。地面に当たると土ぼこりと葉が舞い、カメラが揺れます。",
+        "切り株は斧で掘り起こせ、薪になります。",
+        "手押し車は押して運びます：上り坂は重く、ブレーキは強く、横転しても起こせます。下り坂で速すぎると丸太が落ちます。",
+        "ボイラーのバルブと製材所のレバーはマウスで操作します。",
+        "Qキーで近くの使えるものを強調表示。キーと動作を示す固定の案内も表示されます。",
+        "皮むき台：皮をむいた丸太は高く売れ、すぐに乾きます。樹皮は売るか、ボイラーで燃やせます。",
+        "ローラー式製材所：丸太を手で押すか、自動積み込み付きの電動ベルトで送ります。",
+        "直径別に3つの囲いがある仕分け場。板材とキットが+15%。",
+        "建物を移動・解体できるように（75%返却）。配置中は禁止エリアが赤く表示されます。",
+        "崖を下る丸太滑り台と、丸太を引き上げるケーブル式ウインチ。",
+        "売店の掲示板に近所の人からの注文。報酬、評判、大口注文あり。",
+        "雇える作業員が丸太の山まで歩き、切り出して丸太を肩に担いで戻ってきます。"
       ],
       ko: [
         "4칸 퀵바와 그루터기에 박힌 손도끼 (먼저 집어야 함). 처음에는 한 번 칠 때 통나무 1개.",
@@ -697,7 +607,22 @@ window.VERSIONS = [
         "통나무 더미가 통나무로 가득 찬 구덩이 위에 놓입니다.",
         "뿌리, 가지, 무성한 수관을 가진 더 사실적인 나무.",
         "가운데로 옮긴 퀵바와 새 손도끼 아이콘.",
-        "수정: 토템, 받침대, 가로등 위에 건물을 놓을 수 없게 했고, 손상된 세이브 불러오기가 더 안정적입니다."
+        "수정: 토템, 받침대, 가로등 위에 건물을 놓을 수 없게 했고, 손상된 세이브 불러오기가 더 안정적입니다.",
+        "크랭크의 손과 팔을 이제 도끼, 통나무, 수레, 조작 등 모든 곳에 사용합니다.",
+        "크랭크는 처음에 15초마다 1 Wh를 만들고, 기어 레벨마다 두 배가 됩니다.",
+        "판매 후 키오스크를 나서면 드론이 화물을 싣고 이륙했다가 빈 채로 돌아옵니다.",
+        "방향 벌목: 홈을 파는 위치로 나무가 쓰러질 방향이 정해집니다. 쓰러지기 전 삐걱이며 떨리고, 천천히 기울다가 가속하며, 땅에 부딪히면 먼지와 잎이 날리고 카메라가 흔들립니다.",
+        "그루터기는 도끼로 파낼 수 있고 장작이 됩니다.",
+        "손수레는 밀어서 움직입니다: 오르막은 힘들고, 브레이크는 세며, 넘어지면 다시 세울 수 있고, 내리막을 빨리 달리면 통나무가 떨어집니다.",
+        "보일러 밸브와 제재소 레버는 마우스로 조작합니다.",
+        "Q 키로 주변의 사용 가능한 물건을 강조하고, 키와 동작을 알려 주는 고정 안내가 표시됩니다.",
+        "껍질 벗기기 작업대: 껍질을 벗긴 통나무는 더 비싸고 바로 마릅니다. 나무껍질은 팔거나 보일러에서 태울 수 있습니다.",
+        "롤러 제재소: 통나무를 손으로 밀거나 자동 적재되는 전동 벨트를 사용합니다.",
+        "지름별 우리 3개가 있는 분류장, 판재와 키트 +15%.",
+        "건물을 옮기고 해체할 수 있으며 (75% 환급), 배치할 때 금지 구역이 빨간색으로 표시됩니다.",
+        "절벽을 따라 내려가는 통나무 미끄럼틀과 통나무를 끌어올리는 케이블 윈치.",
+        "키오스크 게시판의 이웃 주문: 보상, 평판, 대량 주문.",
+        "고용할 수 있는 일꾼들이 통나무 더미로 걸어가 자르고 통나무를 어깨에 메고 돌아옵니다."
       ]
     }
   },
