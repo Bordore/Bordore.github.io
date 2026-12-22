@@ -24,7 +24,8 @@ window.VERSIONS = [
         "Tajo para leña: la leña partida va a un pallet al lado, que se junta con E o sale por cinta al Kiosco.",
         "Manos y antebrazos nuevos con anatomía real: nudillos, tendones, uñas, almohadillas, base del pulgar, muñeca sin cortes y manga de franela a cuadros arremangada; piel con poros, vello, manchitas, rojeces, bronceado y luz que atraviesa los dedos.",
         "Agarre más natural: cada dedo cierra distinto, la herramienta acompaña a la mano, la izquierda se desliza por el mango y las dos manos van sobre la manija de la sierra de cinta.",
-        "Guantes de trabajo de cuero (investigación en Herramientas): se ven puestos y dan hachazos más rápidos y más energía en la manivela."
+        "Guantes de trabajo de cuero (investigación en Herramientas): se ven puestos y dan hachazos más rápidos y más energía en la manivela.",
+        "Hachazo con las dos manos firmes en el mango: la de arriba baja hasta la de abajo al golpear."
       ],
       en: [
         "3 new languages: French, Japanese and Korean. That makes 9, the same as the website.",
@@ -45,7 +46,8 @@ window.VERSIONS = [
         "Chopping block: split firewood goes onto a pallet next to it, collected with E or sent by belt to the Kiosk.",
         "New hands and forearms with real anatomy: knuckles, tendons, nails, finger pads, thumb base, a seamless wrist and a rolled-up plaid flannel sleeve; skin with pores, hair, freckles, redness, a tan and light shining through the fingers.",
         "More natural grip: each finger closes differently, the tool moves with the hand, the left hand slides along the handle and both hands rest on the band saw handle.",
-        "Leather work gloves (Tools research): you see them on your hands, and they give faster axe swings and more crank energy."
+        "Leather work gloves (Tools research): you see them on your hands, and they give faster axe swings and more crank energy.",
+        "Axe swing with both hands firmly on the handle: the top hand slides down to the bottom one on impact."
       ],
       pt: [
         "3 idiomas novos: francês, japonês e coreano. Agora são 9, os mesmos do site.",
@@ -66,7 +68,8 @@ window.VERSIONS = [
         "Cepo para lenha: a lenha rachada vai para um pallet ao lado, recolhido com E ou levado por esteira ao Quiosque.",
         "Mãos e antebraços novos com anatomia real: nós dos dedos, tendões, unhas, polpas, base do polegar, pulso sem cortes e manga de flanela xadrez arregaçada; pele com poros, pelos, pintas, vermelhidão, bronzeado e luz atravessando os dedos.",
         "Pegada mais natural: cada dedo fecha de um jeito, a ferramenta acompanha a mão, a mão esquerda desliza pelo cabo e as duas mãos vão na alça da serra de fita.",
-        "Luvas de trabalho de couro (pesquisa em Ferramentas): aparecem nas mãos e dão machadadas mais rápidas e mais energia na manivela."
+        "Luvas de trabalho de couro (pesquisa em Ferramentas): aparecem nas mãos e dão machadadas mais rápidas e mais energia na manivela.",
+        "Machadada com as duas mãos firmes no cabo: a de cima desce até a de baixo ao golpear."
       ],
       zh: [
         "新增 3 种语言：法语、日语和韩语。现在共 9 种，与官网相同。",
@@ -87,7 +90,8 @@ window.VERSIONS = [
         "劈柴墩：劈好的柴火放到旁边的托盘上，可按 E 收集或用传送带送到小卖部。",
         "全新的手和前臂，解剖结构真实：指关节、肌腱、指甲、指腹、拇指根部、无断层的手腕，以及卷起的格子法兰绒袖子；皮肤有毛孔、汗毛、小斑点、泛红、晒痕，光线还能透过手指。",
         "更自然的握持：每根手指的弯曲各不相同，工具随手移动，左手会沿着斧柄滑动，双手同时握住带锯的把手。",
-        "皮革工作手套（工具类研究）：戴上后可见，挥斧更快，摇曲柄产生更多能量。"
+        "皮革工作手套（工具类研究）：戴上后可见，挥斧更快，摇曲柄产生更多能量。",
+        "挥斧时双手牢牢握住斧柄：击打时上方的手会滑到下方的手旁。"
       ],
       ru: [
         "3 новых языка: французский, японский и корейский. Теперь их 9, как и на сайте.",
@@ -108,7 +112,8 @@ window.VERSIONS = [
         "Колода для дров: колотые дрова идут на поддон рядом, их собирают клавишей E или отправляют лентой в киоск.",
         "Новые кисти и предплечья с настоящей анатомией: костяшки, сухожилия, ногти, подушечки пальцев, основание большого пальца, запястье без швов и закатанный клетчатый фланелевый рукав; кожа с порами, волосками, веснушками, покраснениями, загаром и светом, просвечивающим сквозь пальцы.",
         "Более естественный хват: каждый палец сгибается по-своему, инструмент движется вместе с рукой, левая рука скользит по рукояти, а обе руки лежат на ручке ленточной пилы.",
-        "Кожаные рабочие перчатки (исследование «Инструменты»): видны на руках, ускоряют удары топором и дают больше энергии на рукоятке."
+        "Кожаные рабочие перчатки (исследование «Инструменты»): видны на руках, ускоряют удары топором и дают больше энергии на рукоятке.",
+        "Удар топором обеими руками, крепко держащими рукоять: верхняя рука на ударе съезжает к нижней."
       ],
       de: [
         "3 neue Sprachen: Französisch, Japanisch und Koreanisch. Damit sind es 9, wie auf der Website.",
@@ -129,7 +134,8 @@ window.VERSIONS = [
         "Hackklotz: Gespaltenes Brennholz landet auf einer Palette daneben, die man mit E einsammelt oder per Band zum Kiosk schickt.",
         "Neue Hände und Unterarme mit echter Anatomie: Knöchel, Sehnen, Nägel, Fingerballen, Daumenballen, ein nahtloses Handgelenk und ein hochgekrempelter karierter Flanellärmel; Haut mit Poren, Härchen, Sommersprossen, Rötungen, Bräune und Licht, das durch die Finger scheint.",
         "Natürlicherer Griff: Jeder Finger schließt anders, das Werkzeug bewegt sich mit der Hand, die linke Hand gleitet am Stiel entlang, und beide Hände liegen am Griff der Bandsäge.",
-        "Arbeitshandschuhe aus Leder (Forschung bei Werkzeuge): sichtbar an den Händen, für schnellere Axthiebe und mehr Energie an der Kurbel."
+        "Arbeitshandschuhe aus Leder (Forschung bei Werkzeuge): sichtbar an den Händen, für schnellere Axthiebe und mehr Energie an der Kurbel.",
+        "Axthieb mit beiden Händen fest am Stiel: Die obere Hand gleitet beim Schlag zur unteren hinunter."
       ],
       fr: [
         "3 nouvelles langues : français, japonais et coréen. Cela fait 9, les mêmes que le site.",
@@ -150,7 +156,8 @@ window.VERSIONS = [
         "Billot à bûches : le bois fendu va sur une palette à côté, à ramasser avec E ou à envoyer par tapis au Kiosque.",
         "Nouvelles mains et avant-bras à l'anatomie réelle : jointures, tendons, ongles, pulpe des doigts, base du pouce, poignet sans raccord et manche de flanelle à carreaux retroussée ; peau avec pores, poils, taches de rousseur, rougeurs, bronzage et lumière qui traverse les doigts.",
         "Prise plus naturelle : chaque doigt se ferme différemment, l'outil suit la main, la main gauche glisse le long du manche et les deux mains tiennent la poignée de la scie à ruban.",
-        "Gants de travail en cuir (recherche Outils) : visibles sur les mains, ils donnent des coups de hache plus rapides et plus d'énergie à la manivelle."
+        "Gants de travail en cuir (recherche Outils) : visibles sur les mains, ils donnent des coups de hache plus rapides et plus d'énergie à la manivelle.",
+        "Coup de hache avec les deux mains bien sur le manche : la main du haut descend vers celle du bas à l'impact."
       ],
       ja: [
         "新しく3言語に対応：フランス語、日本語、韓国語。ウェブサイトと同じ9言語になりました。",
@@ -171,7 +178,8 @@ window.VERSIONS = [
         "薪割り台：割った薪は横のパレットに置かれ、Eで回収するかベルトで売店へ送れます。",
         "実際の解剖学に基づいた新しい手と前腕：指の関節、腱、爪、指の腹、親指の付け根、継ぎ目のない手首、まくり上げたチェックのフランネルの袖。肌には毛穴、産毛、そばかす、赤み、日焼けがあり、光が指を透かします。",
         "より自然な握り：指ごとに曲がり方が違い、道具が手に合わせて動き、左手は柄に沿って滑り、両手でバンドソーのハンドルを握ります。",
-        "革の作業用手袋（「道具」の研究）：手にはめた状態で表示され、斧を振る速度とクランクで生まれるエネルギーが上がります。"
+        "革の作業用手袋（「道具」の研究）：手にはめた状態で表示され、斧を振る速度とクランクで生まれるエネルギーが上がります。",
+        "両手でしっかり柄を握る斧の一撃：振り下ろすときに上の手が下の手まで滑り降ります。"
       ],
       ko: [
         "새 언어 3개: 프랑스어, 일본어, 한국어. 이제 웹사이트와 같은 9개 언어입니다.",
@@ -192,7 +200,8 @@ window.VERSIONS = [
         "장작 패기 받침대: 쪼갠 장작은 옆 팔레트에 쌓이고, E로 모으거나 벨트로 키오스크에 보냅니다.",
         "실제 해부 구조를 갖춘 새 손과 팔뚝: 손가락 마디, 힘줄, 손톱, 손가락 끝살, 엄지 뿌리, 이음매 없는 손목, 걷어 올린 체크무늬 플란넬 소매. 피부에는 모공, 잔털, 주근깨, 붉은 기, 그을림이 있고 빛이 손가락을 투과합니다.",
         "더 자연스러운 쥐기: 손가락마다 다르게 굽고, 도구가 손을 따라 움직이며, 왼손은 자루를 따라 미끄러지고, 두 손이 띠톱 손잡이를 잡습니다.",
-        "가죽 작업 장갑(도구 연구): 손에 낀 모습이 보이고, 도끼질이 빨라지며 크랭크에서 더 많은 에너지를 얻습니다."
+        "가죽 작업 장갑(도구 연구): 손에 낀 모습이 보이고, 도끼질이 빨라지며 크랭크에서 더 많은 에너지를 얻습니다.",
+        "두 손으로 자루를 단단히 잡는 도끼질: 내리칠 때 위쪽 손이 아래쪽 손까지 미끄러져 내려옵니다."
       ]
     }
   },
