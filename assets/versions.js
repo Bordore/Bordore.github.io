@@ -1,21 +1,11 @@
 // Para publicar una versión nueva: agregá un objeto al PRINCIPIO de la lista.
 window.VERSIONS = [
   {
-    id: "Beta 0.13",
+    id: "Beta 0.14",
     date: "2026-12",
     status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
     notes: {
       es: [
-        "Cuadrilla de tronzado: trabajadores que se ven en el mapa caminan hasta las pilas, tronzan y traen los troncos al hombro (Peón y Cuadrilla ahora son una sola investigación).",
-        "Centro de Investigación por dentro: se entra, tiene ventanas de vidrio y un laboratorio de la madera equipado.",
-        "Kiosco: precios en pantallas adentro y un pallet fijo para dejar y sacar materiales (los troncos mojados se secan solos).",
-        "Cajas de 30 junto a cada máquina: lo producido queda ahí hasta que lo sacás.",
-        "Carreta de mano que te sigue, con su propio lugar de carga (el doble que antes).",
-        "Bolsillos y cinturón: hasta 7 espacios en la barra rápida.",
-        "Pozos con agua en el Cuadrante 3 (bomba y guinche) y una cantera en terrazas en el Cuadrante 4.",
-        "Aserradero y playa de clasificación rehechos; hachazo en arco desde el hombro.",
-        "Música ambiental tranquila con una radio para prenderla o apagarla, sonido nuevo del hachazo, y no llueve bajo techo.",
-        "Farolas: 1 al empezar, 1,5 W cada una. Gráficos en Ultra de entrada cuando la PC lo permite.",
         "3 idiomas nuevos: francés, japonés y coreano. Ya son 9, los mismos que la web.",
         "Tutorial guiado para los primeros 15 minutos: 9 objetivos con un premio cada uno.",
         "Motosierra: corta mucho más rápido que el hacha. Gasta nafta y aceite de cadena, y la cadena se afila con lima en el banco de trabajo.",
@@ -40,16 +30,6 @@ window.VERSIONS = [
         "Manos del jugador corregidas: los dedos ya no se hunden en la palma, los pulgares cierran sobre el mango (manivela incluida), el hachazo no pega los dedos a la cámara, el aserradero se agarra desde arriba y la motosierra con la mano en el medio de la manija."
       ],
       en: [
-        "Chopping crew: workers you can see on the map walk to the piles, chop and carry the logs back on their shoulders (Worker and Crew are now a single research).",
-        "Research Center interior: you can walk in, with glass windows and a fully equipped wood lab.",
-        "Kiosk: prices on screens inside and a fixed pallet to drop off and pick up materials (wet logs dry on their own).",
-        "Crates of 30 next to each machine: output stays there until you take it.",
-        "A hand cart that follows you, with its own cargo space (twice as much as before).",
-        "Pockets and a belt: up to 7 quick bar slots.",
-        "Water wells in Quadrant 3 (pump and winch) and a terraced quarry in Quadrant 4.",
-        "Rebuilt sawmill and sorting yard; the axe swing now arcs from the shoulder.",
-        "Calm ambient music with a radio to turn it on or off, a new axe sound, and no rain under roofs.",
-        "Street lamps: 1 at the start, 1.5 W each. Ultra graphics by default when your PC can handle it.",
         "3 new languages: French, Japanese and Korean. That makes 9, the same as the website.",
         "Guided tutorial for the first 15 minutes: 9 goals, each with a reward.",
         "Chainsaw: cuts much faster than the axe. It uses fuel and chain oil, and you sharpen the chain with a file at the workbench.",
@@ -74,16 +54,6 @@ window.VERSIONS = [
         "Player hand fixes: fingers no longer sink into the palm, thumbs close over the handle (crank included), the axe swing no longer pushes fingers into the camera, the sawmill is gripped from above and the chainsaw with the hand in the middle of the handle."
       ],
       pt: [
-        "Equipe de corte: trabalhadores visíveis no mapa caminham até as pilhas, cortam e trazem os troncos no ombro (Peão e Equipe agora são uma só pesquisa).",
-        "Centro de Pesquisa por dentro: dá para entrar, com janelas de vidro e um laboratório da madeira equipado.",
-        "Quiosque: preços em telas lá dentro e um pallet fixo para deixar e retirar materiais (troncos molhados secam sozinhos).",
-        "Caixas de 30 ao lado de cada máquina: a produção fica ali até você retirar.",
-        "Carrinho de mão que te segue, com seu próprio espaço de carga (o dobro de antes).",
-        "Bolsos e cinto: até 7 espaços na barra rápida.",
-        "Poços com água no Quadrante 3 (bomba e guincho) e uma pedreira em terraços no Quadrante 4.",
-        "Serraria e pátio de classificação refeitos; machadada em arco a partir do ombro.",
-        "Música ambiente tranquila com um rádio para ligar ou desligar, som novo da machadada, e não chove sob teto.",
-        "Postes de luz: 1 no início, 1,5 W cada. Gráficos em Ultra por padrão quando o PC aguenta.",
         "3 idiomas novos: francês, japonês e coreano. Agora são 9, os mesmos do site.",
         "Tutorial guiado para os primeiros 15 minutos: 9 objetivos, cada um com um prêmio.",
         "Motosserra: corta muito mais rápido que o machado. Gasta gasolina e óleo de corrente, e a corrente é afiada com lima na bancada.",
@@ -108,16 +78,6 @@ window.VERSIONS = [
         "Mãos do jogador corrigidas: os dedos não afundam mais na palma, os polegares fecham sobre o cabo (manivela incluída), a machadada não cola os dedos na câmera, a serraria é segurada por cima e a motosserra com a mão no meio da alça."
       ],
       zh: [
-        "伐木队：地图上可见的工人会走到原木堆，砍料后把原木扛回来（雇工和伐木队现在合并为同一项研究）。",
-        "研究中心内部：可以进入，有玻璃窗和设备齐全的木材实验室。",
-        "小卖部：室内屏幕显示价格，并有固定托盘用于存放和取出材料（湿原木会自行晾干）。",
-        "每台机器旁有 30 格箱子：产出会留在那里，直到你取走。",
-        "会跟着你走的手推车，有自己的装载空间（是以前的两倍）。",
-        "口袋和腰带：快捷栏最多 7 格。",
-        "第 3 区有带水的井（水泵和绞车），第 4 区有阶梯式采石场。",
-        "锯木厂和分拣场重做；斧头从肩部挥出弧线。",
-        "安静的环境音乐，可用收音机开关；新的斧头音效；屋檐下不会淋雨。",
-        "路灯：开局 1 盏，每盏 1.5 W。电脑性能允许时默认使用超高画质。",
         "新增 3 种语言：法语、日语和韩语。现在共 9 种，与官网相同。",
         "前 15 分钟的引导教程：9 个目标，每个都有奖励。",
         "电锯：比斧头快得多。会消耗汽油和链条油，链条要在工作台上用锉刀打磨。",
@@ -142,16 +102,6 @@ window.VERSIONS = [
         "玩家双手修正：手指不再陷进手掌，拇指会扣住握柄（包括手摇曲柄），挥斧时手指不再贴到镜头上，锯木厂从上方握持，电锯的手放在把手中间。"
       ],
       ru: [
-        "Бригада рубщиков: рабочие, которых видно на карте, идут к штабелям, рубят и приносят брёвна на плече («Рабочий» и «Бригада» теперь одно исследование).",
-        "Исследовательский центр изнутри: в него можно зайти, есть стеклянные окна и оборудованная лаборатория древесины.",
-        "Киоск: цены на экранах внутри и постоянный поддон, чтобы оставлять и забирать материалы (мокрые брёвна сохнут сами).",
-        "Ящики на 30 у каждой машины: продукция лежит там, пока вы её не заберёте.",
-        "Ручная тележка, которая следует за вами, со своим местом для груза (вдвое больше, чем раньше).",
-        "Карманы и пояс: до 7 ячеек на панели быстрого доступа.",
-        "Колодцы с водой в секторе 3 (насос и лебёдка) и террасный карьер в секторе 4.",
-        "Переделаны лесопилка и сортировочная площадка; удар топором идёт дугой от плеча.",
-        "Спокойная фоновая музыка с радио, чтобы её включать и выключать, новый звук удара топора, под крышей дождь не идёт.",
-        "Фонари: 1 в начале, по 1,5 Вт каждый. Графика Ultra по умолчанию, если ПК позволяет.",
         "3 новых языка: французский, японский и корейский. Теперь их 9, как и на сайте.",
         "Обучение на первые 15 минут: 9 целей, за каждую награда.",
         "Бензопила: режет намного быстрее топора. Расходует бензин и цепное масло, а цепь затачивается напильником на верстаке.",
@@ -176,16 +126,6 @@ window.VERSIONS = [
         "Исправлены руки игрока: пальцы больше не утопают в ладони, большие пальцы обхватывают рукоять (и у рукоятки генератора), при ударе топором пальцы не упираются в камеру, пилорама берётся сверху, а бензопила — рукой посередине рукояти."
       ],
       de: [
-        "Holzfällertrupp: Arbeiter, die man auf der Karte sieht, gehen zu den Stapeln, hacken und tragen die Stämme auf der Schulter zurück (Arbeiter und Trupp sind jetzt eine einzige Forschung).",
-        "Forschungszentrum von innen: Man kann hineingehen, mit Glasfenstern und einem ausgestatteten Holzlabor.",
-        "Kiosk: Preise auf Bildschirmen drinnen und eine feste Palette zum Abladen und Abholen von Material (nasse Stämme trocknen von selbst).",
-        "Kisten für 30 neben jeder Maschine: Die Produktion bleibt dort, bis du sie herausnimmst.",
-        "Ein Handkarren, der dir folgt, mit eigenem Laderaum (doppelt so viel wie vorher).",
-        "Taschen und Gürtel: bis zu 7 Plätze in der Schnellleiste.",
-        "Wasserbrunnen in Quadrant 3 (Pumpe und Winde) und ein terrassierter Steinbruch in Quadrant 4.",
-        "Sägewerk und Sortierplatz neu gebaut; der Axthieb schwingt im Bogen aus der Schulter.",
-        "Ruhige Ambient-Musik mit einem Radio zum Ein- und Ausschalten, neuer Axt-Sound, und unter Dächern regnet es nicht.",
-        "Straßenlaternen: 1 zu Beginn, je 1,5 W. Ultra-Grafik standardmäßig, wenn der PC es schafft.",
         "3 neue Sprachen: Französisch, Japanisch und Koreanisch. Damit sind es 9, wie auf der Website.",
         "Geführtes Tutorial für die ersten 15 Minuten: 9 Ziele mit je einer Belohnung.",
         "Kettensäge: schneidet viel schneller als die Axt. Sie verbraucht Benzin und Kettenöl, und die Kette wird an der Werkbank mit der Feile geschärft.",
@@ -210,16 +150,6 @@ window.VERSIONS = [
         "Korrekturen an den Händen des Spielers: Finger sinken nicht mehr in die Handfläche, Daumen schließen sich um den Griff (auch an der Kurbel), beim Axthieb kleben keine Finger mehr an der Kamera, das Sägewerk wird von oben gegriffen und die Kettensäge mit der Hand in der Mitte des Griffs."
       ],
       fr: [
-        "Équipe de tronçonnage : des ouvriers visibles sur la carte marchent jusqu'aux piles, coupent et rapportent les troncs sur l'épaule (Ouvrier et Équipe ne forment plus qu'une seule recherche).",
-        "Intérieur du Centre de recherche : on peut y entrer, avec des fenêtres vitrées et un laboratoire du bois équipé.",
-        "Kiosque : prix affichés sur des écrans à l'intérieur et une palette fixe pour déposer et reprendre des matériaux (les troncs mouillés sèchent tout seuls).",
-        "Caisses de 30 à côté de chaque machine : la production y reste jusqu'à ce que vous la récupériez.",
-        "Une charrette à bras qui vous suit, avec son propre espace de chargement (deux fois plus qu'avant).",
-        "Poches et ceinture : jusqu'à 7 emplacements dans la barre rapide.",
-        "Puits d'eau dans le quadrant 3 (pompe et treuil) et une carrière en terrasses dans le quadrant 4.",
-        "Scierie et parc de tri refaits ; le coup de hache part de l'épaule en arc.",
-        "Musique d'ambiance calme avec une radio pour l'allumer ou l'éteindre, nouveau son de hache, et il ne pleut plus sous les toits.",
-        "Lampadaires : 1 au départ, 1,5 W chacun. Graphismes en Ultra par défaut quand le PC le permet.",
         "3 nouvelles langues : français, japonais et coréen. Cela fait 9, les mêmes que le site.",
         "Tutoriel guidé pour les 15 premières minutes : 9 objectifs avec une récompense chacun.",
         "Tronçonneuse : coupe bien plus vite que la hache. Elle consomme de l'essence et de l'huile de chaîne, et la chaîne s'affûte à la lime sur l'établi.",
@@ -244,16 +174,6 @@ window.VERSIONS = [
         "Mains du joueur corrigées : les doigts ne s'enfoncent plus dans la paume, les pouces se ferment sur le manche (manivelle comprise), le coup de hache ne colle plus les doigts à la caméra, la scierie se saisit par le dessus et la tronçonneuse avec la main au milieu de la poignée."
       ],
       ja: [
-        "伐採班：マップ上に見える作業員が丸太の山まで歩き、切り出して丸太を肩に担いで戻ってきます（「作業員」と「作業班」は1つの研究に統合）。",
-        "研究センターの内部：中に入れるようになり、ガラス窓と設備の整った木材ラボがあります。",
-        "売店：店内の画面に価格を表示。資材を置いたり取ったりできる固定パレットを設置（濡れた丸太は自然に乾きます）。",
-        "各機械の横に30個入りの箱：生産物は取り出すまでそこに残ります。",
-        "あなたについてくる手押し車。専用の積載スペース付き（以前の2倍）。",
-        "ポケットとベルト：クイックバーが最大7枠に。",
-        "エリア3に水の出る井戸（ポンプとウインチ）、エリア4に段々状の採石場。",
-        "製材所と仕分け場を作り直し、斧は肩から弧を描いて振るようになりました。",
-        "ラジオでオン・オフできる穏やかな環境音楽、新しい斧の音、屋根の下では雨に濡れません。",
-        "街灯：最初は1本、1本あたり1.5 W。PCの性能が足りればグラフィックは最初からウルトラ。",
         "新しく3言語に対応：フランス語、日本語、韓国語。ウェブサイトと同じ9言語になりました。",
         "最初の15分間のガイド付きチュートリアル：9つの目標と、それぞれの報酬。",
         "チェーンソー：斧よりはるかに速く切れます。燃料とチェーンオイルを消費し、チェーンは作業台でヤスリを使って研ぎます。",
@@ -278,16 +198,6 @@ window.VERSIONS = [
         "プレイヤーの手を修正：指が手のひらに埋まらなくなり、親指が柄（クランクも含む）をしっかり握り、斧を振るときに指がカメラに張り付かなくなり、製材所は上から、チェーンソーはハンドルの中央を握ります。"
       ],
       ko: [
-        "벌목 작업반: 지도에 보이는 일꾼들이 통나무 더미로 걸어가 자르고, 통나무를 어깨에 메고 돌아옵니다 (일꾼과 작업반이 하나의 연구로 통합).",
-        "연구 센터 내부: 안으로 들어갈 수 있고, 유리창과 장비를 갖춘 목재 연구실이 있습니다.",
-        "키오스크: 안쪽 화면에 가격 표시, 자재를 두고 꺼낼 수 있는 고정 팔레트 (젖은 통나무는 저절로 마릅니다).",
-        "각 기계 옆 30칸 상자: 생산물은 꺼낼 때까지 그곳에 남습니다.",
-        "당신을 따라오는 손수레, 전용 적재 공간 포함 (이전의 두 배).",
-        "주머니와 벨트: 퀵바 최대 7칸.",
-        "구역 3에 물이 나오는 우물 (펌프와 윈치), 구역 4에 계단식 채석장.",
-        "제재소와 분류장 재제작, 도끼질이 어깨에서 호를 그리며 나갑니다.",
-        "라디오로 켜고 끌 수 있는 잔잔한 배경 음악, 새로운 도끼 소리, 지붕 아래에서는 비를 맞지 않습니다.",
-        "가로등: 시작 시 1개, 개당 1.5 W. PC 사양이 되면 그래픽이 기본으로 울트라.",
         "새 언어 3개: 프랑스어, 일본어, 한국어. 이제 웹사이트와 같은 9개 언어입니다.",
         "처음 15분을 위한 안내 튜토리얼: 목표 9개, 목표마다 보상.",
         "전기톱: 도끼보다 훨씬 빨리 자릅니다. 휘발유와 체인 오일을 쓰고, 체인은 작업대에서 줄로 갈아야 합니다.",
@@ -310,6 +220,121 @@ window.VERSIONS = [
         "두 손으로 자루를 단단히 잡는 도끼질: 내리칠 때 위쪽 손이 아래쪽 손까지 미끄러져 내려옵니다.",
         "사실적인 일꾼: 팔꿈치와 무릎에서 굽는 일체형 몸, 눈·눈썹·수염이 있는 얼굴, 체크무늬 플란넬 셔츠, 청바지, 벨트, 가죽 부츠, 펠트 모자를 갖췄고 모두 다르게 생겼습니다. 안전 장비를 갖추면 헬멧과 장갑을 씁니다. 두 손으로 도끼질하고, 자연스럽게 흔들며 걷고, 통나무를 어깨에 메며, 제재소 작업자는 두 손으로 손잡이를 잡습니다.",
         "플레이어 손 수정: 손가락이 더 이상 손바닥에 파묻히지 않고, 엄지가 자루(크랭크 포함)를 감싸며, 도끼질할 때 손가락이 카메라에 붙지 않고, 제재소는 위에서 잡고 전기톱은 손잡이 가운데를 잡습니다."
+      ]
+    }
+  },
+  {
+    id: "Beta 0.13",
+    date: "2026-12",
+    status: { es: "Jugable", en: "Playable", pt: "Jogável", zh: "可玩", ru: "Играбельна", de: "Spielbar", fr: "Jouable", ja: "プレイ可能", ko: "플레이 가능" },
+    notes: {
+      es: [
+        "Cuadrilla de tronzado: trabajadores que se ven en el mapa caminan hasta las pilas, tronzan y traen los troncos al hombro (Peón y Cuadrilla ahora son una sola investigación).",
+        "Centro de Investigación por dentro: se entra, tiene ventanas de vidrio y un laboratorio de la madera equipado.",
+        "Kiosco: precios en pantallas adentro y un pallet fijo para dejar y sacar materiales (los troncos mojados se secan solos).",
+        "Cajas de 30 junto a cada máquina: lo producido queda ahí hasta que lo sacás.",
+        "Carreta de mano que te sigue, con su propio lugar de carga (el doble que antes).",
+        "Bolsillos y cinturón: hasta 7 espacios en la barra rápida.",
+        "Pozos con agua en el Cuadrante 3 (bomba y guinche) y una cantera en terrazas en el Cuadrante 4.",
+        "Aserradero y playa de clasificación rehechos; hachazo en arco desde el hombro.",
+        "Música ambiental tranquila con una radio para prenderla o apagarla, sonido nuevo del hachazo, y no llueve bajo techo.",
+        "Farolas: 1 al empezar, 1,5 W cada una. Gráficos en Ultra de entrada cuando la PC lo permite."
+      ],
+      en: [
+        "Chopping crew: workers you can see on the map walk to the piles, chop and carry the logs back on their shoulders (Worker and Crew are now a single research).",
+        "Research Center interior: you can walk in, with glass windows and a fully equipped wood lab.",
+        "Kiosk: prices on screens inside and a fixed pallet to drop off and pick up materials (wet logs dry on their own).",
+        "Crates of 30 next to each machine: output stays there until you take it.",
+        "A hand cart that follows you, with its own cargo space (twice as much as before).",
+        "Pockets and a belt: up to 7 quick bar slots.",
+        "Water wells in Quadrant 3 (pump and winch) and a terraced quarry in Quadrant 4.",
+        "Rebuilt sawmill and sorting yard; the axe swing now arcs from the shoulder.",
+        "Calm ambient music with a radio to turn it on or off, a new axe sound, and no rain under roofs.",
+        "Street lamps: 1 at the start, 1.5 W each. Ultra graphics by default when your PC can handle it."
+      ],
+      pt: [
+        "Equipe de corte: trabalhadores visíveis no mapa caminham até as pilhas, cortam e trazem os troncos no ombro (Peão e Equipe agora são uma só pesquisa).",
+        "Centro de Pesquisa por dentro: dá para entrar, com janelas de vidro e um laboratório da madeira equipado.",
+        "Quiosque: preços em telas lá dentro e um pallet fixo para deixar e retirar materiais (troncos molhados secam sozinhos).",
+        "Caixas de 30 ao lado de cada máquina: a produção fica ali até você retirar.",
+        "Carrinho de mão que te segue, com seu próprio espaço de carga (o dobro de antes).",
+        "Bolsos e cinto: até 7 espaços na barra rápida.",
+        "Poços com água no Quadrante 3 (bomba e guincho) e uma pedreira em terraços no Quadrante 4.",
+        "Serraria e pátio de classificação refeitos; machadada em arco a partir do ombro.",
+        "Música ambiente tranquila com um rádio para ligar ou desligar, som novo da machadada, e não chove sob teto.",
+        "Postes de luz: 1 no início, 1,5 W cada. Gráficos em Ultra por padrão quando o PC aguenta."
+      ],
+      zh: [
+        "伐木队：地图上可见的工人会走到原木堆，砍料后把原木扛回来（雇工和伐木队现在合并为同一项研究）。",
+        "研究中心内部：可以进入，有玻璃窗和设备齐全的木材实验室。",
+        "小卖部：室内屏幕显示价格，并有固定托盘用于存放和取出材料（湿原木会自行晾干）。",
+        "每台机器旁有 30 格箱子：产出会留在那里，直到你取走。",
+        "会跟着你走的手推车，有自己的装载空间（是以前的两倍）。",
+        "口袋和腰带：快捷栏最多 7 格。",
+        "第 3 区有带水的井（水泵和绞车），第 4 区有阶梯式采石场。",
+        "锯木厂和分拣场重做；斧头从肩部挥出弧线。",
+        "安静的环境音乐，可用收音机开关；新的斧头音效；屋檐下不会淋雨。",
+        "路灯：开局 1 盏，每盏 1.5 W。电脑性能允许时默认使用超高画质。"
+      ],
+      ru: [
+        "Бригада рубщиков: рабочие, которых видно на карте, идут к штабелям, рубят и приносят брёвна на плече («Рабочий» и «Бригада» теперь одно исследование).",
+        "Исследовательский центр изнутри: в него можно зайти, есть стеклянные окна и оборудованная лаборатория древесины.",
+        "Киоск: цены на экранах внутри и постоянный поддон, чтобы оставлять и забирать материалы (мокрые брёвна сохнут сами).",
+        "Ящики на 30 у каждой машины: продукция лежит там, пока вы её не заберёте.",
+        "Ручная тележка, которая следует за вами, со своим местом для груза (вдвое больше, чем раньше).",
+        "Карманы и пояс: до 7 ячеек на панели быстрого доступа.",
+        "Колодцы с водой в секторе 3 (насос и лебёдка) и террасный карьер в секторе 4.",
+        "Переделаны лесопилка и сортировочная площадка; удар топором идёт дугой от плеча.",
+        "Спокойная фоновая музыка с радио, чтобы её включать и выключать, новый звук удара топора, под крышей дождь не идёт.",
+        "Фонари: 1 в начале, по 1,5 Вт каждый. Графика Ultra по умолчанию, если ПК позволяет."
+      ],
+      de: [
+        "Holzfällertrupp: Arbeiter, die man auf der Karte sieht, gehen zu den Stapeln, hacken und tragen die Stämme auf der Schulter zurück (Arbeiter und Trupp sind jetzt eine einzige Forschung).",
+        "Forschungszentrum von innen: Man kann hineingehen, mit Glasfenstern und einem ausgestatteten Holzlabor.",
+        "Kiosk: Preise auf Bildschirmen drinnen und eine feste Palette zum Abladen und Abholen von Material (nasse Stämme trocknen von selbst).",
+        "Kisten für 30 neben jeder Maschine: Die Produktion bleibt dort, bis du sie herausnimmst.",
+        "Ein Handkarren, der dir folgt, mit eigenem Laderaum (doppelt so viel wie vorher).",
+        "Taschen und Gürtel: bis zu 7 Plätze in der Schnellleiste.",
+        "Wasserbrunnen in Quadrant 3 (Pumpe und Winde) und ein terrassierter Steinbruch in Quadrant 4.",
+        "Sägewerk und Sortierplatz neu gebaut; der Axthieb schwingt im Bogen aus der Schulter.",
+        "Ruhige Ambient-Musik mit einem Radio zum Ein- und Ausschalten, neuer Axt-Sound, und unter Dächern regnet es nicht.",
+        "Straßenlaternen: 1 zu Beginn, je 1,5 W. Ultra-Grafik standardmäßig, wenn der PC es schafft."
+      ],
+      fr: [
+        "Équipe de tronçonnage : des ouvriers visibles sur la carte marchent jusqu'aux piles, coupent et rapportent les troncs sur l'épaule (Ouvrier et Équipe ne forment plus qu'une seule recherche).",
+        "Intérieur du Centre de recherche : on peut y entrer, avec des fenêtres vitrées et un laboratoire du bois équipé.",
+        "Kiosque : prix affichés sur des écrans à l'intérieur et une palette fixe pour déposer et reprendre des matériaux (les troncs mouillés sèchent tout seuls).",
+        "Caisses de 30 à côté de chaque machine : la production y reste jusqu'à ce que vous la récupériez.",
+        "Une charrette à bras qui vous suit, avec son propre espace de chargement (deux fois plus qu'avant).",
+        "Poches et ceinture : jusqu'à 7 emplacements dans la barre rapide.",
+        "Puits d'eau dans le quadrant 3 (pompe et treuil) et une carrière en terrasses dans le quadrant 4.",
+        "Scierie et parc de tri refaits ; le coup de hache part de l'épaule en arc.",
+        "Musique d'ambiance calme avec une radio pour l'allumer ou l'éteindre, nouveau son de hache, et il ne pleut plus sous les toits.",
+        "Lampadaires : 1 au départ, 1,5 W chacun. Graphismes en Ultra par défaut quand le PC le permet."
+      ],
+      ja: [
+        "伐採班：マップ上に見える作業員が丸太の山まで歩き、切り出して丸太を肩に担いで戻ってきます（「作業員」と「作業班」は1つの研究に統合）。",
+        "研究センターの内部：中に入れるようになり、ガラス窓と設備の整った木材ラボがあります。",
+        "売店：店内の画面に価格を表示。資材を置いたり取ったりできる固定パレットを設置（濡れた丸太は自然に乾きます）。",
+        "各機械の横に30個入りの箱：生産物は取り出すまでそこに残ります。",
+        "あなたについてくる手押し車。専用の積載スペース付き（以前の2倍）。",
+        "ポケットとベルト：クイックバーが最大7枠に。",
+        "エリア3に水の出る井戸（ポンプとウインチ）、エリア4に段々状の採石場。",
+        "製材所と仕分け場を作り直し、斧は肩から弧を描いて振るようになりました。",
+        "ラジオでオン・オフできる穏やかな環境音楽、新しい斧の音、屋根の下では雨に濡れません。",
+        "街灯：最初は1本、1本あたり1.5 W。PCの性能が足りればグラフィックは最初からウルトラ。"
+      ],
+      ko: [
+        "벌목 작업반: 지도에 보이는 일꾼들이 통나무 더미로 걸어가 자르고, 통나무를 어깨에 메고 돌아옵니다 (일꾼과 작업반이 하나의 연구로 통합).",
+        "연구 센터 내부: 안으로 들어갈 수 있고, 유리창과 장비를 갖춘 목재 연구실이 있습니다.",
+        "키오스크: 안쪽 화면에 가격 표시, 자재를 두고 꺼낼 수 있는 고정 팔레트 (젖은 통나무는 저절로 마릅니다).",
+        "각 기계 옆 30칸 상자: 생산물은 꺼낼 때까지 그곳에 남습니다.",
+        "당신을 따라오는 손수레, 전용 적재 공간 포함 (이전의 두 배).",
+        "주머니와 벨트: 퀵바 최대 7칸.",
+        "구역 3에 물이 나오는 우물 (펌프와 윈치), 구역 4에 계단식 채석장.",
+        "제재소와 분류장 재제작, 도끼질이 어깨에서 호를 그리며 나갑니다.",
+        "라디오로 켜고 끌 수 있는 잔잔한 배경 음악, 새로운 도끼 소리, 지붕 아래에서는 비를 맞지 않습니다.",
+        "가로등: 시작 시 1개, 개당 1.5 W. PC 사양이 되면 그래픽이 기본으로 울트라."
       ]
     }
   },
