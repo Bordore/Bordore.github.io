@@ -115,6 +115,10 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .plan li b{display:block}
 .plan .pie{margin-top:auto;padding-top:20px;border-top:1px solid var(--linea)}
 .plan.paga .pie{border-color:#34465f}
+.precios{display:grid;margin-bottom:16px}
+.precios div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0}
+.precios small{font-size:14px;font-weight:600;color:var(--sol);margin-left:10px}
+.precios dd{font-weight:800;font-size:22px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .planes .nota{color:var(--noche);margin-top:20px;font-size:15px}
 
 .seg{background:var(--azul);color:#fff;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:center}
@@ -238,7 +242,7 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 <li><b>Gastos fijos con avisos</b>Se cargan solos y te avisan antes de vencer.</li>
 <li><b>Una cuenta en común de a dos</b>Para tu pareja o con quien compartas gastos.</li>
 <li><b>Una meta de ahorro</b>Ves cuánto juntaste y cuánto falta.</li>
-<li><b>Tus gastos en dólares</b>Oficial, MEP, blue o tarjeta, con la cotización del día.</li>
+<li><b>Pesos y dólares</b>Gastos al oficial, MEP, blue o tarjeta, y cuentas con saldo en dólares que se suman al total.</li>
 <li><b>Bloqueo con huella o PIN</b>Y un widget para anotar rápido.</li>
 <li><b>En el celular y en la computadora</b>Con los mismos datos en los dos.</li>
 </ul>
@@ -256,9 +260,10 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 <li><b>Exportar a Excel y PDF</b>Para guardar o mandarle a quien quieras.</li>
 <li><b>Todos los widgets</b>Tu plata, tu meta y los próximos pagos en la pantalla del celular.</li>
 </ul>
-<p class="pie">Suscripción por mes, con descuento si pagás 6 meses o un año. Podés probarla gratis 3 días. Mientras sigas suscripto, tu precio no cambia.</p></article>
+<div class="pie"><dl class="precios"><div><dt>Por mes</dt><dd>$ 2.149,99</dd></div><div><dt>6 meses<small>22 % menos</small></dt><dd>$ 9.999,99</dd></div><div><dt>1 año<small>30 % menos</small></dt><dd>$ 17.999,99</dd></div></dl>
+<p>Podés probarla gratis 3 días. Mientras sigas suscripto, tu precio no cambia.</p></div></article>
 </div>
-<p class="nota">La app está en desarrollo, así que puede haber cambios antes del lanzamiento.</p>
+<p class="nota">Precios en pesos argentinos. La app está en desarrollo, así que puede haber cambios antes del lanzamiento.</p>
 </section>
 
 <section class="band seg" id="seguridad">
@@ -276,7 +281,7 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 <h2>Preguntas frecuentes</h2>
 <div>
 <details open><summary>¿Cuándo la puedo descargar?</summary><p>Todavía la estamos armando. Cuando esté lista, el enlace a Google Play va a estar en esta página.</p></details>
-<details><summary>¿Cuánto va a costar la versión paga?</summary><p>El precio lo vamos a anunciar con el lanzamiento. Va a ser una suscripción económica por mes, más barata si pagás 6 meses o un año.</p></details>
+<details><summary>¿Cuánto va a costar la versión paga?</summary><p>$ 2.149,99 por mes, $ 9.999,99 por 6 meses o $ 17.999,99 por un año. Los primeros 3 días son gratis, y si preferís no pagar, la versión gratuita no vence.</p></details>
 <details><summary>¿Qué pasa si dejo de pagar?</summary><p>Volvés a la versión gratuita y conservás todo tu historial.</p></details>
 <details><summary>¿Tengo que dar la clave del banco?</summary><p>No, nunca. Los movimientos los anotás vos, y en la versión paga también podés importarlos desde un resumen.</p></details>
 <details><summary>¿Me sirve para un negocio?</summary><p>Sí. Podés anotar ventas y gastos con la gratuita. La paga suma cuentas de negocio separadas de las personales y equipos de tres o más personas.</p></details>
