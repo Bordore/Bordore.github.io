@@ -25,11 +25,14 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #1020
 #marco{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center;background:#e6f2ff}
 #celular{width:100%;max-width:480px;height:100%}
 #compu{display:none;width:100%;height:100%}
-@media (min-width:1180px){
+@media (min-width:940px){
 .vistas{display:flex}.corto{display:none}.largo{display:inline}
 .celu #celular{width:390px;height:min(844px,calc(100% - 32px));border-radius:32px;overflow:hidden}
 .pc #celular{display:none}.pc #compu{display:block}
 }
+/* En ventanas chicas de computadora se achica todo un poco, para que entre completo. */
+@media (min-width:1060px) and (max-width:1179px){#compu>div{zoom:.9}}
+@media (min-width:940px) and (max-width:1059px){#compu>div{zoom:.8}}
 </style>
 </head>
 <body class="pc">
