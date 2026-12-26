@@ -12,8 +12,8 @@ var RUTAS = { billetrix: '../aplicacion/', comercios: '../comercios/' };
 var params = new URLSearchParams(location.search);
 var app = params.get('app') === 'comercios' ? 'comercios' : 'billetrix';
 var vista = params.get('vista') === 'celular' ? 'celular' : 'computadora';
-// Se mira la pantalla y no la ventana, que puede medir 0 mientras se abre.
-var esCelular = Math.min(screen.width, screen.height) < 600;
+// Además del tamaño se pide pantalla táctil: en la computadora puede medir 0 mientras se abre.
+var esCelular = matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600;
 if (esCelular) location.replace(RUTAS[app]);
 </script>
 <style>
