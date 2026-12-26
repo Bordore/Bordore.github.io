@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Probar Billetrix</title>
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<script>
+// En un celular la app se abre directo, sin el marco.
+var RUTAS = { billetrix: '../aplicacion/', comercios: '../comercios/' };
+var params = new URLSearchParams(location.search);
+var app = params.get('app') === 'comercios' ? 'comercios' : 'billetrix';
+var vista = params.get('vista') === 'celular' ? 'celular' : 'computadora';
+var esCelular = innerWidth < 760 || Math.min(screen.width, screen.height) < 600;
+if (esCelular) location.replace(RUTAS[app]);
+</script>
+<style>
+@font-face{font-family:Figtree;src:url(../figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{display:flex;flex-direction:column;font-family:Figtree,system-ui,sans-serif;color:#10203a;background:#bfe0ff;overflow:hidden}
+.barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:10px 20px;background:#fff}
+.barra a{color:inherit;font-weight:600;padding:8px 0}
+.grupo{display:flex;border:0;padding:4px;border-radius:14px;background:#e5f1ff}
+.grupo button{font:inherit;font-weight:600;line-height:1.2;color:inherit;background:none;border:0;border-radius:10px;padding:10px 16px;cursor:pointer}
+.grupo button[aria-pressed=true]{background:#10203a;color:#fff}
+.grupo button:hover:not([aria-pressed=true]){background:#bfe0ff}
+:focus-visible{outline:3px solid #0b4fb3;outline-offset:2px}
+#lugar{flex:1;min-height:0;position:relative;overflow:auto}
+.pantalla{position:absolute;inset:0;overflow:hidden}
+.pantalla iframe{display:block;border:0;width:100%;height:100%;background:#bfe0ff;transform-origin:0 0}
+.pantalla.oculta{visibility:hidden;pointer-events:none}
+.celular .pantalla{inset:20px auto auto 50%;transform:translateX(-50%);width:414px;height:clamp(560px,calc(100% - 40px),868px);padding:12px;border-radius:34px;background:#10203a}
+.celular .pantalla iframe{border-radius:22px}
+</style>
+</head>
+<body>
+<header class="barra">
+  <a href="../">Volver a la página</a>
+  <div class="grupo" role="group" aria-label="App">
+    <button type="button" data-app="billetrix">Billetrix</button>
+    <button type="button" data-app="comercios">Comercios</button>
+  </div>
+  <div class="grupo" role="group" aria-label="Vista">
+    <button type="button" data-vista="computadora">Computadora</button>
+    <button type="button" data-vista="celular">Celular</button>
+  </div>
+</header>
+<main id="lugar"></main>
+<script>
+var NOMBRES = { billetrix: 'Billetrix', comercios: 'Billetrix Comercios' };
+var ANCHO_MINIMO = 1000; // Por debajo de esto las apps pasan solas a la vista de celular.
+var lugar = document.getElementById('lugar');
+var pantallas = {};
+
+function crear(cual) {
+  var caja = document.createElement('div');
+  caja.className = 'pantalla';
+  var marco = document.createElement('iframe');
+  marco.title = NOMBRES[cual];
+  marco.allow = 'camera; microphone; clipboard-write; web-share';
+  marco.addEventListener('load', function () {
+    // El enlace "Volver" de cada app sale del marco y lleva a la página.
+    var ruta = marco.contentWindow.location.pathname;
+    if (ruta !== new URL(RUTAS[cual], location.href).pathname) location.href = '../';
+  });
+  marco.src = RUTAS[cual];
+  caja.appendChild(marco);
+  lugar.appendChild(caja);
+  return caja;
+}
+
+function ajustar() {
+  var ancho = lugar.clientWidth;
+  var escala = vista === 'computadora' && ancho < ANCHO_MINIMO ? ancho / ANCHO_MINIMO : 1;
+  Object.values(pantallas).forEach(function (caja) {
+    var marco = caja.firstChild;
+    marco.style.transform = escala < 1 ? 'scale(' + escala + ')' : '';
+    marco.style.width = marco.style.height = escala < 1 ? 100 / escala + '%' : '';
+  });
+}
+
+function mostrar() {
+  // Las apps ya abiertas quedan cargadas: al cambiar de app o de vista no se pierde nada.
+  if (!pantallas[app]) pantallas[app] = crear(app);
+  Object.keys(pantallas).forEach(function (cual) {
+    pantallas[cual].classList.toggle('oculta', cual !== app);
+  });
+  lugar.className = vista;
+  document.querySelectorAll('[data-app]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.app === app); });
+  document.querySelectorAll('[data-vista]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.vista === vista); });
+  document.title = 'Probar ' + NOMBRES[app];
+  history.replaceState(null, '', '?app=' + app + '&vista=' + vista);
+  ajustar();
+}
+
+document.querySelector('.barra').addEventListener('click', function (e) {
+  var b = e.target.closest('button');
+  if (!b) return;
+  app = b.dataset.app || app;
+  vista = b.dataset.vista || vista;
+  mostrar();
+});
+addEventListener('resize', ajustar);
+if (!esCelular) mostrar();
+</script>
+</body>
+</html>

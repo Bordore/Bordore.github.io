@@ -88,7 +88,10 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .par2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);margin-top:44px}
 .par2 article{display:grid;gap:12px;justify-items:start;align-content:start}
 .par2 .compu{width:calc(100% - 24px);margin:0 12px 16px}
-.par2 h3{font-size:28px}.par2 .btn{margin-top:6px}
+.par2 h3{font-size:28px}
+.abrir{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:6px}
+.movil{color:inherit;font-weight:600;padding:12px 0}
+@media(max-width:759px){.movil{display:none}}
 .comer .intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,88px);align-items:center}
 .comer .pila{justify-items:start}
 .comer .plan:not(.paga){background:var(--suave)}.comer .plan:not(.paga) .pie{border-color:#c3d5ea}
@@ -223,12 +226,12 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 
 <section class="band apps" id="aplicacion">
 <h2>Probá las dos apps acá mismo</h2>
-<p>Se abren en el navegador, en la computadora o en el celular. Son versiones de prueba con datos de ejemplo: no hace falta registrarse ni instalar nada.</p>
+<p>Se abren en el navegador. Desde la computadora podés cambiar entre la vista de computadora y la de celular con un botón. Son versiones de prueba con datos de ejemplo: no hace falta registrarse ni instalar nada.</p>
 <div class="par2">
-<article><a class="compu" href="aplicacion/" tabindex="-1" aria-hidden="true"><span><img src="captura.jpg" alt="" width="1280" height="800" loading="lazy"></span></a>
-<h3>Billetrix</h3><p>Tus gastos e ingresos, solo o de a dos.</p><a class="btn" href="aplicacion/">Abrir Billetrix</a></article>
-<article><a class="compu" href="comercios/" tabindex="-1" aria-hidden="true"><span><img src="captura-comercios.jpg" alt="" width="1280" height="800" loading="lazy"></span></a>
-<h3>Billetrix Comercios</h3><p>La caja de tu negocio: escaneás, cobrás y mandás el ticket.</p><a class="btn" href="comercios/">Abrir Billetrix Comercios</a></article>
+<article><a class="compu" href="probar/?app=billetrix" tabindex="-1" aria-hidden="true"><span><img src="captura.jpg" alt="" width="1280" height="800" loading="lazy"></span></a>
+<h3>Billetrix</h3><p>Tus gastos e ingresos, solo o de a dos.</p><div class="abrir"><a class="btn" href="probar/?app=billetrix">Abrir Billetrix</a><a class="movil" href="probar/?app=billetrix&amp;vista=celular">Verla como celular</a></div></article>
+<article><a class="compu" href="probar/?app=comercios" tabindex="-1" aria-hidden="true"><span><img src="captura-comercios.jpg" alt="" width="1280" height="800" loading="lazy"></span></a>
+<h3>Billetrix Comercios</h3><p>La caja de tu negocio: escaneás, cobrás y mandás el ticket.</p><div class="abrir"><a class="btn" href="probar/?app=comercios">Abrir Billetrix Comercios</a><a class="movil" href="probar/?app=comercios&amp;vista=celular">Verla como celular</a></div></article>
 </div>
 <p class="nota" style="color:var(--noche);margin-top:32px;font-size:15px">Por ahora, en el navegador no funcionan la lectura del ticket con foto, la huella, los avisos, los widgets ni la cuenta de Google. Billetrix guarda lo que cargues solo en ese navegador, y Comercios vuelve a empezar cada vez que recargás.</p>
 </section>
@@ -287,7 +290,7 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 <section class="band comer" id="comercios">
 <div class="intro"><div class="pila"><h2>¿Tenés un negocio? Billetrix Comercios</h2>
 <p style="font-size:19px">Escaneás los productos con la cámara del celular, cobrás y mandás el ticket. Al cerrar la caja, sabés si falta o sobra plata.</p>
-<a class="btn" href="comercios/">Probar Billetrix Comercios</a></div>
+<a class="btn" href="probar/?app=comercios">Probar Billetrix Comercios</a></div>
 <div class="papel" role="img" aria-label="Ticket de ejemplo por $ 9.430, pagado con $ 10.000 en efectivo, con $ 570 de vuelto">
 <b>Almacén Sol</b><small>Caja 1</small>
 <div class="fila"><span>Yerba 1 kg</span><span>$ 4.900</span></div><div class="fila"><span>Pan lactal</span><span>$ 3.200</span></div><div class="fila"><span>Leche</span><span>$ 1.330</span></div>
@@ -331,7 +334,7 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 <details><summary>¿Qué pasa si dejo de pagar?</summary><p>Volvés a la versión gratuita y conservás todo tu historial.</p></details>
 <details><summary>¿Tengo que dar la clave del banco?</summary><p>No, nunca. Los movimientos los anotás vos, y en la versión paga también podés importarlos desde un resumen.</p></details>
 <details><summary>¿Me sirve para un negocio?</summary><p>Sí. Podés anotar ventas y gastos con la gratuita. La paga suma cuentas de negocio separadas de las personales. Si atendés al público, <a href="#comercios">Billetrix Comercios</a> te lleva la caja, los productos y los tickets.</p></details>
-<details><summary>¿La puedo usar en la computadora?</summary><p>Esa es la idea: entrar desde esta página con tu cuenta de Google y ver los mismos datos que en el celular. Hoy podés usar una <a href="aplicacion/">versión de prueba con datos de ejemplo</a>.</p></details>
+<details><summary>¿La puedo usar en la computadora?</summary><p>Esa es la idea: entrar desde esta página con tu cuenta de Google y ver los mismos datos que en el celular. Hoy podés usar una <a href="probar/?app=billetrix">versión de prueba con datos de ejemplo</a>.</p></details>
 <details><summary>¿Va a estar para iPhone?</summary><p>La app para el celular la estamos haciendo solo para Android por ahora.</p></details>
 </div>
 </section>
