@@ -12,7 +12,8 @@ var RUTAS = { billetrix: '../aplicacion/', comercios: '../comercios/' };
 var params = new URLSearchParams(location.search);
 var app = params.get('app') === 'comercios' ? 'comercios' : 'billetrix';
 var vista = params.get('vista') === 'celular' ? 'celular' : 'computadora';
-var esCelular = innerWidth < 760 || Math.min(screen.width, screen.height) < 600;
+// Se mira la pantalla y no la ventana, que puede medir 0 mientras se abre.
+var esCelular = Math.min(screen.width, screen.height) < 600;
 if (esCelular) location.replace(RUTAS[app]);
 </script>
 <style>
@@ -73,7 +74,7 @@ function crear(cual) {
 
 function ajustar() {
   var ancho = lugar.clientWidth;
-  var escala = vista === 'computadora' && ancho < ANCHO_MINIMO ? ancho / ANCHO_MINIMO : 1;
+  var escala = vista === 'computadora' && ancho > 0 && ancho < ANCHO_MINIMO ? ancho / ANCHO_MINIMO : 1;
   Object.values(pantallas).forEach(function (caja) {
     var marco = caja.firstChild;
     marco.style.transform = escala < 1 ? 'scale(' + escala + ')' : '';
