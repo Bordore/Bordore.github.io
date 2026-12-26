@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Billetrix, control de gastos</title>
-<meta name="claude:search" content="Página de presentación de Billetrix, una app de Android para anotar gastos e ingresos que sale próximamente. Explica qué resuelve, deja probar cómo se anota un movimiento y compara la versión gratuita con la paga y cuenta cómo va a cuidar los datos. Fondo celeste, billetera azul noche y un billete amarillo sonriente.">
+<meta name="claude:search" content="Página de presentación de Billetrix, una app de Android para anotar gastos e ingresos, y de Billetrix Comercios, la caja para negocios. Deja abrir versiones de prueba de las dos en el navegador, compara la versión gratuita con la paga y muestra los precios. Fondo celeste, billetera azul noche y un billete amarillo sonriente.">
 <meta name="description" content="Billetrix te soluciona las cuentas: anotás lo que entra y lo que sale, y sabés cuánta plata tenés y cuánto te queda libre. Próximamente en Google Play.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#bfe0ff">
@@ -83,8 +83,19 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .nuevo{animation:entra .35s ease-out}
 @keyframes entra{from{transform:translateY(-10px)}}
 
-.app{background:var(--cel);display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,5vw,72px);align-items:center}
-.app .pila{justify-items:start}
+.apps{background:var(--cel)}
+.apps>p{margin-top:16px;font-size:19px}
+.par2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);margin-top:44px}
+.par2 article{display:grid;gap:12px;justify-items:start;align-content:start}
+.par2 .compu{width:calc(100% - 24px);margin:0 12px 16px}
+.par2 h3{font-size:28px}.par2 .btn{margin-top:6px}
+.comer .intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,88px);align-items:center}
+.comer .pila{justify-items:start}
+.comer .plan:not(.paga){background:var(--suave)}.comer .plan:not(.paga) .pie{border-color:#c3d5ea}
+.junta{background:var(--sol);border-radius:28px;padding:28px clamp(24px,4vw,44px);margin-top:20px;display:grid;gap:8px}.junta h3{font-size:24px}
+.comer .nota{margin-top:20px;font-size:15px}
+.papel{justify-self:center;width:min(100%,300px);background:var(--sol);padding:28px 24px 40px;display:grid;gap:9px;transform:rotate(3deg);font-variant-numeric:tabular-nums;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),91.6% 100%,83.3% calc(100% - 12px),75% 100%,66.6% calc(100% - 12px),58.3% 100%,50% calc(100% - 12px),41.6% 100%,33.3% calc(100% - 12px),25% 100%,16.6% calc(100% - 12px),8.3% 100%,0 calc(100% - 12px))}
+.papel>b{font-size:22px;line-height:1.1}.papel small{font-size:14px}
 .compu{display:block;text-decoration:none}
 .compu span{display:block;background:var(--noche);border-radius:22px 22px 0 0;padding:14px 14px 0}
 .compu img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-radius:10px 10px 0 0;background:#fff}
@@ -115,9 +126,12 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .plan li b{display:block}
 .plan .pie{margin-top:auto;padding-top:20px;border-top:1px solid var(--linea)}
 .plan.paga .pie{border-color:#34465f}
-.precios{display:grid;margin-bottom:16px}
+.precios{display:grid;grid-template-columns:minmax(0,1fr);margin-bottom:16px}
 .precios div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0}
+.precios .unico{margin-top:8px;padding-top:16px;border-top:2px solid var(--sol)}
+.precios .unico small{display:inline-block}
 .precios small{font-size:14px;font-weight:600;color:var(--sol);margin-left:10px}
+@media(max-width:560px){.precios .unico small{display:block;margin-left:0}}
 .precios dd{font-weight:800;font-size:22px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .planes .nota{color:var(--noche);margin-top:20px;font-size:15px}
 
@@ -139,7 +153,7 @@ details p{padding:0 40px 20px 0}
 footer{background:var(--noche);color:#fff;padding:28px max(20px,calc((100vw - 1180px)/2));display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:15px}
 
 @media(max-width:860px){
-.hero,.probar,.app,.duda,.dos,.seg,.preg{grid-template-columns:minmax(0,1fr)}
+.hero,.probar,.par2,.comer .intro,.duda,.dos,.seg,.preg{grid-template-columns:minmax(0,1fr)}
 .hero{gap:0}.hero .txt{padding:28px 0 8px}
 .escena{height:520px;width:min(100%,480px);justify-self:center}
 .duda{gap:24px}
@@ -167,7 +181,7 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 
 <header>
 <a class="logo" href="#inicio"><img src="icono.svg" alt="">Billetrix</a>
-<nav aria-label="Secciones"><a href="#aplicacion">Aplicación</a><a href="#versiones">Versiones</a><a class="op" href="#seguridad">Seguridad</a><a class="op" href="#preguntas">Preguntas</a></nav>
+<nav aria-label="Secciones"><a href="#aplicacion">Probar</a><a href="#versiones">Versiones</a><a class="op" href="#comercios">Comercios</a><a class="op" href="#seguridad">Seguridad</a><a class="op" href="#preguntas">Preguntas</a></nav>
 </header>
 
 <main>
@@ -207,12 +221,15 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 </div>
 </section>
 
-<section class="band app" id="aplicacion">
-<div class="pila"><h2>También en la computadora</h2>
-<p style="font-size:19px">Vas a poder entrar desde esta página con tu cuenta de Google y ver lo mismo que en el celular, en pantalla grande.</p>
-<p>Mientras la terminamos, podés recorrer una demostración con datos de ejemplo. No hace falta registrarse.</p>
-<a class="btn" href="aplicacion/">Abrir la demostración</a></div>
-<a class="compu" href="aplicacion/" tabindex="-1" aria-hidden="true"><span><img src="captura.jpg" alt="" width="1280" height="800" loading="lazy"></span></a>
+<section class="band apps" id="aplicacion">
+<h2>Probá las dos apps acá mismo</h2>
+<p>Se abren en el navegador, en la computadora o en el celular. Son versiones de prueba con datos de ejemplo: no hace falta registrarse ni instalar nada.</p>
+<div class="par2">
+<article><a class="compu" href="aplicacion/" tabindex="-1" aria-hidden="true"><span><img src="captura.jpg" alt="" width="1280" height="800" loading="lazy"></span></a>
+<h3>Billetrix</h3><p>Tus gastos e ingresos, solo o de a dos.</p><a class="btn" href="aplicacion/">Abrir Billetrix</a></article>
+<article><a class="compu" href="comercios/" tabindex="-1" aria-hidden="true"><span><img src="captura-comercios.jpg" alt="" width="1280" height="800" loading="lazy"></span></a>
+<h3>Billetrix Comercios</h3><p>La caja de tu negocio: escaneás, cobrás y mandás el ticket.</p><a class="btn" href="comercios/">Abrir Billetrix Comercios</a></article>
+</div>
 </section>
 
 <section class="band dudas">
@@ -230,7 +247,7 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 </section>
 
 <section class="band planes" id="versiones">
-<h2>Gratis para el día a día, paga si querés más</h2>
+<h2>Billetrix: gratis para el día a día, paga si querés más</h2>
 <p>Con la gratuita ya podés llevar todas tus cuentas. La paga saca la publicidad y te ahorra trabajo.</p>
 <div class="dos">
 <article class="plan"><h3>Versión gratuita</h3>
@@ -260,10 +277,37 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 <li><b>Exportar a Excel y PDF</b>Para guardar o mandarle a quien quieras.</li>
 <li><b>Todos los widgets</b>Tu plata, tu meta y los próximos pagos en la pantalla del celular.</li>
 </ul>
-<div class="pie"><dl class="precios"><div><dt>Por mes</dt><dd>US$ 0,99</dd></div><div><dt>6 meses<small>16 % menos</small></dt><dd>US$ 4,99</dd></div><div><dt>1 año<small>20 % menos</small></dt><dd>US$ 9,49</dd></div></dl>
-<p>Podés probarla gratis 3 días. Mientras sigas suscripto, tu precio no cambia.</p></div></article>
+<div class="pie"><dl class="precios"><div><dt>Por mes</dt><dd>US$ 0,99</dd></div><div><dt>6 meses<small>16 % menos</small></dt><dd>US$ 4,99</dd></div><div><dt>1 año<small>20 % menos</small></dt><dd>US$ 9,49</dd></div><div class="unico"><dt>Pago único<small>oferta de lanzamiento</small></dt><dd>US$ 14,99</dd></div></dl>
+<p>Con el pago único comprás la versión completa una sola vez, sin suscripción. Las suscripciones tienen 3 días de prueba gratis y, mientras sigas suscripto, tu precio no cambia.</p></div></article>
 </div>
 <p class="nota">Precios de referencia en dólares. En Argentina, Google Play cobra el equivalente en pesos, y pueden sumarse impuestos según tu medio de pago. La app está en desarrollo, así que puede haber cambios antes del lanzamiento.</p>
+</section>
+
+<section class="band comer" id="comercios">
+<div class="intro"><div class="pila"><h2>¿Tenés un negocio? Billetrix Comercios</h2>
+<p style="font-size:19px">Escaneás los productos con la cámara del celular, cobrás y mandás el ticket. Al cerrar la caja, sabés si falta o sobra plata.</p>
+<a class="btn" href="comercios/">Probar Billetrix Comercios</a></div>
+<div class="papel" role="img" aria-label="Ticket de ejemplo por $ 9.430, pagado con $ 10.000 en efectivo, con $ 570 de vuelto">
+<b>Almacén Sol</b><small>Caja 1</small>
+<div class="fila"><span>Yerba 1 kg</span><span>$ 4.900</span></div><div class="fila"><span>Pan lactal</span><span>$ 3.200</span></div><div class="fila"><span>Leche</span><span>$ 1.330</span></div>
+<div class="fila tot"><span>Total</span><b>$ 9.430</b></div>
+<div class="fila"><span>Efectivo</span><span>$ 10.000</span></div><div class="fila"><span>Vuelto</span><span>$ 570</span></div>
+<small>Documento no válido como factura</small></div></div>
+<div class="dos">
+<article class="plan"><h3>Versión gratuita</h3><ul>
+<li><b>Vender y cobrar</b>Escaneás o buscás el producto, también por peso. Anotás efectivo, transferencia, QR, débito o crédito.</li>
+<li><b>Ticket para el cliente</b>Por WhatsApp, por mail o impreso.</li>
+<li><b>Apertura y cierre de caja</b>Con retiros, agregados y la diferencia al final.</li>
+<li><b>Ventas del día, la semana y el mes</b>Con el total a la vista.</li></ul>
+<p class="pie">Para una persona y una caja. Tiene un aviso chico, sin videos.</p></article>
+<article class="plan paga"><h3>Versión paga</h3><p>Todo lo de la gratuita, sin publicidad, y además:</p><ul>
+<li><b>Empleados</b>Cada uno entra con su usuario y su PIN, y ve solo lo suyo.</li>
+<li><b>Varias cajas</b>Cada una en su celular o computadora.</li>
+<li><b>Control para el dueño</b>El total general, el de cada caja y cada apertura y cierre.</li></ul>
+<p class="pie">Cuesta lo mismo que Billetrix: desde US$&nbsp;0,99 por mes, o US$&nbsp;14,99 en un pago único de lanzamiento. Cada app se paga aparte, con descuento en la segunda.</p></article>
+</div>
+<div class="junta"><h3>¿Usás las dos? La segunda te sale menos</h3><p><b>50 % menos</b> si pagás las dos por suscripción. <b>25 % menos</b> si alguna es con pago único. Tenés que usar la misma cuenta de Google en las dos.</p></div>
+<p class="nota">Billetrix Comercios anota los cobros, no mueve plata. El ticket no reemplaza a la factura. La app está en desarrollo, así que puede haber cambios antes del lanzamiento.</p>
 </section>
 
 <section class="band seg" id="seguridad">
@@ -281,11 +325,11 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 <h2>Preguntas frecuentes</h2>
 <div>
 <details open><summary>¿Cuándo la puedo descargar?</summary><p>Todavía la estamos armando. Cuando esté lista, el enlace a Google Play va a estar en esta página.</p></details>
-<details><summary>¿Cuánto va a costar la versión paga?</summary><p>US$ 0,99 por mes, US$ 4,99 por 6 meses o US$ 9,49 por un año. En Argentina, Google Play cobra el equivalente en pesos, y pueden sumarse impuestos según tu medio de pago. Los primeros 3 días son gratis, y si preferís no pagar, la versión gratuita no vence.</p></details>
+<details><summary>¿Cuánto va a costar la versión paga?</summary><p>US$ 0,99 por mes, US$ 4,99 por 6 meses o US$ 9,49 por un año. Para el lanzamiento también va a haber un pago único de US$ 14,99: comprás la versión completa una vez y no pagás suscripción. Si usás también <a href="#comercios">Billetrix Comercios</a>, la segunda app tiene descuento: 50 % entre suscripciones y 25 % si alguna es con pago único. En Argentina, Google Play cobra el equivalente en pesos, y pueden sumarse impuestos según tu medio de pago. Las suscripciones empiezan con 3 días gratis. Si preferís no pagar, la versión gratuita no vence.</p></details>
 <details><summary>¿Qué pasa si dejo de pagar?</summary><p>Volvés a la versión gratuita y conservás todo tu historial.</p></details>
 <details><summary>¿Tengo que dar la clave del banco?</summary><p>No, nunca. Los movimientos los anotás vos, y en la versión paga también podés importarlos desde un resumen.</p></details>
-<details><summary>¿Me sirve para un negocio?</summary><p>Sí. Podés anotar ventas y gastos con la gratuita. La paga suma cuentas de negocio separadas de las personales y equipos de tres o más personas.</p></details>
-<details><summary>¿La puedo usar en la computadora?</summary><p>Esa es la idea: entrar desde esta página con tu cuenta de Google y ver los mismos datos que en el celular. Hoy hay una <a href="aplicacion/">demostración con datos de ejemplo</a>.</p></details>
+<details><summary>¿Me sirve para un negocio?</summary><p>Sí. Podés anotar ventas y gastos con la gratuita. La paga suma cuentas de negocio separadas de las personales. Si atendés al público, <a href="#comercios">Billetrix Comercios</a> te lleva la caja, los productos y los tickets.</p></details>
+<details><summary>¿La puedo usar en la computadora?</summary><p>Esa es la idea: entrar desde esta página con tu cuenta de Google y ver los mismos datos que en el celular. Hoy podés usar una <a href="aplicacion/">versión de prueba con datos de ejemplo</a>.</p></details>
 <details><summary>¿Va a estar para iPhone?</summary><p>La app para el celular la estamos haciendo solo para Android por ahora.</p></details>
 </div>
 </section>
