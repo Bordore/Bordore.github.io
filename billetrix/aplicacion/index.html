@@ -25,9 +25,57 @@
   </style>
 </head>
 <body>
-  <div class="barra"><span>Versión de prueba con datos de ejemplo<span class="largo">. Lo que cargues queda solo en este navegador.</span></span><a href="/billetrix/">Volver a la página</a></div>
-  <div id="app"><div id="carga" role="status"><b>Billetrix</b><p>Abriendo la aplicación. La primera vez puede tardar unos segundos.</p></div></div>
+  <div class="barra"><span><span data-t="0">Versión de prueba con datos de ejemplo</span><span class="largo" data-t="1">. Lo que cargues queda solo en este navegador.</span></span><a href="/billetrix/" data-t="2">Volver a la página</a></div>
+  <div id="app"><div id="carga" role="status"><b>Billetrix</b><p data-t="3">Abriendo la aplicación. La primera vez puede tardar unos segundos.</p></div></div>
   <noscript>Para usar Billetrix hay que activar JavaScript en el navegador.</noscript>
+  <script>
+    // La barra usa el idioma del navegador; la aplicación tiene el suyo en Ajustes.
+    (function () {
+      var t = {
+        "en": [
+                "Trial version with sample data",
+                ". What you enter stays only in this browser.",
+                "Back to the page",
+                "Opening the app. The first time may take a few seconds."
+        ],
+        "pt": [
+                "Versão de teste com dados de exemplo",
+                ". O que você anotar fica só neste navegador.",
+                "Voltar à página",
+                "Abrindo o aplicativo. A primeira vez pode demorar alguns segundos."
+        ],
+        "fr": [
+                "Version d’essai avec des données d’exemple",
+                ". Ce que vous saisissez reste dans ce navigateur.",
+                "Retour à la page",
+                "Ouverture de l’application. La première fois peut prendre quelques secondes."
+        ],
+        "it": [
+                "Versione di prova con dati di esempio",
+                ". Quello che inserisci resta solo in questo browser.",
+                "Torna alla pagina",
+                "Apertura dell’app. La prima volta può richiedere qualche secondo."
+        ],
+        "de": [
+                "Testversion mit Beispieldaten",
+                ". Was du einträgst, bleibt nur in diesem Browser.",
+                "Zurück zur Seite",
+                "Die App wird geöffnet. Beim ersten Mal kann es ein paar Sekunden dauern."
+        ],
+        "zh": [
+                "测试版，使用示例数据",
+                "。你填写的内容只保存在这个浏览器里。",
+                "返回网页",
+                "正在打开应用。第一次可能需要几秒钟。"
+        ]
+};
+      var i = (navigator.language || "es").slice(0, 2);
+      if (i !== "es" && !t[i]) i = "en";
+      if (i === "es") return;
+      document.documentElement.lang = i;
+      document.querySelectorAll("[data-t]").forEach(function (e) { e.textContent = t[i][e.dataset.t]; });
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
