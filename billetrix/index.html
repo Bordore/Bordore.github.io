@@ -88,7 +88,8 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .par2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);margin-top:44px}
 .par2 article{display:grid;gap:12px;justify-items:start;align-content:start}
 .par2 .compu{width:calc(100% - 24px);margin:0 12px 16px}
-.par2 h3{font-size:28px}
+.par2 h3{font-size:28px;display:flex;align-items:center;gap:14px}
+.par2 h3 img{flex:none}
 .abrir{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:6px}
 .movil{color:inherit;font-weight:600;padding:12px 0}
 @media(max-width:759px){.movil{display:none}}
@@ -229,9 +230,9 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 <p>Se abren en el navegador. Desde la computadora podés cambiar entre la vista de computadora y la de celular con un botón. Son versiones de prueba con datos de ejemplo: no hace falta registrarse ni instalar nada.</p>
 <div class="par2">
 <article><a class="compu" href="probar/?app=billetrix" tabindex="-1" aria-hidden="true"><span><img src="captura.jpg" alt="" width="1280" height="800" loading="lazy"></span></a>
-<h3>Billetrix</h3><p>Tus gastos e ingresos, solo o de a dos.</p><div class="abrir"><a class="btn" href="probar/?app=billetrix">Abrir Billetrix</a><a class="movil" href="probar/?app=billetrix&amp;vista=celular">Verla como celular</a></div></article>
+<h3><img src="icono.svg" alt="" width="56" height="56">Billetrix</h3><p>Tus gastos e ingresos, solo o de a dos.</p><div class="abrir"><a class="btn" href="probar/?app=billetrix">Abrir Billetrix</a><a class="movil" href="probar/?app=billetrix&amp;vista=celular">Verla como celular</a></div></article>
 <article><a class="compu" href="probar/?app=comercios" tabindex="-1" aria-hidden="true"><span><img src="captura-comercios.jpg" alt="" width="1280" height="800" loading="lazy"></span></a>
-<h3>Billetrix ComerciosAr</h3><p>La caja de tu negocio: escaneás, cobrás y mandás el ticket.</p><div class="abrir"><a class="btn" href="probar/?app=comercios">Abrir Billetrix ComerciosAr</a><a class="movil" href="probar/?app=comercios&amp;vista=celular">Verla como celular</a></div></article>
+<h3><img src="icono-comerciosar.svg" alt="" width="56" height="56">Billetrix ComerciosAr</h3><p>La caja de tu negocio: escaneás, cobrás y mandás el ticket.</p><div class="abrir"><a class="btn" href="probar/?app=comercios">Abrir Billetrix ComerciosAr</a><a class="movil" href="probar/?app=comercios&amp;vista=celular">Verla como celular</a></div></article>
 </div>
 <p class="nota" style="color:var(--noche);margin-top:32px;font-size:15px">Por ahora, en el navegador no funcionan la lectura del ticket con foto, la huella, los avisos, los widgets ni la cuenta de Google. Billetrix guarda lo que cargues solo en ese navegador, y ComerciosAr vuelve a empezar cada vez que recargás.</p>
 </section>
@@ -289,7 +290,7 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 </section>
 
 <section class="band comer" id="comercios">
-<div class="intro"><div class="pila"><h2>¿Tenés un negocio? Billetrix ComerciosAr</h2>
+<div class="intro"><div class="pila"><img src="icono-comerciosar.svg" alt="" width="88" height="88"><h2>¿Tenés un negocio? Billetrix ComerciosAr</h2>
 <p style="font-size:19px">Escaneás los productos con la cámara del celular, cobrás y mandás el ticket. Al cerrar la caja, sabés si falta o sobra plata.</p>
 <p><b>Por ahora, solo para comercios de Argentina.</b></p>
 <a class="btn" href="probar/?app=comercios">Probar Billetrix ComerciosAr</a></div>
