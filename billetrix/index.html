@@ -93,6 +93,18 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .abrir{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:6px}
 .movil{color:inherit;font-weight:600;padding:12px 0}
 @media(max-width:759px){.movil{display:none}}
+.logo img{flex:none}
+nav .entrar{flex:none;margin-left:8px;padding:0 18px;border-radius:14px;background:var(--noche);color:#fff;font-weight:700}
+nav .entrar:hover{background:var(--azul);text-decoration:none}
+.acceso{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,88px);align-items:center}
+.puertas{display:grid;gap:16px}
+.puertas a{display:flex;align-items:center;gap:20px;padding:22px 24px;border-radius:28px;background:var(--suave);text-decoration:none}
+.puertas a:hover{background:var(--cel)}
+.puertas img{flex:none;display:block}
+.puertas span{flex:1}
+.puertas b{display:block;font-size:24px;font-weight:800;line-height:1.15;margin-bottom:4px}
+.puertas i{flex:none;font-style:normal;font-weight:700;background:var(--noche);color:#fff;border-radius:14px;padding:12px 20px}
+.puertas a:hover i{background:var(--azul)}
 .comer .intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,88px);align-items:center}
 .comer .pila{justify-items:start}
 .comer .plan:not(.paga){background:var(--suave)}.comer .plan:not(.paga) .pie{border-color:#c3d5ea}
@@ -157,14 +169,15 @@ details p{padding:0 40px 20px 0}
 footer{background:var(--noche);color:#fff;padding:28px max(20px,calc((100vw - 1180px)/2));display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:15px}
 
 @media(max-width:860px){
-.hero,.probar,.par2,.comer .intro,.duda,.dos,.seg,.preg{grid-template-columns:minmax(0,1fr)}
+.hero,.probar,.acceso,.par2,.comer .intro,.duda,.dos,.seg,.preg{grid-template-columns:minmax(0,1fr)}
 .hero{gap:0}.hero .txt{padding:28px 0 8px}
 .escena{height:520px;width:min(100%,480px);justify-self:center}
 .duda{gap:24px}
 }
 @media(max-width:560px){
 body{font-size:16px}
-nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
+nav a{padding:0 8px;font-size:15px}nav a.op{display:none}nav .entrar{margin-left:4px;padding:0 14px}
+.puertas a{flex-wrap:wrap;gap:14px 16px;padding:20px}.puertas img{width:56px;height:56px}.puertas b{font-size:21px}.puertas i{flex:1 0 100%;text-align:center}
 .logo{font-size:20px}
 .hero .txt p{font-size:18px}
 .escena{height:470px}
@@ -185,7 +198,7 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 
 <header>
 <a class="logo" href="#inicio"><img src="icono.svg" alt="">Billetrix</a>
-<nav aria-label="Secciones"><a href="#aplicacion">Probar</a><a href="#versiones">Versiones</a><a class="op" href="#comercios">ComerciosAr</a><a class="op" href="#seguridad">Seguridad</a><a class="op" href="#preguntas">Preguntas</a></nav>
+<nav aria-label="Secciones"><a href="#aplicacion">Probar</a><a class="op" href="#versiones">Versiones</a><a class="op" href="#comercios">ComerciosAr</a><a class="op" href="#seguridad">Seguridad</a><a class="op" href="#preguntas">Preguntas</a><a class="entrar" href="#acceder">Acceder</a></nav>
 </header>
 
 <main>
@@ -235,6 +248,16 @@ nav a{padding:0 8px;font-size:15px}nav a.op{display:none}
 <h3><img src="icono-comerciosar.svg" alt="" width="56" height="56">Billetrix ComerciosAr</h3><p>La caja de tu negocio: escaneás, cobrás y mandás el ticket.</p><div class="abrir"><a class="btn" href="probar/?app=comercios">Abrir Billetrix ComerciosAr</a><a class="movil" href="probar/?app=comercios&amp;vista=celular">Verla como celular</a></div></article>
 </div>
 <p class="nota" style="color:var(--noche);margin-top:32px;font-size:15px">Por ahora, en el navegador no funcionan la lectura del ticket con foto, la huella, los avisos, los widgets ni la cuenta de Google. Billetrix guarda lo que cargues solo en ese navegador, y ComerciosAr vuelve a empezar cada vez que recargás.</p>
+</section>
+
+<section class="band acceso" id="acceder">
+<div class="pila"><h2>Acceder</h2>
+<p style="font-size:19px">Entrá con tu mail y tu contraseña, los mismos que usás en el celular, y seguí en la computadora con tus mismos datos.</p>
+<p>Si todavía no tenés cuenta, la creás ahí mismo. Por ahora es una versión de prueba.</p></div>
+<div class="puertas">
+<a href="https://billetrix.web.app/"><img src="icono.svg" alt="" width="72" height="72"><span><b>Billetrix</b>Tus gastos e ingresos</span><i>Entrar</i></a>
+<a href="https://billetrix-comercios.web.app/"><img src="icono-comerciosar.svg" alt="" width="72" height="72"><span><b>Billetrix ComerciosAr</b>La caja de tu negocio</span><i>Entrar</i></a>
+</div>
 </section>
 
 <section class="band dudas">
