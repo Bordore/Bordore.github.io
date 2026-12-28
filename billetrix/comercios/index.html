@@ -22,6 +22,8 @@
 <body>
   <div id="cargando" role="status">Abriendo Billetrix ComerciosAr…</div>
   <script>
+    // Para leer un PDF escaneado, desde este mismo sitio.
+    dartPdfJsBaseUrl = new URL('pdfjs/', document.baseURI).href;
     addEventListener('flutter-first-frame', () => document.getElementById('cargando').remove());
   </script>
   <script src="flutter_bootstrap.js" async></script>
