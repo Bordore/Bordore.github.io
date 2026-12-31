@@ -178,7 +178,7 @@ body{font-size:16px}
 
 <section class="band" id="rubros">
 <h2>¿Qué vendés?</h2>
-<p class="bajada">Al empezar, la app te pregunta tu rubro y se acomoda. Podés marcar más de uno y cambiarlo cuando quieras. Tocá el tuyo:</p>
+<p class="bajada">Al empezar, la app te pregunta tu rubro y se acomoda. Hay 24, más “Otro”. Podés marcar más de uno y cambiarlo cuando quieras. Tocá el tuyo:</p>
 <div class="rubros">
 <div class="chips" id="chips"></div>
 <div class="ficha" id="ficha" aria-live="polite"><h3>Kiosco</h3><ul><li><b>Cigarrillos sueltos</b>La app abre el atado y descuenta de a uno.</li><li><b>Combos y promos</b>2x1, 3x2 o fernet con coca, con el descuento hecho solo.</li><li><b>El nombre se completa solo</b>Escaneás el código y, si la app lo conoce, solo ponés el precio.</li></ul></div>
@@ -306,8 +306,11 @@ etiq:['Código por talle','Si cada talle tiene el suyo, lo escaneás y listo.'],
 stock:['Aviso de poco stock','Lo que se está por terminar pasa solo a la lista de compras.'],
 precio:['Precio sugerido','Cuando sube el costo, te propone el precio nuevo.'],
 lista:['Tu lista de precios, con una foto','La app la lee, vos la revisás y se guarda.'],
+pack:['Por pack o suelto','Vendés la lata sola y la app la descuenta del pack.'],
+grande:['Buscar en primer lugar','Como casi nada tiene código, el botón grande es Buscar en lugar de Escanear.'],
+mano:['Cargás mientras vendés','¿Falta un producto? Lo agregás en el momento, sin salir de la venta.'],
 bolsa:['Alimento suelto','Abrís la bolsa de 15 kilos y vendés por peso, con el stock al día.']};
-const R={Kiosco:'suelto promo codigo','Almacén':'fiado codigo mayor',Mercado:'codigo promo mayor','Fiambrería':'peso nombre precio','Verdulería':'kilo nombre fiado','Carnicería y pollería':'kilo peso fiado','Panadería':'peso nombre promo','Dietética':'peso mayor precio',Indumentaria:'talle color etiq',Calzado:'talle color etiq',Bazar:'lista stock precio','Ferretería':'lista stock precio','Librería':'lista codigo stock','Perfumería':'codigo promo stock',Farmacia:'codigo stock mayor',Mascotas:'bolsa stock mayor','Otro rubro':'lista codigo mayor'};
+const R={Kiosco:'suelto promo codigo','Almacén':'fiado codigo mayor',Mercado:'codigo promo mayor','Fiambrería':'peso grande precio','Verdulería':'kilo grande fiado','Carnicería y pollería':'kilo peso fiado','Pescadería':'kilo grande peso','Panadería':'grande mano promo','Rotisería':'grande mano promo','Heladería':'grande mano promo',Bebidas:'pack promo mayor','Dietética':'peso mayor precio',Indumentaria:'talle color etiq',Calzado:'talle color etiq',Bazar:'lista stock precio','Ferretería':'lista stock precio','Librería':'lista codigo stock','Juguetería':'lista stock precio','Perfumería':'codigo promo stock',Limpieza:'mayor stock precio',Farmacia:'codigo stock mayor',Mascotas:'bolsa stock mayor','Florería y vivero':'grande mano fiado',Celulares:'lista stock precio','Otro rubro':'lista codigo mayor'};
 const chips=document.getElementById('chips'),ficha=document.getElementById('ficha');
 const ver=r=>{[...chips.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===r));
 ficha.innerHTML='<h3>'+r+'</h3><ul>'+R[r].split(' ').map(k=>'<li><b>'+S[k][0]+'</b>'+S[k][1]+'</li>').join('')+'</ul>'};
