@@ -1,0 +1,12 @@
+mayoristas.txt
+  © OpenStreetMap contributors (https://www.openstreetmap.org/copyright).
+  Disponible bajo la Open Database License 1.0:
+  https://opendatacommons.org/licenses/odbl/1-0/
+  Es un extracto de los comercios mayoristas y distribuidoras de la Argentina.
+  Este archivo se ofrece bajo la misma licencia.
+
+localidades.txt
+  Servicio de Normalización de Datos Geográficos de Argentina (Georef),
+  Secretaría de Innovación Pública. Creative Commons Atribución 4.0:
+  https://creativecommons.org/licenses/by/4.0/deed.es
+  Se resumió: nombre, provincia y centro de cada localidad.

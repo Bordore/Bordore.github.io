@@ -1,0 +1,11 @@
+productos.txt
+  © Open Food Facts, Open Beauty Facts, Open Products Facts y Open Pet Food
+  Facts, y quienes colaboran en ellas (https://world.openfoodfacts.org).
+  Disponible bajo la Open Database License 1.0:
+  https://opendatacommons.org/licenses/odbl/1-0/
+  El contenido, bajo la Database Contents License 1.0:
+  https://opendatacommons.org/licenses/dbcl/1-0/
+  Es un extracto del 28 de diciembre de 2026 con el código y el nombre de los
+  productos que se venden en la Argentina. El nombre junta el del producto, la
+  marca y el contenido.
+  Este archivo se ofrece bajo la misma licencia.
